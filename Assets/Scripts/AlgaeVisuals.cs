@@ -34,10 +34,11 @@ public class AlgaeVisuals : MonoBehaviour
     private Tank _currentTank;
     private Bounds _currentBounds;
 
-    private float lastSize = Settings.Instance.algaeSize;
+    private float lastSize = 0;
     private void Awake()
     {
         instance = this;
+        lastSize = Settings.Instance.algaeSize;
     }
     private void Update()
     {

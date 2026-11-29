@@ -1,58 +1,27 @@
 using System.Collections.Generic;
 using System.ComponentModel.Design;
+using System.Linq;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class AlbumScript : MonoBehaviour
 {
-    [Header("Hidden while the album is open")]
-    [SerializeField] private GameObject[] _hideWhileOpen;
-    [SerializeField] private GameObject _emptyMessage;  // for when there's no fish implemented in that aquarium yet
-    public static List<List<bool>> _discoveredFish = new();
-
+    [SerializeField] private GameObject _emptyMessage;
     private readonly List<FishSO> _tankFish = new();
-    private int _currentTank = 0;
+    private TankSO _currentTank;
 
 
     private const int _fishPerPage = 6;
     public int _currentPage = 1;
-    private int _minimumPage = 1;
-    private int _maximumPage = 10;
+    private int _tankFirstPage = 1;
+    private int _tankLastPage = 10;
+    private int _totalPages = 10;
+    private List<int> _tanksFirstPages;
 
     [SerializeField] private TMP_Text _pageNumber;
     [SerializeField] private AlbumPanel[] _albumPanels;
     [SerializeField] private FishLorePanel _lorePanel;
-
-    public static void SyncFromCollection()
-    {
-        List<TankSO> tanks = TankManager.instance.database.tankSOs;
-        _discoveredFish.Clear();
-        foreach (TankSO tank in tanks)
-        {
-            List<bool> tankFlags = new();
-            foreach(FishSO fish in tank.fishes)
-            {
-                tankFlags.Add(FishCollection.IsDiscovered(fish));
-            }
-            _discoveredFish.Add(tankFlags);
-        }
-    }
-
-    // mark saved fish as discovered
-    public static void ApplyToCollection()
-    {
-        List<TankSO> tanks = TankManager.instance.database.tankSOs;
-        for (int t = 0; t < _discoveredFish.Count && t < tanks.Count; t++)
-        {
-            for (int f = 0; f < _discoveredFish[t].Count && f < tanks[t].fishes.Count; f++)
-            {
-                if (_discoveredFish[t][f])
-                {
-                    FishCollection.Discover(tanks[t].fishes[f]);
-                }
-            }
-        }
-    }
 
     private void Awake()
     {
@@ -60,20 +29,43 @@ public class AlbumScript : MonoBehaviour
         {
             panel.Clicked += fish => _lorePanel.Show(fish);
         }
+        _tanksFirstPages = new();
+        _tanksFirstPages.AddRange(
+            TankManager.instance.database.tankSOs.Select(x => Mathf.CeilToInt(x.fishes.Count / (float)_fishPerPage))
+            );
+        _totalPages = _tanksFirstPages.Sum();
+        for (int i = _tanksFirstPages.Count - 1; i >= 0; i--)
+        {
+            int sum = 0;
+            for (int j = 0; j < i; j++)
+            {
+                sum += _tanksFirstPages[j];
+            }
+            _tanksFirstPages[i] = sum + 1;
+        }
     }
 
     public void SetTank(int tankIndex)
     {
+        _currentPage = _tanksFirstPages[tankIndex];
+
+        ChangeTank(tankIndex);
+
+        // update screen
+        SetPageNumberText();
+        RefreshView();
+    }
+    public void ChangeTank(int tankIndex)
+    {
         List<TankSO> tanks = TankManager.instance.database.tankSOs;
-        _currentTank = Mathf.Clamp(tankIndex, 0, tanks.Count - 1);
-        TankSO tank = tanks[_currentTank];
+        _currentTank = tanks[tankIndex];
 
         // Load this tanks fish
         _tankFish.Clear();
-        _tankFish.AddRange(tank.fishes);
+        _tankFish.AddRange(_currentTank.fishes);
 
-        _maximumPage = Mathf.Max(1, Mathf.CeilToInt(_tankFish.Count / (float)_fishPerPage));
-        _currentPage = _minimumPage;
+        _tankFirstPage = _tanksFirstPages[tankIndex];
+        _tankLastPage = _tankFirstPage + Mathf.Max(1, Mathf.CeilToInt(_tankFish.Count / (float)_fishPerPage)) - 1;
 
         bool isEmpty = _tankFish.Count == 0;
         if (_emptyMessage != null)
@@ -84,22 +76,10 @@ public class AlbumScript : MonoBehaviour
         {
             panel.gameObject.SetActive(!isEmpty);
         }
-
-        // update screen
-        SetPageNumberText();
-        RefreshView();
     }
 
     private void OnEnable()
     {
-        // disable other UI elements
-        foreach (GameObject obj in _hideWhileOpen)
-        {
-            if (obj != null)
-            {
-                obj.SetActive(false);
-            }
-        }
         FishCollection.FishDiscovered += OnFishDiscovered;
         SetTank((int)TankManager.activeTank.type);
     }
@@ -107,23 +87,9 @@ public class AlbumScript : MonoBehaviour
     private void OnDisable()
     {
         FishCollection.FishDiscovered -= OnFishDiscovered;
-
-        if (!gameObject.scene.isLoaded)
-        {
-            return;
-        }
-
-        // hide non related UI items
-        foreach (GameObject obj in _hideWhileOpen)
-        {
-            if (obj != null)
-            {
-                obj.SetActive(true);
-            }
-        }
     }
 
-    private void OnFishDiscovered(FishSO fish)
+    private void OnFishDiscovered()
     {
         RefreshView();
     }
@@ -135,9 +101,16 @@ public class AlbumScript : MonoBehaviour
 
     public void SetNextPage()
     {
-        if (_currentPage < _maximumPage)
+        if (_currentPage < _tankLastPage)
         {
             ++_currentPage;
+            SetPageNumberText();
+            RefreshView();
+        }
+        else if (_currentPage < _totalPages)
+        {
+            ++_currentPage;
+            ChangeTank((int)_currentTank.type + 1);
             SetPageNumberText();
             RefreshView();
         }
@@ -145,9 +118,16 @@ public class AlbumScript : MonoBehaviour
 
     public void SetPreviousPage()
     {
-        if (_currentPage > _minimumPage)
+        if (_currentPage > _tankFirstPage)
         {
             --_currentPage;
+            SetPageNumberText();
+            RefreshView();
+        }
+        else if (_currentPage > 1)
+        {
+            --_currentPage;
+            ChangeTank((int)_currentTank.type - 1);
             SetPageNumberText();
             RefreshView();
         }
@@ -155,7 +135,7 @@ public class AlbumScript : MonoBehaviour
 
     private void RefreshView()
     {
-        int pageStartIndex = (_currentPage - 1) * _fishPerPage;
+        int pageStartIndex = (_currentPage - _tanksFirstPages[(int)_currentTank.type]) * _fishPerPage;
 
         for (int i = 0; i < _albumPanels.Length; i++)
         {
@@ -165,16 +145,15 @@ public class AlbumScript : MonoBehaviour
 
             if (fishIndex >= _tankFish.Count)
             {
-                _albumPanels[i].SetUndiscovered();
+                _albumPanels[i].gameObject.SetActive(false);
                 continue;
             }
-
-            FishSO fish = _tankFish[fishIndex];
+            _albumPanels[i].gameObject.SetActive(true);
 
             // show fish only if player obtained
-            if (FishCollection.IsDiscovered(fish))
+            if (FishCollection.IsDiscovered(_currentTank.type, fishIndex))
             {
-                _albumPanels[i].SetFish(fish);
+                _albumPanels[i].SetFish(TankManager.instance.database.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
             }
             else
             {

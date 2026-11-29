@@ -1,23 +1,26 @@
 using System;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 
-public class FishCollection : MonoBehaviour
+public class FishCollection
 {
-    private static readonly HashSet<FishSO> discovered = new();
-    public static event Action<FishSO> FishDiscovered;
-    public static bool IsDiscovered(FishSO fish)
+    private static TankDatabase database;
+    private static readonly List<List<bool>> discovered = new();
+    public static event Action FishDiscovered;
+    public static bool IsDiscovered(TankType type, int index)
     {
-        return fish != null && discovered.Contains(fish);
+        return discovered[(int)type][index];
     }
 
-    public static void Discover(FishSO fish)
+    public static void Discover(TankType type, int index)
     {
-        if (fish == null || !discovered.Add(fish))
+        if (TankManager.instance.database.tankSOs[(int)type].fishes.Count <= index || IsDiscovered(type, index))
         {
             return;
         }
-        FishDiscovered?.Invoke(fish);
+        discovered[(int)type][index] = true;
+        FishDiscovered?.Invoke();
     }
 
     public static void Clear()
@@ -29,8 +32,17 @@ public class FishCollection : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetOnPlay()
     {
+        if (database == null)
+        {
+            database = (TankDatabase)AssetDatabase.LoadAssetAtPath(
+                AssetDatabase.GUIDToAssetPath(
+                    AssetDatabase.FindAssets("t:" + typeof(TankDatabase).Name)[0]), typeof(TankDatabase)
+                    );
+        }
         discovered.Clear();
-        FishDiscovered = null;
-
+        for (int i = 0; i < database.tankSOs.Count; i++)
+        {
+            discovered.Add(new(new bool[database.tankSOs[i].fishes.Count]));
+        }
     }
 }
