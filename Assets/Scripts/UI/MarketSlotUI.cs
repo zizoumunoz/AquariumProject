@@ -31,7 +31,7 @@ public class MarketSlotUI : MonoBehaviour
     public void Set(int so, int shopIndex, int timesBought = 0)
     {
         SOindex = so;
-        fish = TankManager.instance.database.tankSOs[(int)TankManager.instance.database.activeTank.type].fishes[so];
+        fish = TankManager.instance.database.tankSOs[(int)TankManager.activeTank.type].fishes[so];
         this.shopIndex = shopIndex;
         this.timesBought = timesBought;
         fishImage.sprite = fish.sprite;
@@ -54,21 +54,26 @@ public class MarketSlotUI : MonoBehaviour
         {
             timesBought++;
         }
-        TankManager.instance.database.activeTank.timesBought[shopIndex] = timesBought;
+        TankManager.activeTank.timesBought[shopIndex] = timesBought;
         MoneyManager.Instance.UpdateUI();
     }
 
     public void UpdateUI(int money)
     {
-        if (money >= fish.price && timesBought < 2)
+        if (money < fish.price)
         {
-            buyButton.interactable = true;
+            buyButton.interactable = false;
+            priceLabel.color = Color.red;
+        }
+        else if (FishSpawner.instance.fishRoot.childCount == TankManager.activeTank.maxFish || timesBought == 2)
+        {
+            buyButton.interactable = false;
             priceLabel.color = Color.black;
         }
         else
         {
-            buyButton.interactable = false;
-            priceLabel.color = Color.red;
+            buyButton.interactable = true;
+            priceLabel.color = Color.black;
         }
     }
 }

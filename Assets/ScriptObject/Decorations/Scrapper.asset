@@ -17,10 +17,10 @@ MonoBehaviour:
   currentAttibutes:
     oxigen: 50
     temperature: 50
-    moldLevel: 0
+    algaeLevel: 0
     pHLevel: 50
     salinity: 50
     light: 50
   description: Deletes the mold
   price: 10
-  restrictPlacement: 1
+  restrictPlacement: 0

@@ -101,7 +101,7 @@ public class AlbumScript : MonoBehaviour
             }
         }
         FishCollection.FishDiscovered += OnFishDiscovered;
-        SetTank((int)TankManager.instance.database.activeTank.type);
+        SetTank((int)TankManager.activeTank.type);
     }
 
     private void OnDisable()

@@ -10,6 +10,13 @@ public class TankManager : MonoBehaviour
     public Transform foodRoot;
     public Transform restRoot;
     public static TankManager instance;
+    public static Tank activeTank
+    {
+        get
+        {
+            return instance.database.activeTank;
+        }
+    }
     public TankDatabase database;
     public DecorationsDatabaseSO decoDatabase;
     [SerializeField] private UITankController tankUIPrefab;

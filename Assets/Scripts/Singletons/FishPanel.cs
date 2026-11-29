@@ -47,7 +47,6 @@ public class FishPanel : MonoBehaviour
             TextMeshProUGUI text = trait.GetChild(0).GetComponent<TextMeshProUGUI>();
             text.text = fish.traits[i].traitName;
             text.color = ((c.r * 0.299f + c.g * 0.587f + c.b * 0.114f) > 0.5f) ? Color.black : Color.white;
-            Debug.Log(text.text);
         }
 
         for (int i = fish.traits.Count; i < fishTraitsRoot.childCount; i++)

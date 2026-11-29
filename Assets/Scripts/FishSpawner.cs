@@ -5,7 +5,7 @@ public class FishSpawner : MonoBehaviour
 {
     public static FishSpawner instance;
     [SerializeField] private FishController fishPrefab;
-    [SerializeField] private Transform fishRoot;
+    [SerializeField] public Transform fishRoot;
     [SerializeField] private TraitRules traitRules;
 
     private void Awake()
@@ -14,7 +14,7 @@ public class FishSpawner : MonoBehaviour
     }
     public void Spawn(FishSO so)
     {
-        if (fishRoot.childCount == TankManager.instance.database.activeTank.maxFish)
+        if (fishRoot.childCount == TankManager.activeTank.maxFish)
         {
             return;
         }
@@ -24,7 +24,7 @@ public class FishSpawner : MonoBehaviour
     public void Spawn(FishSO so, List<TraitSO> traits, float growTimer)
     {
         Debug.Log(fishRoot.childCount);
-        if (fishRoot.childCount == TankManager.instance.database.activeTank.maxFish)
+        if (fishRoot.childCount == TankManager.activeTank.maxFish)
         {
             return;
         }
@@ -33,7 +33,7 @@ public class FishSpawner : MonoBehaviour
     }
     public bool SpawnChild(FishSO so, List<TraitSO> parentATraits, List<TraitSO> parentBTraits, Vector2 pos)
     {
-        if (fishRoot.childCount == TankManager.instance.database.activeTank.maxFish)
+        if (fishRoot.childCount == TankManager.activeTank.maxFish)
         {
             return false;
         }

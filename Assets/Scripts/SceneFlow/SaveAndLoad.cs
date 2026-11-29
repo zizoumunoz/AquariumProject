@@ -54,7 +54,6 @@ public class SaveAndLoad
     public static void SaveData()
     {
         string fullPath = Path.Combine(path, $"Save{slot}.txt");
-        Debug.Log(fullPath);
 
         SaveFile save = new()
         {
@@ -110,6 +109,11 @@ public class SaveAndLoad
     {
         string fullPath = Path.Combine(newPath, $"Save{slot}.txt");
         Debug.Log(fullPath);
+
+        if (File.Exists(fullPath))
+        {
+            return false;
+        }
 
         SaveFile save = new()
         {

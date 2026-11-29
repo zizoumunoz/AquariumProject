@@ -49,7 +49,7 @@ public class AlgaeVisuals : MonoBehaviour
                 i--;
             }
         }
-        Tank tank = TankManager.instance.database.activeTank;
+        Tank tank = TankManager.activeTank;
 
         Bounds tankBounds = GetPlayAreaBounds();
 

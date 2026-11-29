@@ -6576,6 +6576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f83b395ca68ecfa47858cc1c6a6fbcd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenManager
+  moneyOriginalPosition: {x: 0, y: 0, z: 0}
   moneyDisplay: {fileID: 1351868789}
   buttons:
   - {fileID: 1281598328}

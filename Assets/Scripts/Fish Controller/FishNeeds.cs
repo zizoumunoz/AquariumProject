@@ -40,7 +40,7 @@ public class FishNeeds : MonoBehaviour
     {
         FishStatus data = fish.Data.fishStatus;
         FishStatus mult = fish.statusMultiplier;
-        TankAttribute tankAttribute = TankManager.instance.database.activeTank.currentAttibutes;
+        TankAttribute tankAttribute = TankManager.activeTank.currentAttibutes;
 
         if(fullness < data.unhappyBelow * mult.unhappyBelow || data.maxAlgaeLevel * mult.maxAlgaeLevel < tankAttribute.algaeLevel)
         {

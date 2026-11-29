@@ -15,7 +15,7 @@ public class UITankController : MonoBehaviour
         tankBG.sprite = TankManager.instance.database.tankSOs[(int)newTank.type].sprite;
         tankFishCount.text = newTank.fishes.Count.ToString();
         tankDecorationCount.text = newTank.decorations.Count.ToString();
-        tankLoaderButton.interactable = newTank != TankManager.instance.database.activeTank;
+        tankLoaderButton.interactable = newTank != TankManager.activeTank;
     }
     public void LoadNewTank()
     {
