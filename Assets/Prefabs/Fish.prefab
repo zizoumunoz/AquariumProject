@@ -21,7 +21,6 @@ GameObject:
   - component: {fileID: 3112456262190898850}
   - component: {fileID: 5786284688897023258}
   - component: {fileID: 1235710416045832685}
-  - component: {fileID: 7748479101388800688}
   m_Layer: 6
   m_Name: Fish
   m_TagString: Fish
@@ -271,18 +270,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishGrowth
   timer: 0
---- !u!114 &7748479101388800688
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283583868285877914}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aea407d039ab5a84eaca6663596e5f1c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FishResizer
 --- !u!1 &2220960920421853631
 GameObject:
   m_ObjectHideFlags: 0

@@ -13,8 +13,6 @@ public class Settings
     }
     public string folder;
     public float animationDuration;
-    public int fishSize;
-    public int decorationSize;
     public int algaeSize;
     private Settings()
     {
@@ -26,8 +24,6 @@ public class Settings
 #endif
 
         animationDuration = 1.0f;
-        fishSize = 10;
-        decorationSize = 10;
         algaeSize = 10;
     }
 }

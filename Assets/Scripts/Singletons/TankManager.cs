@@ -54,21 +54,6 @@ public class TankManager : MonoBehaviour
         {
             Destroy(fish.gameObject);
         }
-        foreach (Transform deco in decoRoot)
-        {
-            Destroy(deco.gameObject);
-        }
-        foreach (Transform food in foodRoot)
-        {
-            Destroy(food.gameObject);
-        }
-        foreach (Transform rest in restRoot)
-        {
-            Destroy(rest.gameObject);
-        }
-
-        database.activeTank = tank;
-
         foreach (SaveFish saveFish in tank.fishes)
         {
             FishController newFish = Instantiate(fishPrefab, fishRoot);
@@ -80,11 +65,24 @@ public class TankManager : MonoBehaviour
             newFish.Init(database.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
                 traits, saveFish.growTimer);
         }
+        foreach (Transform deco in decoRoot)
+        {
+            Destroy(deco.gameObject);
+        }
         foreach (SaveDecoration saveDecoration in tank.decorations)
         {
             DecorationSpawner.instance.Spawn(decoDatabase.decorations[saveDecoration.baseDecoration], saveDecoration.pos);
         }
+        foreach (Transform food in foodRoot)
+        {
+            Destroy(food.gameObject);
+        }
+        foreach (Transform rest in restRoot)
+        {
+            Destroy(rest.gameObject);
+        }
 
+        database.activeTank = tank;
         MarketManager.instance.database = database.tankSOs[(int)tank.type];
         MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought);
         ScreenManager.instance.EmptyStack();
