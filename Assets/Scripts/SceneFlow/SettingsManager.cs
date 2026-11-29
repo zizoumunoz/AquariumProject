@@ -6,11 +6,15 @@ using UnityEngine.UI;
 public class SettingsManager : MonoBehaviour
 {
     public SliderValue animationDurationValue;
+    public SliderValue fishSizeValue;
+    public SliderValue decorationSizeValue;
     public SliderValue algaeSizeValue;
     public TMP_InputField pathInput;
     private void OnEnable()
     {
         animationDurationValue.Set(Settings.Instance.animationDuration, "s");
+        fishSizeValue.Set(Settings.Instance.fishSize, "");
+        decorationSizeValue.Set(Settings.Instance.decorationSize, "");
         algaeSizeValue.Set(Settings.Instance.algaeSize, "");
         pathInput.text = Settings.Instance.folder;
 #if UNITY_WEBGL && !UNITY_EDITOR
@@ -51,6 +55,64 @@ public class SettingsManager : MonoBehaviour
         animationDurationValue.Set(Settings.Instance.animationDuration, "s");
         SaveAndLoad.UpdateSettings();
     }
+    public void ChangedFishSize()
+    {
+        if (fishSizeValue.slider.value != Settings.Instance.fishSize)
+        {
+            Settings.Instance.fishSize = (int)fishSizeValue.slider.value;
+            fishSizeValue.Set(Settings.Instance.fishSize, "");
+            return;
+        }
+        else if (fishSizeValue.inputText.text.Trim().Length < 1)
+        {
+            return;
+        }
+
+        string newValue = fishSizeValue.inputText.text.Trim();
+        float newValuefloat = fishSizeValue.slider.value;
+        try
+        {
+            newValuefloat = float.Parse(newValue);
+        }
+        catch (Exception)
+        {
+        }
+
+        newValuefloat = Mathf.Clamp(newValuefloat, fishSizeValue.slider.minValue, fishSizeValue.slider.maxValue);
+
+        Settings.Instance.fishSize = Mathf.FloorToInt(newValuefloat);
+        fishSizeValue.Set(Settings.Instance.fishSize, "");
+        SaveAndLoad.UpdateSettings();
+    }
+    public void ChangedDecorationSize()
+    {
+        if (decorationSizeValue.slider.value != Settings.Instance.decorationSize)
+        {
+            Settings.Instance.decorationSize = (int)decorationSizeValue.slider.value;
+            decorationSizeValue.Set(Settings.Instance.decorationSize, "");
+            return;
+        }
+        else if (decorationSizeValue.inputText.text.Trim().Length < 1)
+        {
+            return;
+        }
+
+        string newValue = decorationSizeValue.inputText.text.Trim();
+        float newValuefloat = decorationSizeValue.slider.value;
+        try
+        {
+            newValuefloat = float.Parse(newValue);
+        }
+        catch (Exception)
+        {
+        }
+
+        newValuefloat = Mathf.Clamp(newValuefloat, decorationSizeValue.slider.minValue, decorationSizeValue.slider.maxValue);
+
+        Settings.Instance.decorationSize = Mathf.FloorToInt(newValuefloat);
+        decorationSizeValue.Set(Settings.Instance.decorationSize, "");
+        SaveAndLoad.UpdateSettings();
+    }
     public void ChangedAlgaeSize()
     {
         if (algaeSizeValue.slider.value != Settings.Instance.algaeSize)
@@ -65,11 +127,6 @@ public class SettingsManager : MonoBehaviour
         }
 
         string newValue = algaeSizeValue.inputText.text.Trim();
-        if (newValue[^1] == 's' || newValue[^1] == 'S')
-        {
-            newValue = newValue[..^1].Trim();
-        }
-
         float newValuefloat = algaeSizeValue.slider.value;
         try
         {
@@ -82,7 +139,7 @@ public class SettingsManager : MonoBehaviour
         newValuefloat = Mathf.Clamp(newValuefloat, algaeSizeValue.slider.minValue, algaeSizeValue.slider.maxValue);
 
         Settings.Instance.algaeSize = Mathf.FloorToInt(newValuefloat);
-        algaeSizeValue.Set(Settings.Instance.algaeSize, "s");
+        algaeSizeValue.Set(Settings.Instance.algaeSize, "");
         SaveAndLoad.UpdateSettings();
     }
 
