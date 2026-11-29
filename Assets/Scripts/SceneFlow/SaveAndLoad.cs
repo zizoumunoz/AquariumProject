@@ -42,6 +42,9 @@ public class SaveAndLoad
         {
             Settings settings = JsonUtility.FromJson<Settings>(File.ReadAllText(settingsPath));
             Settings.Instance.animationDuration = settings.animationDuration;
+            Settings.Instance.fishSize = settings.fishSize;
+            Settings.Instance.decorationSize = settings.decorationSize;
+            Settings.Instance.algaeSize = settings.algaeSize;
             Settings.Instance.folder = settings.folder;
         }
     }

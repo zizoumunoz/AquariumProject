@@ -7,7 +7,7 @@ public class Coral : MonoBehaviour
     private void OnEnable()
     {
         count++;
-        TankManager.activeTank.maxFish = TankManager.instance.database.tanks[(int)TankManager.activeTank.type].maxFish + count * addToMax;
+        TankManager.activeTank.maxFish = TankManager.instance.database.tankSOs[(int)TankManager.activeTank.type].maxFish + count * addToMax;
     }
     private void OnDisable()
     {

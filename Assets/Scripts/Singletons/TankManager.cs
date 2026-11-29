@@ -54,24 +54,9 @@ public class TankManager : MonoBehaviour
         {
             Destroy(fish.gameObject);
         }
-        foreach (SaveFish saveFish in tank.fishes)
-        {
-            FishController newFish = Instantiate(fishPrefab, fishRoot);
-            List<TraitSO> traits = new();
-            for (int i = 0; i < saveFish.traits.Count; i++)
-            {
-                traits.Add(database.tankSOs[(int)tank.type].traits[saveFish.traits[i]]);
-            }
-            newFish.Init(database.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
-                traits, saveFish.growTimer);
-        }
         foreach (Transform deco in decoRoot)
         {
             Destroy(deco.gameObject);
-        }
-        foreach (SaveDecoration saveDecoration in tank.decorations)
-        {
-            DecorationSpawner.instance.Spawn(decoDatabase.decorations[saveDecoration.baseDecoration], saveDecoration.pos);
         }
         foreach (Transform food in foodRoot)
         {
@@ -83,6 +68,23 @@ public class TankManager : MonoBehaviour
         }
 
         database.activeTank = tank;
+
+        foreach (SaveFish saveFish in tank.fishes)
+        {
+            FishController newFish = Instantiate(fishPrefab, fishRoot);
+            List<TraitSO> traits = new();
+            for (int i = 0; i < saveFish.traits.Count; i++)
+            {
+                traits.Add(database.tankSOs[(int)tank.type].traits[saveFish.traits[i]]);
+            }
+            newFish.Init(database.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
+                traits, saveFish.growTimer);
+        }
+        foreach (SaveDecoration saveDecoration in tank.decorations)
+        {
+            DecorationSpawner.instance.Spawn(decoDatabase.decorations[saveDecoration.baseDecoration], saveDecoration.pos);
+        }
+
         MarketManager.instance.database = database.tankSOs[(int)tank.type];
         MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought);
         ScreenManager.instance.EmptyStack();
