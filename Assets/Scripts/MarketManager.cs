@@ -10,7 +10,7 @@ public class MarketManager : MonoBehaviour
     [SerializeField] private float rarityIndex = 2.5f;
     public delegate void MarketRolled(List<int> fishes);
     public MarketRolled rolled;
-    [SerializeField] private MarketPanel panel;
+    [SerializeField] public MarketPanel panel;
     private float lastRefreshTime = float.NegativeInfinity;
 
 
@@ -22,7 +22,10 @@ public class MarketManager : MonoBehaviour
     private void Update()
     {
         if (Time.time - lastRefreshTime >= refreshInterval)
+        {
+            panel.SetPrice(1);
             Refresh();
+        }
     }
 
     public void Refresh()
@@ -33,8 +36,9 @@ public class MarketManager : MonoBehaviour
         panel.SetOffers(marketFish);
     }
 
-    public void Refresh(List<int> marketFish, float lastRefreshTime, List<int> timesBought)
+    public void Refresh(List<int> marketFish, float lastRefreshTime, List<int> timesBought, long refreshPrice)
     {
+        panel.SetPrice(refreshPrice);
         this.lastRefreshTime = lastRefreshTime;
         panel.SetOffers(marketFish, timesBought);
         rolled?.Invoke(marketFish);

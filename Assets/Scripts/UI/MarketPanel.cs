@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class MarketPanel : MonoBehaviour
 {
     [SerializeField] private MarketSlotUI[] slots;
-    [SerializeField] private long refreshPrice;
+    [SerializeField] public long refreshPrice;
     [SerializeField] private Button refreshButton;
     [SerializeField] private TextMeshProUGUI refreshPriceText;
     private void OnEnable()
@@ -34,14 +34,20 @@ public class MarketPanel : MonoBehaviour
         }
         MoneyManager.Instance.UpdateUI();
     }
+    public void SetPrice(long price)
+    {
+        refreshPrice = price;
+    }
     public void Refresh()
     {
         MoneyManager.Instance.SpendMoney(refreshPrice);
+        refreshPrice += refreshPrice;
         MarketManager.instance.Refresh();
         MoneyManager.Instance.UpdateUI();
     }
     public void UpdateUI(long money)
     {
+        refreshPriceText.text = $"${refreshPrice:N0}";
         refreshButton.interactable = money >= refreshPrice;
     }
 }
