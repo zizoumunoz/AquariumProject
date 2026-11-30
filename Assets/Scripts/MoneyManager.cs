@@ -6,9 +6,9 @@ public class MoneyManager : MonoBehaviour
 {
     public static MoneyManager Instance { get; private set; }
 
-    [SerializeField] public int money = 0;
-    [SerializeField] private int initialMoney = 100;
-    public delegate void MoneyChanged(int money);
+    [SerializeField] public long money = 0;
+    [SerializeField] private long initialMoney = 100;
+    public delegate void MoneyChanged(long money);
     public MoneyChanged moneyChanged;
     private bool moneyGiven = false;
 
@@ -33,12 +33,12 @@ public class MoneyManager : MonoBehaviour
         }
     }
 
-    public void AddMoney(int amount)
+    public void AddMoney(long amount)
     {
         money += amount;
         moneyChanged(money);
     }
-    public void SpendMoney(int amount)
+    public void SpendMoney(long amount)
     {
         money -= amount;
         moneyChanged(money);

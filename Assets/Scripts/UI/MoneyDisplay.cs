@@ -13,7 +13,7 @@ public class MoneyDisplay : MonoBehaviour
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
     }
-    private void UpdateUI(int money)
+    private void UpdateUI(long money)
     {
         label.text = prefix + money.ToString();
     }
