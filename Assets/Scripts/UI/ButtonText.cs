@@ -1,24 +1,14 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
-using TMPro;
-using UnityEngine.Rendering.Universal;
 /// <summary>
 /// Script to move text along with button
 /// </summary>
 public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [SerializeField] private Button _button;
-    [SerializeField] private TMP_Text _text;
     [SerializeField] private float _pressOffset = 4f;
-
-    private Vector2 _startPosition;
     private bool _isHeld;
-
-    private void Awake()
-    {
-        _startPosition = _text.rectTransform.anchoredPosition;
-    }
 
     public void OnPointerDown(PointerEventData eventData)
     {
@@ -39,13 +29,8 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         _isHeld = false;
         Refresh();
     }
-
- 
-
-    // If the button gets hidden midclick, put text back
     private void OnDisable()
     {
-        _isHeld = false;
         SetReleased();
     }
 
@@ -63,11 +48,19 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 
     private void SetPressed()
     {
-        _text.rectTransform.anchoredPosition = _startPosition + Vector2.down * _pressOffset;
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            transform.GetChild(i).GetComponent<RectTransform>().anchoredPosition =
+                transform.GetChild(i).GetComponent<RectTransform>().anchoredPosition + Vector2.down * _pressOffset;
+        }
     }
 
     private void SetReleased()
     {
-        _text.rectTransform.anchoredPosition = _startPosition;
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            transform.GetChild(i).GetComponent<RectTransform>().anchoredPosition =
+                transform.GetChild(i).GetComponent<RectTransform>().anchoredPosition + Vector2.up * _pressOffset;
+        }
     }
 }

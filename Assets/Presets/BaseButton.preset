@@ -50,7 +50,7 @@ Preset:
     objectReference: {fileID: 0}
   - target: {fileID: 0}
     propertyPath: m_Transition
-    value: 1
+    value: 2
     objectReference: {fileID: 0}
   - target: {fileID: 0}
     propertyPath: m_Colors.m_NormalColor.r
@@ -147,7 +147,7 @@ Preset:
   - target: {fileID: 0}
     propertyPath: m_SpriteState.m_PressedSprite
     value: 
-    objectReference: {fileID: 0}
+    objectReference: {fileID: 4150812653369314559, guid: b357baa0df80ecb4691bcdfdada19072, type: 3}
   - target: {fileID: 0}
     propertyPath: m_SpriteState.m_SelectedSprite
     value: 

@@ -36,7 +36,7 @@ public class DecorationMarketSlotUI : MonoBehaviour
         DecorationMarketManager.instance.TryBuy(deco);
     }
 
-    public void UpdateUI(int money)
+    public void UpdateUI(long money)
     {
         if (money >= deco.price)
         {

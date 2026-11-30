@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddfae909e6c71284cb1c6c9327643532, type: 3}
   m_Name: RedPiranha
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
-  fishName: Red Bellied Piranha
+  fishName: Red Piranha
   sprite: {fileID: 21300000, guid: b87ee78aad5e2634b931cd6a2baa1cd3, type: 3}
   diet: 1
   rarity: 2

@@ -58,7 +58,7 @@ public class MarketSlotUI : MonoBehaviour
         MoneyManager.Instance.UpdateUI();
     }
 
-    public void UpdateUI(int money)
+    public void UpdateUI(long money)
     {
         if (money < fish.price)
         {

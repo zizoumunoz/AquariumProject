@@ -15,11 +15,12 @@ MonoBehaviour:
   prefab: {fileID: 7691902860742860120, guid: 78cb7d43e6c240c4e822dc597795b878, type: 3}
   sprite: {fileID: 954295811239133582, guid: 42b44fdf6f1cae447ac3ff1a1d7df1fc, type: 3}
   currentAttibutes:
-  - 0
-  - 0
-  - 0
-  - 0
-  - 0
-  - 0
-  description: Feed Herbivores
+    oxigen: 50
+    temperature: 50
+    algaeLevel: 0
+    pHLevel: 7
+    salinity: 50
+    light: 50
+  description: Creates fruits for the herbivores
   price: 300
+  restrictPlacement: 1

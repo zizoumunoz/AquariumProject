@@ -745,11 +745,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PoopSpawner
   poopPrefab: {fileID: 1731739461456231715, guid: 2599e366b56728a4b806376897b6b7ed, type: 3}
   poopRoot: {fileID: 1919581841}
---- !u!1 &240634002 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1051940020902134604, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
-  m_PrefabInstance: {fileID: 880000464}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &489372576
 GameObject:
   m_ObjectHideFlags: 0
@@ -2480,6 +2475,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -25
       objectReference: {fileID: 0}
+    - target: {fileID: 3943811464396105205, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
+      propertyPath: blockScreenPanel
+      value: 
+      objectReference: {fileID: 604244488}
     - target: {fileID: 4196031383765027156, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2500,6 +2499,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2034457006}
+    - target: {fileID: 5298874074865112980, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
+      propertyPath: m_fontSize
+      value: 17
+      objectReference: {fileID: 0}
     - target: {fileID: 6905284527742359608, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2719,13 +2722,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1051940020902134604, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 880000471}
-    - targetCorrespondingSourceObject: {fileID: 1051940020902134604, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 880000470}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
 --- !u!224 &880000465 stripped
 RectTransform:
@@ -2737,74 +2734,23 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7075784436147360760, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
   m_PrefabInstance: {fileID: 880000464}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 240634002}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d6cd8ef2590aded4eb89ec76d70d2618, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MarketPanel
---- !u!114 &880000470
+--- !u!114 &880000470 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 3943811464396105205, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
+  m_PrefabInstance: {fileID: 880000464}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 240634002}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 465ca622c05a11043bdd838a387d23c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelAnimator
-  animationSmoothness:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  opacity: 1
-  group: {fileID: 0}
-  closedOpacity: 0
-  openOpacity: 1
-  position: 1
-  closedPosition: {x: -0.5, y: 0.5}
-  openPosition: {x: 0.5, y: 0.5}
-  scale: 0
-  closedScale: {x: 1, y: 1}
-  openScale: {x: 1, y: 1}
-  extras: 1
-  moneyPosition: {x: 0.8, y: 0.95}
-  showButtons: 0
-  blockScreenPanel: {fileID: 604244488}
---- !u!225 &880000471
-CanvasGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 240634002}
-  m_Enabled: 1
-  m_Alpha: 1
-  m_Interactable: 1
-  m_BlocksRaycasts: 1
-  m_IgnoreParentGroups: 0
 --- !u!1 &920171437
 GameObject:
   m_ObjectHideFlags: 0
