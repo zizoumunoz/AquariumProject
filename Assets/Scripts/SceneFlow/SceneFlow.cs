@@ -55,6 +55,13 @@ public class SceneFlow : MonoBehaviour
             saveTimer += timeToSave;
         }
     }
+    private void OnEnable()
+    {
+        if (SaveAndLoad.save != null)
+        {
+            FishCollection.LoadSave();
+        }
+    }
     private void OnApplicationQuit()
     {
         if (TankManager.instance == null)
