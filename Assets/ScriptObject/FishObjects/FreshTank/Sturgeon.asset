@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sturgeon
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Sturgeon
-  sprite: {fileID: 4944402164476025713, guid: e355867fc13e8c34490f91fc0d71702c, type: 3}
+  sprite: {fileID: 21300000, guid: e355867fc13e8c34490f91fc0d71702c, type: 3}
   diet: 0
   rarity: 0
   price: 110

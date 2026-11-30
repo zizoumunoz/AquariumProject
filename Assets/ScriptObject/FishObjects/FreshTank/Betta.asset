@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Betta
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Betta
-  sprite: {fileID: -3303973086772121031, guid: bfa07048ec3e2d8419b0c71c8f7c90c3, type: 3}
+  sprite: {fileID: 21300000, guid: bfa07048ec3e2d8419b0c71c8f7c90c3, type: 3}
   diet: 0
   rarity: 0
   price: 20
@@ -44,6 +44,7 @@ MonoBehaviour:
     happyAbove: 60
     happinessLossPerSecond: 2
     happinessGainPerSecond: 2
+    maxAlgaeLevel: 50
     fleeSpeedRatio: 0.9
     fleeDistance: 5
     fearMemoryTime: 0.5

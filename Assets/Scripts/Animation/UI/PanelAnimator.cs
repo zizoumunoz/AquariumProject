@@ -53,7 +53,7 @@ public class PanelAnimator : MonoBehaviour
                 }
                 if (scale)
                 {
-                    transform.localScale = openScale;
+                    SetScale(openScale);
                 }
                 if (extras)
                 {
@@ -77,7 +77,7 @@ public class PanelAnimator : MonoBehaviour
             }
             if (scale)
             {
-                transform.localScale = Vector2.LerpUnclamped(closedScale, openScale, smoothedTimer);
+                SetScale(Vector2.LerpUnclamped(closedScale, openScale, smoothedTimer));
             }
             if (extras)
             {
@@ -117,7 +117,7 @@ public class PanelAnimator : MonoBehaviour
             }
             if (scale)
             {
-                transform.localScale = Vector2.LerpUnclamped(closedScale, openScale, smoothedTimer);
+                SetScale(Vector2.LerpUnclamped(closedScale, openScale, smoothedTimer));
             }
             if (extras)
             {
@@ -141,7 +141,7 @@ public class PanelAnimator : MonoBehaviour
         }
         if (scale)
         {
-            transform.localScale = closedScale;
+            SetScale(closedScale);
         }
         if (extras)
         {
@@ -162,5 +162,10 @@ public class PanelAnimator : MonoBehaviour
         openning = false;
         open = false;
         timer = Settings.Instance.animationDuration;
+    }
+    private void SetScale(Vector2 s)
+    {
+        // Keep z at 1: a zero z scale breaks pixel-perfect canvas rendering
+        transform.localScale = new Vector3(s.x, s.y, 1f);
     }
 }

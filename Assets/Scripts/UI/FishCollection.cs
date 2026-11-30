@@ -15,7 +15,7 @@ public class FishCollection
 
     public static void Discover(TankType type, int index)
     {
-        if (TankManager.instance.database.tankSOs[(int)type].fishes.Count <= index || IsDiscovered(type, index))
+        if (index < 0 || discovered.Count <= (int)type || discovered[(int)type].Count <= index || IsDiscovered(type, index))
         {
             return;
         }

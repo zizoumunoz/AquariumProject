@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Pleco
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Pleco
-  sprite: {fileID: 5167706199879496267, guid: 495579fea0f8201448fe5f062a8abdf2, type: 3}
+  sprite: {fileID: 3058085789127528644, guid: f66e6db4583c3a245be7c625cb9b60a8, type: 3}
   diet: 3
   rarity: 1
   price: 150
