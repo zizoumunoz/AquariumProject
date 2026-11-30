@@ -1,12 +1,22 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class MarketPanel : MonoBehaviour
 {
     [SerializeField] private MarketSlotUI[] slots;
+    [SerializeField] private long refreshPrice;
+    [SerializeField] private Button refreshButton;
+    [SerializeField] private TextMeshProUGUI refreshPriceText;
     private void OnEnable()
     {
+        MoneyManager.Instance.moneyChanged += UpdateUI;
         MoneyManager.Instance.UpdateUI();
+    }
+    private void Awake()
+    {
+        refreshPriceText.text = $"${refreshPrice:N0}";
     }
     public void SetOffers(List<int> offers)
     {
@@ -23,5 +33,15 @@ public class MarketPanel : MonoBehaviour
             slots[i].Set(offers[i], i, timesBought[i]);
         }
         MoneyManager.Instance.UpdateUI();
+    }
+    public void Refresh()
+    {
+        MoneyManager.Instance.SpendMoney(refreshPrice);
+        MarketManager.instance.Refresh();
+        MoneyManager.Instance.UpdateUI();
+    }
+    public void UpdateUI(long money)
+    {
+        refreshButton.interactable = money >= refreshPrice;
     }
 }

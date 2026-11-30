@@ -66,7 +66,7 @@ public class BuyTankButton : MonoBehaviour
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
     }
-    public void UpdateUI(int money)
+    public void UpdateUI(long money)
     {
         SetTank();
     }

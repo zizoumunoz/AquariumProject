@@ -20,7 +20,7 @@ public class SaveAndLoad
     public class SaveFile
     {
         public List<Tank> tankList = new();
-        public int money;
+        public long money;
         public List<SaveDiscoved> discovered = new();
     }
     public static int slot = 0;
