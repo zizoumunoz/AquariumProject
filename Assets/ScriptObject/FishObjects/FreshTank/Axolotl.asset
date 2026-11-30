@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Axolotl
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Axolotl
-  sprite: {fileID: 2629135747056496516, guid: 017fdbbdd00c1d8479606d6ec2b629f9, type: 3}
+  sprite: {fileID: 21300000, guid: 017fdbbdd00c1d8479606d6ec2b629f9, type: 3}
   diet: 1
   rarity: 2
   price: 450
@@ -46,6 +46,7 @@ MonoBehaviour:
     happyAbove: 60
     happinessLossPerSecond: 2
     happinessGainPerSecond: 2
+    maxAlgaeLevel: 50
     fleeSpeedRatio: 0.9
     fleeDistance: 5
     fearMemoryTime: 0.5
