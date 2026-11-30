@@ -21,6 +21,6 @@ MonoBehaviour:
     pHLevel: 50
     salinity: 50
     light: 50
-  description: Deletes the mold
+  description: Scrapps the mold to clean the tank
   price: 10
   restrictPlacement: 0
