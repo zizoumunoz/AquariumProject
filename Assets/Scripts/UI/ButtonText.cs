@@ -31,7 +31,7 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     }
     private void OnDisable()
     {
-        SetReleased();
+        _isHeld = false;
     }
 
     private void Refresh()
@@ -40,7 +40,7 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         {
             SetPressed();
         }
-        else
+        else if(!_isHeld && _button.interactable)
         {
             SetReleased();
         }
