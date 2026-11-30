@@ -5,6 +5,7 @@ public class FishResizer : MonoBehaviour
 {
     private FishController fc;
     private int lastScale;
+    private Vector3 lastSize;
 
     private void Awake()
     {
@@ -13,10 +14,11 @@ public class FishResizer : MonoBehaviour
     }
     public void Update()
     {
-        if (lastScale != Settings.Instance.fishSize)
+        if (lastScale != Settings.Instance.fishSize || lastSize != transform.localScale)
         {
             lastScale = Settings.Instance.fishSize;
-            transform.localScale = 0.1f * fc.Size * lastScale * Vector3.one;
+            lastSize = 0.1f * fc.Size * lastScale * Vector3.one;
+            transform.localScale = lastSize;
         }
     }
 

@@ -41,4 +41,9 @@ public class FishSpawner : MonoBehaviour
         fish.Init(so, traitRules.RollChild(parentATraits, parentBTraits, MarketManager.instance.database));
         return true;
     }
+
+    public void SellFish()
+    {
+
+    }
 }
