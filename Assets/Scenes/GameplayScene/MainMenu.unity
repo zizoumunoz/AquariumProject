@@ -176,9 +176,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 4326872430171513394, guid: 0d9bbda5a8be05b49be4cc855ff666cf, type: 3}
+  m_Sprite: {fileID: -4359083679955202309, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1057,9 +1057,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 585679349008182817, guid: 0a9c5ea573a5001448f05ca01488906c, type: 3}
+  m_Sprite: {fileID: 2978859005288738119, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1562,9 +1562,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3040762595238011028, guid: 50c51f34382821b44bf3a608bbfa1bee, type: 3}
+  m_Sprite: {fileID: 1995634271976081862, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1637,7 +1637,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 585679349008182817, guid: 0a9c5ea573a5001448f05ca01488906c, type: 3}
+  m_Sprite: {fileID: 2978859005288738119, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1645,7 +1645,7 @@ MonoBehaviour:
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
-  m_UseSpriteMesh: 0
+  m_UseSpriteMesh: 1
   m_PixelsPerUnitMultiplier: 1
 --- !u!222 &488667116
 CanvasRenderer:
@@ -1789,9 +1789,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2057373684649788704, guid: 818bd0840cf28224b9d5ca7cdfdc813c, type: 3}
+  m_Sprite: {fileID: 3252332261462591115, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3009,9 +3009,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3040762595238011028, guid: 50c51f34382821b44bf3a608bbfa1bee, type: 3}
+  m_Sprite: {fileID: 1995634271976081862, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3948,9 +3948,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 4326872430171513394, guid: 0d9bbda5a8be05b49be4cc855ff666cf, type: 3}
+  m_Sprite: {fileID: -4359083679955202309, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -4203,9 +4203,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 4326872430171513394, guid: 0d9bbda5a8be05b49be4cc855ff666cf, type: 3}
+  m_Sprite: {fileID: -4359083679955202309, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -5510,9 +5510,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2057373684649788704, guid: 818bd0840cf28224b9d5ca7cdfdc813c, type: 3}
+  m_Sprite: {fileID: 3252332261462591115, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -5585,9 +5585,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 585679349008182817, guid: 0a9c5ea573a5001448f05ca01488906c, type: 3}
+  m_Sprite: {fileID: 2978859005288738119, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -6067,9 +6067,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2057373684649788704, guid: 818bd0840cf28224b9d5ca7cdfdc813c, type: 3}
+  m_Sprite: {fileID: 3252332261462591115, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -7187,9 +7187,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3040762595238011028, guid: 50c51f34382821b44bf3a608bbfa1bee, type: 3}
+  m_Sprite: {fileID: 1995634271976081862, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
