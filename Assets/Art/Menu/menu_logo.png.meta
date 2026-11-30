@@ -299,7 +299,14 @@ TextureImporter:
       pivot: {x: 0.5, y: 0.5}
       border: {x: 1, y: 1, z: 0, w: 1}
       customData: 
-      outline: []
+      outline:
+      - - {x: -24, y: 9.5}
+        - {x: -24, y: -22.5}
+        - {x: 25, y: -22.5}
+        - {x: 25, y: -12.5}
+        - {x: 23, y: -5.5}
+        - {x: 20, y: 21.5}
+        - {x: -21, y: 21.5}
       physicsShape: []
       tessellationDetail: 0
       bones: []
@@ -321,7 +328,16 @@ TextureImporter:
       pivot: {x: 0.5, y: 0.5}
       border: {x: 1, y: 1, z: 1, w: 1}
       customData: 
-      outline: []
+      outline:
+      - - {x: 21, y: -2}
+        - {x: 21, y: 15}
+        - {x: 20, y: 16}
+        - {x: 2, y: 22}
+        - {x: -20, y: 22}
+        - {x: -20, y: 0}
+        - {x: -18, y: -10}
+        - {x: -15, y: -22}
+        - {x: -2, y: -22}
       physicsShape: []
       tessellationDetail: 0
       bones: []
