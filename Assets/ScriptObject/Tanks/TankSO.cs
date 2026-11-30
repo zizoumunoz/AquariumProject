@@ -29,6 +29,7 @@ public class Tank
     public List<int> marketRoll = new();
     public List<int> timesBought = new();
     public float lastRefresh = 0;
+    public long refreshPrice = 1;
 }
 
 public enum TankType

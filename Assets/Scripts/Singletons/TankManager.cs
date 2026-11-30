@@ -86,7 +86,7 @@ public class TankManager : MonoBehaviour
         }
 
         MarketManager.instance.database = database.tankSOs[(int)tank.type];
-        MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought);
+        MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought, tank.refreshPrice);
         ScreenManager.instance.EmptyStack();
         MoneyManager.Instance.UpdateUI();
     }
@@ -164,5 +164,6 @@ public class TankManager : MonoBehaviour
         {
             database.activeTank.timesBought.Add(0);
         }
+        database.activeTank.refreshPrice = MarketManager.instance.panel.refreshPrice;
     }
 }
