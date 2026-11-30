@@ -77,4 +77,9 @@ public class FishPanel : MonoBehaviour
         fishHappiness.value = fish.Happiness;
         fishHunger.value = fish.Fullness;
     }
+    public void SellFish()
+    {
+        Destroy(fish.gameObject);
+        MoneyManager.Instance.AddMoney(fish.Price);
+    }
 }

@@ -40,4 +40,4 @@ MonoBehaviour:
     breedDistance: 1
     ageTime: 1
     poopInterval: 0.5
-  priceMultiplier: 0.75
+  priceMultiplier: 1

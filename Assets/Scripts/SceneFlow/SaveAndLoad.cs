@@ -1,17 +1,27 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using UnityEngine;
 
 public class SaveAndLoad
 {
     public static SaveFile save { get; private set; } = null;
+    [Serializable]
+    public class SaveDiscoved
+    {
+        public SaveDiscoved(List<bool> discovered)
+        {
+            this.discovered = discovered;
+        }
+        public List<bool> discovered = new();
+    }
+    [Serializable]
     public class SaveFile
     {
         public List<Tank> tankList = new();
-        public DateTime time;
         public int money;
-
+        public List<SaveDiscoved> discovered = new();
     }
     public static int slot = 0;
     private static string basePath = Settings.Instance.folder;
@@ -61,8 +71,8 @@ public class SaveAndLoad
         SaveFile save = new()
         {
             tankList = TankManager.instance.database.tanks,
-            time = DateTime.Now,
-            money = MoneyManager.Instance.money
+            money = MoneyManager.Instance.money,
+            discovered = FishCollection.discovered.Select(x => new SaveDiscoved(x)).ToList()
         };
         string dataToSave = JsonUtility.ToJson(save);
 
@@ -121,7 +131,6 @@ public class SaveAndLoad
         SaveFile save = new()
         {
             tankList = new(),
-            time = DateTime.Now,
             money = 0,
         };
         string dataToSave = JsonUtility.ToJson(save);
