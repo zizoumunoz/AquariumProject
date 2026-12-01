@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Scrapper
   m_EditorClassIdentifier: Assembly-CSharp::DecorationSO
   prefab: {fileID: 8970883506675488741, guid: e368e7444f79f9945b9fa8ec49c86ca5, type: 3}
-  sprite: {fileID: -108944422060230857, guid: 85c219d93ec4c4840b787e116b019313, type: 3}
+  sprite: {fileID: 8855183221015952277, guid: 52ac81a485a02354f9a7fb43c8f1d5c1, type: 3}
   currentAttibutes:
     oxigen: 50
     temperature: 50
