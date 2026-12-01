@@ -15,6 +15,6 @@ public class MoneyDisplay : MonoBehaviour
     }
     private void UpdateUI(long money)
     {
-        label.text = prefix + money.ToString();
+        label.text = prefix + money.ToString("e3");
     }
 }
