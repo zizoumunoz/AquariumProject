@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 50
-  description: Does stuff
+  description: The largest member of the dolphin family and a top predator of the oceans. Orcas live in family pods, each with its own dialect and hunting techniques.
   fishStatus:
     baseSize: 1
     nutrition: 25

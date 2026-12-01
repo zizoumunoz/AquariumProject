@@ -17,9 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 1
   price: 425
-  description: 'Muehehehe
-
-'
+  description: A long, snake-like fish that slips into crevices and hunts mostly at night. Some species travel thousands of kilometers across the ocean to spawn.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -153,7 +153,6 @@ Transform:
   - {fileID: 1895809340}
   - {fileID: 219019576}
   - {fileID: 1775161938}
-  - {fileID: 565490409}
   - {fileID: 741467299}
   - {fileID: 2034457005}
   m_Father: {fileID: 0}
@@ -1172,50 +1171,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!1 &565490408
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 565490409}
-  - component: {fileID: 565490410}
-  m_Layer: 0
-  m_Name: SellingManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &565490409
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 565490408}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 55165100}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &565490410
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 565490408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ecbbaaa2b2c0784ab7e9a154dc4d1b5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SellingManager
 --- !u!1 &592283172
 GameObject:
   m_ObjectHideFlags: 0
@@ -2750,7 +2705,7 @@ MonoBehaviour:
   foodRoot: {fileID: 1749155749}
   restRoot: {fileID: 1919581841}
   database: {fileID: 11400000, guid: ad695cf2b600dd24f959458957cb25d8, type: 2}
-  decoDatabase: {fileID: 0}
+  decoDatabase: {fileID: 11400000, guid: fdc4d4d039ec62f4a85df182a56ca99f, type: 2}
   tankUIPrefab: {fileID: 2326717166587735966, guid: 8950258c325cbe14094a7a6ce99ce6b1, type: 3}
   tankPanel: {fileID: 1875253026}
   fishPrefab: {fileID: 1011413437108166273, guid: 7834d18013485a4409663d4ddbaa3ca9, type: 3}
@@ -3781,6 +3736,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 013d2348c4f796a4b984050e325f5707, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneFlow
+  timeToSave: 300
 --- !u!114 &1356264455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6043,6 +5999,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f83b395ca68ecfa47858cc1c6a6fbcd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenManager
+  moneyOriginalPosition: {x: 0, y: 0, z: 0}
+  moneyDisplay: {fileID: 0}
+  buttons: []
 --- !u!1 &2044785689
 GameObject:
   m_ObjectHideFlags: 0
@@ -6296,7 +6255,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 565490410}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: SellingManager, Assembly-CSharp
         m_MethodName: SellFish
         m_Mode: 2

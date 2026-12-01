@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 2
   price: 50
-  description: Does stuff
+  description: A Caribbean fish with a purple front and a yellow back. It often swims upside down beneath ledges and inside caves.
   fishStatus:
     baseSize: 1
     nutrition: 25

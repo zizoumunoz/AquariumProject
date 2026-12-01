@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 0
   price: 142
-  description: Does stuff
+  description: The largest animal known to have ever lived, reaching about 30 meters long. It feeds almost entirely on tiny krill, eating several tons of them a day.
   fishStatus:
     baseSize: 1
     nutrition: 25

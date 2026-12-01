@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 2000000
-  description: Does stuff
+  description: A Brazilian sweet made from condensed milk and coconut, rolled in sugar and topped with a clove. Its name means "little kiss" in Portuguese.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 50
-  description: Does stuff
+  description: A livebearer from Central America named after the sword-shaped extension on the male's tail. It gives birth to live young instead of laying eggs.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 2
   rarity: 2
   price: 2147483647
-  description: Does stuff
+  description: A jelly bean has a soft center coated in many thin layers of sugar, then polished to a glossy shine. That coating is why it's crunchy on the outside and chewy inside.
   fishStatus:
     baseSize: 1
     nutrition: 25
