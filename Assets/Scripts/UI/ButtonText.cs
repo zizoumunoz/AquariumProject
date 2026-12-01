@@ -12,20 +12,12 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if (eventData.button != PointerEventData.InputButton.Left || !_button.interactable)
-        {
-            return;
-        }
         _isHeld = true;
         Refresh();
     }
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if (eventData.button != PointerEventData.InputButton.Left)
-        {
-            return;
-        }
         _isHeld = false;
         Refresh();
     }
@@ -40,7 +32,7 @@ public class ButtonText : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         {
             SetPressed();
         }
-        else if(!_isHeld && _button.interactable)
+        else if (!_isHeld && _button.interactable)
         {
             SetReleased();
         }

@@ -15,14 +15,14 @@ MonoBehaviour:
   type: 1
   sprite: {fileID: -216754732723819541, guid: b54408d062ff472458d8be8e818babb4, type: 3}
   startAttributes:
-    oxigen: 50
-    temperature: 50
-    algaeLevel: 0
-    pHLevel: 50
-    salinity: 0
-    light: 50
-  maxFish: 8
-  price: 1000
+    oxigen: 6
+    temperature: 45
+    algaeLevel: 10
+    pHLevel: 7
+    salinity: 30000
+    light: 40
+  maxFish: 10
+  price: 5000
   fishes:
   - {fileID: 11400000, guid: dcc0eb62b3a48ba4cb5f1b97cfd9d2c6, type: 2}
   - {fileID: 11400000, guid: 13d284decdf204947b2dbca1179b087e, type: 2}
