@@ -17,19 +17,9 @@ MonoBehaviour:
   diet: 1
   rarity: 2
   price: 450
-  description: 'a
+  description: 'Despite looking like a fish, it''s a salamander from the lakes near Mexico City. It can regrow lost limbs and even parts of its heart and brain.
 
-    a
-
-    a
-
-    a
-
-    a
-
-    a
-
-    a'
+'
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 2
   rarity: 0
   price: 305
-  description: Labubu?
+  description: It has three hearts, blue blood, and no bones, so it can squeeze through any gap bigger than its beak. It can also change its color and texture to blend into its surroundings.
   fishStatus:
     baseSize: 1
     nutrition: 25

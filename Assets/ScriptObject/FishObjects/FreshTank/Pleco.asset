@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 3
   rarity: 1
   price: 150
-  description: Does stuff
+  description: A suckermouth catfish from South America with armored plates and a mouth built to grip surfaces. It spends its days grazing on algae, which keeps tanks clean.
   fishStatus:
     baseSize: 0.5
     nutrition: 25

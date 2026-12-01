@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 2
   price: 400
-  description: :O
+  description: The largest of all rays, with a wingspan that can top seven meters. It glides through open water filtering plankton and has one of the largest brains among fish.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 20
-  description: Does stuff
+  description: Not a true eel, but a spiny eel from the rivers of Southeast Asia that can grow close to one meter long. It spends the day buried in the sand and hunts at night.
   fishStatus:
     baseSize: 1
     nutrition: 25

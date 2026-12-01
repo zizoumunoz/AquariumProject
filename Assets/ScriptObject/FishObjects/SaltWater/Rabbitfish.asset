@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 35
-  description: Does stuff
+  description: Named for its small, rabbit-like snout. It grazes on algae and has venomous spines in its fins for defense.
   fishStatus:
     baseSize: 1
     nutrition: 25

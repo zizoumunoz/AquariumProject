@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 25
-  description: Does stuff
+  description: A bright yellow reef fish native to the waters around Hawaii. It grazes on algae, which helps keep corals clean, and can fade to a dull color at night.
   fishStatus:
     baseSize: 1
     nutrition: 25
