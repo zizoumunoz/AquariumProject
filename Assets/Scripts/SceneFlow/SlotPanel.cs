@@ -28,7 +28,7 @@ public class SlotPanel : MonoBehaviour
 
             SaveAndLoad.SaveFile save = SaveAndLoad.save;
 
-            slots[i].moneyNumber.text = $"${save.money}";
+            slots[i].moneyNumber.text = $"${save.money:e2}";
             slots[i].tankNumber.text = $"{save.tankList.Count}";
 
             int fishCount = 0;

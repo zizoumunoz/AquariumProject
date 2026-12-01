@@ -94,7 +94,7 @@ public class AlbumScript : MonoBehaviour
 
     private void SetPageNumberText()
     {
-        _pageNumber.text = _currentPage.ToString();
+        _pageNumber.text = _currentPage.ToString() + "/" + _totalPages.ToString();
     }
 
     public void SetNextPage()
@@ -155,6 +155,7 @@ public class AlbumScript : MonoBehaviour
             }
             else
             {
+                _albumPanels[i].SetFish(TankManager.instance.database.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
                 _albumPanels[i].SetUndiscovered();
             }
         }
