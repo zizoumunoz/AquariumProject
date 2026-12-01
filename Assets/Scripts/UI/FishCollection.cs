@@ -8,14 +8,19 @@ public class FishCollection
     private static TankDatabase database;
     public static List<List<bool>> discovered { get; private set; } = new();
     public static event Action FishDiscovered;
+    private static bool InRange(TankType type, int index)
+    {
+        return index >= 0 && (int)type < discovered.Count && index < discovered[(int)type].Count;
+    }
+
     public static bool IsDiscovered(TankType type, int index)
     {
-        return discovered[(int)type][index];
+        return InRange(type, index) && discovered[(int)type][index];
     }
 
     public static void Discover(TankType type, int index)
     {
-        if (index < 0 || discovered.Count <= (int)type || discovered[(int)type].Count <= index || IsDiscovered(type, index))
+        if (!InRange(type, index) || IsDiscovered(type, index))
         {
             return;
         }
@@ -23,9 +28,16 @@ public class FishCollection
         FishDiscovered?.Invoke();
     }
 
+    // Reset progress for a new game, keeping one list per tank so the album and Discover keep working
     public static void Clear()
     {
-        discovered.Clear();
+        foreach (List<bool> tank in discovered)
+        {
+            for (int i = 0; i < tank.Count; i++)
+            {
+                tank[i] = false;
+            }
+        }
     }
 
     // Reset list when game starts
