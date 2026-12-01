@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 1
   price: -202
-  description: Does stuff
+  description: It perches motionless on coral like a hawk, then darts out to ambush small shrimp and fish. It has no swim bladder, so it rests on the coral instead of floating.
   fishStatus:
     baseSize: 1
     nutrition: 25

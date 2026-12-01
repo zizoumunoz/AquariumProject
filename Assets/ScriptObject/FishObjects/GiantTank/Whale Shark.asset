@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 0
   price: 130
-  description: Whale Shark?
+  description: The largest fish in the world, growing up to about 12 meters long, yet it feeds mostly on plankton. Its spot pattern is unique to each individual, like a fingerprint.
   fishStatus:
     baseSize: 1
     nutrition: 25

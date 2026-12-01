@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 1
   price: 90000000
-  description: Does stuff
+  description: Hard candy is made by boiling sugar syrup until almost all the water is gone. Once it cools, it hardens into a glass-like treat.
   fishStatus:
     baseSize: 1
     nutrition: 25

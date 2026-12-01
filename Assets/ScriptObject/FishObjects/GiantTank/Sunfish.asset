@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 2
   rarity: 1
   price: 50
-  description: OMEGA LOL
+  description: The heaviest bony fish in the world, with a body that looks like a giant swimming head. It often floats on its side at the surface and feeds largely on jellyfish.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 50
-  description: Does stuff
+  description: A surgeonfish with a sharp, scalpel-like spine near its tail that it uses for defense. It lives on Indo-Pacific coral reefs and feeds on algae and plankton.
   fishStatus:
     baseSize: 1
     nutrition: 25

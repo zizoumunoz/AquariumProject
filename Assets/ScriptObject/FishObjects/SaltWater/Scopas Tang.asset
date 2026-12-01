@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 40
-  description: Does stuff
+  description: A brown tang from the Indo-Pacific that grazes on reef algae. It can be very territorial and defends its patch of reef from other fish.
   fishStatus:
     baseSize: 1
     nutrition: 25
