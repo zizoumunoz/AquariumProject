@@ -15,6 +15,6 @@ public class MoneyDisplay : MonoBehaviour
     }
     private void UpdateUI(long money)
     {
-        label.text = prefix + money.ToString("e3");
+        label.text = prefix + (money > 999999999 ? money.ToString("e3") : money);
     }
 }
