@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Snail
   m_EditorClassIdentifier: Assembly-CSharp::DecorationSO
   prefab: {fileID: 4241136700056786607, guid: 62006cab018abbc4180c4cf6d17449e0, type: 3}
-  sprite: {fileID: 585679349008182817, guid: 0a9c5ea573a5001448f05ca01488906c, type: 3}
+  sprite: {fileID: 2978859005288738119, guid: 79e4a4fdff186cf428b7f4dc968952d6, type: 3}
   currentAttibutes:
     oxigen: 50
     temperature: 50
