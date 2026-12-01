@@ -485,7 +485,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 100549675155631416, guid: 7dfebc6b2835f734bb723742f94cd260, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -512,6 +512,7 @@ MonoBehaviour:
   priceLabel: {fileID: 1522008361544973964}
   buyButton: {fileID: 9149974724141177678}
   fish: {fileID: 0}
+  SOindex: 0
   starHolder: {fileID: 8789009543203605513}
   timesBought: 0
 --- !u!1 &7649109936544862651
