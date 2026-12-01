@@ -21,6 +21,12 @@ public class AlbumScript : MonoBehaviour
     [SerializeField] private AlbumPanel[] _albumPanels;
     [SerializeField] private FishLorePanel _lorePanel;
 
+    [Header("Tabs")]
+    // One tab per tank, in TankType order. The current tank's tab is raised above the others.
+    [SerializeField] private RectTransform[] _tabs;
+    [SerializeField] private float _tabRaisedY = -5f;
+    [SerializeField] private float _tabLoweredY = -10f;
+
     private void Awake()
     {
         foreach (AlbumPanel panel in _albumPanels)
@@ -73,6 +79,26 @@ public class AlbumScript : MonoBehaviour
         foreach (AlbumPanel panel in _albumPanels)
         {
             panel.gameObject.SetActive(!isEmpty);
+        }
+
+        UpdateTabs(tankIndex);
+    }
+
+    private void UpdateTabs(int activeTankIndex)
+    {
+        if (_tabs == null)
+        {
+            return;
+        }
+        for (int i = 0; i < _tabs.Length; i++)
+        {
+            if (_tabs[i] == null)
+            {
+                continue;
+            }
+            Vector2 position = _tabs[i].anchoredPosition;
+            position.y = i == activeTankIndex ? _tabRaisedY : _tabLoweredY;
+            _tabs[i].anchoredPosition = position;
         }
     }
 
