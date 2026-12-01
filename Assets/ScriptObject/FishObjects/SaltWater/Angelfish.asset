@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 2
   rarity: 0
   price: 15
-  description: Does stuff
+  description: Marine angelfish are known for their bright colors and flattened bodies. Many species look completely different as juveniles than as adults.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -25,7 +25,7 @@ public class Settings
         folder = Application.persistentDataPath;
 #endif
 
-        animationDuration = 1.0f;
+        animationDuration = 0.2f;
         fishSize = 10;
         decorationSize = 10;
         algaeSize = 10;

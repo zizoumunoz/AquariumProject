@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 2
   rarity: 1
   price: 200
-  description: Does stuff
+  description: It has no brain, heart, or bones, and its body is about 95% water. Jellyfish have drifted through the oceans for over 500 million years.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 50
-  description: Does stuff
+  description: Its fan-like fins hide venomous spines, and it herds small fish into corners before striking. It's native to the Indo-Pacific but is an invasive pest in the Atlantic.
   fishStatus:
     baseSize: 1
     nutrition: 25

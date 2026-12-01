@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 70
-  description: Does stuff
+  description: Its beak-like teeth scrape algae off coral, and it grinds the rock into fine sand that ends up on tropical beaches. At night, some species sleep inside a bubble of mucus.
   fishStatus:
     baseSize: 1
     nutrition: 25

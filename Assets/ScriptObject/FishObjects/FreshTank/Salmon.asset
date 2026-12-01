@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 1
   price: 250
-  description: Does stuff
+  description: It's born in freshwater, swims out to sea, then returns to the river where it was born to spawn. It finds its way home using its sense of smell.
   fishStatus:
     baseSize: 1
     nutrition: 25

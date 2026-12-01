@@ -11,6 +11,7 @@ public class AlbumPanel : MonoBehaviour, IPointerClickHandler
     [SerializeField] private TMP_Text _fishName;
     [SerializeField] private FishSO _fish;
     [SerializeField] private Sprite _undiscoveredSprite;
+    [SerializeField] private bool _undiscovered;
 
     // Event so that when a panel is clicked, it sends a message to the LorePanelScreen
     // to display the fish's info.
@@ -19,7 +20,7 @@ public class AlbumPanel : MonoBehaviour, IPointerClickHandler
     // called when slot is clicked
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (eventData.button != PointerEventData.InputButton.Left)
+        if (eventData.button != PointerEventData.InputButton.Left || _undiscovered)
         {
             return;
         }
@@ -30,7 +31,9 @@ public class AlbumPanel : MonoBehaviour, IPointerClickHandler
     }
     public void SetFish(FishSO fishData)
     {
+        _undiscovered = false;
         _fish = fishData;
+        _fishImage.color = Color.white;
         _fishImage.sprite = _fish.sprite;
         _fishImage.preserveAspect = true;
         _fishName.text = _fish.fishName;
@@ -38,10 +41,8 @@ public class AlbumPanel : MonoBehaviour, IPointerClickHandler
 
     public void SetUndiscovered()
     {
-        _fish = null;
-        _fishImage.sprite = _undiscoveredSprite;
-        _fishImage.preserveAspect = true;
+        _undiscovered = true;
+        _fishImage.color = Color.black;
         _fishName.text = "Not Discovered";
-
     }
 }

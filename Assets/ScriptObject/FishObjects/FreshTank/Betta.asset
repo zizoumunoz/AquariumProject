@@ -17,17 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 20
-  description: 'b
-
-    b
-
-    b
-
-    b
-
-    b
-
-    b'
+  description: Also called the Siamese fighting fish, it comes from the shallow waters of Southeast Asia. Males defend their territory fiercely, and a special organ lets them breathe air at the surface.
   fishStatus:
     baseSize: 1
     nutrition: 25

@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 1
   rarity: 2
   price: 50
-  description: Does stuff
+  description: Many species have a false eyespot near the tail to confuse predators. They are also known for pairing up with a single partner for years.
   fishStatus:
     baseSize: 1
     nutrition: 25

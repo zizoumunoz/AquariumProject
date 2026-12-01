@@ -8,7 +8,8 @@ public class FishPanel : MonoBehaviour
     public FishController fish;
     [SerializeField] private PanelAnimator panel;
     [SerializeField] private TextMeshProUGUI fishName;
-    [SerializeField] private TextMeshProUGUI fishDescription;
+    [SerializeField] private TextMeshProUGUI fishStats;
+    [SerializeField] private TextMeshProUGUI fishStatsValues;
     [SerializeField] private TextMeshProUGUI fishDiet;
     [SerializeField] private TextMeshProUGUI fishPrice;
     [SerializeField] private Slider fishHappiness;
@@ -26,7 +27,16 @@ public class FishPanel : MonoBehaviour
         }
 
         fishName.text = fish.data.fishName;
-        fishDescription.text = fish.data.description;
+        fishStats.text =
+            $"Size:\n\n" +
+            $"Speed:\n\n" +
+            $"Age:\n\n" +
+            $"Is Hungry:\n\n";
+        fishStatsValues.text =
+            $"\n{fish.Size}\n" +
+            $"\n{fish.CurrentSpeed}\n" +
+            $"\n{fish.CurrentAge}\n" +
+            $"\n{fish.IsHungry}\n";
         fishDiet.text = fish.data.diet.ToString();
         fishPrice.text = fish.Price.ToString();
 
@@ -76,6 +86,16 @@ public class FishPanel : MonoBehaviour
         fishCam.orthographicSize = fish.Size;
         fishHappiness.value = fish.Happiness;
         fishHunger.value = fish.Fullness;
+        fishStats.text =
+            $"Size:\n\n" +
+            $"Speed:\n\n" +
+            $"Age:\n\n" +
+            $"Is Hungry:\n\n";
+        fishStatsValues.text =
+            $"\n{fish.Size}\n" +
+            $"\n{fish.CurrentSpeed}\n" +
+            $"\n{fish.CurrentAge}\n" +
+            $"\n{fish.IsHungry}\n";
     }
     public void SellFish()
     {

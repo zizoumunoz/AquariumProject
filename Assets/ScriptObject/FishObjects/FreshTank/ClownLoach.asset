@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 180
-  description: Does stuff
+  description: A social fish from the rivers of Indonesia that prefers to live in groups. It can make clicking sounds and live for over 20 years.
   fishStatus:
     baseSize: 1
     nutrition: 25

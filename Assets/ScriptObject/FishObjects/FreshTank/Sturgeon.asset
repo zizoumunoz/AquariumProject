@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 110
-  description: Does stuff
+  description: A living fossil whose family has barely changed in over 200 million years. Some species can live for more than a century and grow several meters long.
   fishStatus:
     baseSize: 1
     nutrition: 25

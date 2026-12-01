@@ -17,7 +17,7 @@ MonoBehaviour:
   diet: 0
   rarity: 0
   price: 50
-  description: Does stuff
+  description: A gummy worm is a chewy, gelatin-based candy. Many gummies are shaped by pouring warm syrup into molds pressed into cornstarch.
   fishStatus:
     baseSize: 1
     nutrition: 25
