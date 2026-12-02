@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-[FilePath("Assets", FilePathAttribute.Location.ProjectFolder)]
+
 public class TankDatabase : ScriptableObject
 {
     private static TankDatabase Instance;

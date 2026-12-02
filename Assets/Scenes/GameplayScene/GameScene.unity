@@ -2569,6 +2569,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3059394241109537737, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -26.25003
+      objectReference: {fileID: 0}
     - target: {fileID: 3233985199901850270, guid: 7e5f7ea710a96ab4386daae4a5ef0fae, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -3107,7 +3111,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 290a58c1812ceab498057acd6d74a6f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TankManager
-  sr: {fileID: 0}
+  sr: {fileID: 1910999360}
   fishRoot: {fileID: 2044785690}
   decoRoot: {fileID: 1701980806}
   foodRoot: {fileID: 1749155749}
@@ -3409,7 +3413,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: v1.1.0-beta
+  m_text: v1.1.1-beta
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -6359,12 +6363,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -99
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8621088231950144865, guid: 55788a1bc592ee94d83b75793b429a11, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 55788a1bc592ee94d83b75793b429a11, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 5.18, y: 3.48}
+  m_DrawMode: 2
+  m_Size: {x: 20, y: 11.25}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -6799,7 +6803,7 @@ MonoBehaviour:
   m_AssetsPPU: 32
   m_RefResolutionX: 640
   m_RefResolutionY: 360
-  m_CropFrame: 0
+  m_CropFrame: 4
   m_GridSnapping: 0
   m_FilterMode: 0
   m_UpscaleRT: 0
@@ -7408,6 +7412,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2034457006}
+    - target: {fileID: 5878790088012602580, guid: 86efff7fae57ea440b23e9d19dbbd352, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -25.00003
+      objectReference: {fileID: 0}
     - target: {fileID: 6298423711766054730, guid: 86efff7fae57ea440b23e9d19dbbd352, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1
@@ -7431,6 +7439,10 @@ PrefabInstance:
     - target: {fileID: 6606361574031848372, guid: 86efff7fae57ea440b23e9d19dbbd352, type: 3}
       propertyPath: m_Color.r
       value: 0.8962264
+      objectReference: {fileID: 0}
+    - target: {fileID: 6912706889257732900, guid: 86efff7fae57ea440b23e9d19dbbd352, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -25.00003
       objectReference: {fileID: 0}
     - target: {fileID: 7191841301928995411, guid: 86efff7fae57ea440b23e9d19dbbd352, type: 3}
       propertyPath: m_AnchorMax.x
@@ -7512,6 +7524,10 @@ PrefabInstance:
     - target: {fileID: 90335121573955435, guid: 5e631436db3545f44875865d4d3793eb, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2034123556228695532, guid: 5e631436db3545f44875865d4d3793eb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -25.00003
       objectReference: {fileID: 0}
     - target: {fileID: 6109698569048256222, guid: 5e631436db3545f44875865d4d3793eb, type: 3}
       propertyPath: m_Name
@@ -7687,6 +7703,10 @@ PrefabInstance:
     - target: {fileID: 1881927069990450314, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -68.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152107792136328412, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -22.50003
       objectReference: {fileID: 0}
     - target: {fileID: 2512336698462207545, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
