@@ -24,3 +24,4 @@ MonoBehaviour:
   description: Scrapps the mold to clean the tank
   price: 10
   restrictPlacement: 0
+  id: scrapper

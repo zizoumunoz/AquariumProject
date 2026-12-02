@@ -36,13 +36,13 @@ public class AlbumPanel : MonoBehaviour, IPointerClickHandler
         _fishImage.color = Color.white;
         _fishImage.sprite = _fish.sprite;
         _fishImage.preserveAspect = true;
-        _fishName.text = _fish.fishName;
+        _fishName.text = _fish.DisplayName;
     }
 
     public void SetUndiscovered()
     {
         _undiscovered = true;
         _fishImage.color = Color.black;
-        _fishName.text = "Not Discovered";
+        _fishName.text = Localization.Get("ui.not_discovered");
     }
 }

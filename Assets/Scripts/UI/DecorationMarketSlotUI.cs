@@ -26,8 +26,8 @@ public class DecorationMarketSlotUI : MonoBehaviour
     {
         deco = so;
         decoImage.sprite = so.sprite;
-        nameLabel.text = so.name;
-        descriptionLabel.text = so.description;
+        nameLabel.text = so.DisplayName;
+        descriptionLabel.text = so.DisplayDescription;
         priceLabel.text = "$" + so.price;
     }
 
