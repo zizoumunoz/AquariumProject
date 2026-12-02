@@ -26,18 +26,18 @@ public class FishPanel : MonoBehaviour
             ScreenManager.instance.OpenScreen(panel);
         }
 
-        fishName.text = fish.data.fishName;
+        fishName.text = fish.data.DisplayName;
         fishStats.text =
-            $"Size:\n\n" +
-            $"Speed:\n\n" +
-            $"Age:\n\n" +
-            $"Is Hungry:\n\n";
+            $"{Localization.Get("ui.size")}:\n\n" +
+            $"{Localization.Get("ui.speed")}:\n\n" +
+            $"{Localization.Get("ui.age")}:\n\n" +
+            $"{Localization.Get("ui.is_hungry")}:\n\n";
         fishStatsValues.text =
             $"\n{fish.Size}\n" +
             $"\n{fish.CurrentSpeed}\n" +
             $"\n{fish.CurrentAge}\n" +
             $"\n{fish.IsHungry}\n";
-        fishDiet.text = fish.data.diet.ToString();
+        fishDiet.text = fish.data.DisplayDiet;
         fishPrice.text = fish.Price.ToString();
 
         for (int i = 0; i < fish.traits.Count; i++)
@@ -55,7 +55,7 @@ public class FishPanel : MonoBehaviour
             Color c = fish.traits[i].traitColor;
             trait.GetComponent<Image>().color = c;
             TextMeshProUGUI text = trait.GetChild(0).GetComponent<TextMeshProUGUI>();
-            text.text = fish.traits[i].traitName;
+            text.text = fish.traits[i].DisplayName;
             text.color = ((c.r * 0.299f + c.g * 0.587f + c.b * 0.114f) > 0.5f) ? Color.black : Color.white;
         }
 
@@ -87,10 +87,10 @@ public class FishPanel : MonoBehaviour
         fishHappiness.value = fish.Happiness;
         fishHunger.value = fish.Fullness;
         fishStats.text =
-            $"Size:\n\n" +
-            $"Speed:\n\n" +
-            $"Age:\n\n" +
-            $"Is Hungry:\n\n";
+            $"{Localization.Get("ui.size")}:\n\n" +
+            $"{Localization.Get("ui.speed")}:\n\n" +
+            $"{Localization.Get("ui.age")}:\n\n" +
+            $"{Localization.Get("ui.is_hungry")}:\n\n";
         fishStatsValues.text =
             $"\n{fish.Size}\n" +
             $"\n{fish.CurrentSpeed}\n" +

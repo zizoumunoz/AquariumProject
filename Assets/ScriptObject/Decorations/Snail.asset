@@ -24,3 +24,4 @@ MonoBehaviour:
   description: Eats the fishes' poop
   price: 100
   restrictPlacement: 1
+  id: snail

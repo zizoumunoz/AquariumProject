@@ -41,3 +41,4 @@ MonoBehaviour:
     ageTime: 1
     poopInterval: 0.5
   priceMultiplier: 1
+  id: pooper
