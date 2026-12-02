@@ -4801,8 +4801,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LanguageDebugSwitcher
   languages:
-  - en
+  - en-Canada
   - pt-BR
+  - fr
+  - es
 --- !u!1 &1562173518
 GameObject:
   m_ObjectHideFlags: 0
