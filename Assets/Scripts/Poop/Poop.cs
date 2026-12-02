@@ -50,8 +50,8 @@ public class Poop : MonoBehaviour
     }
     public void Dissolve()
     {
-        TankManager.activeTank.currentAttibutes.algaeLevel =
-            Mathf.Min(100, TankManager.activeTank.currentAttibutes.algaeLevel + 1);
+        TankDatabase.instance.activeTank.currentAttibutes.algaeLevel =
+            Mathf.Min(100, TankDatabase.instance.activeTank.currentAttibutes.algaeLevel + 1);
         Destroy(gameObject);
     }
 }

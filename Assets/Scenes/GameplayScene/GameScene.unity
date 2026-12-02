@@ -3084,7 +3084,6 @@ MonoBehaviour:
   decoRoot: {fileID: 1701980806}
   foodRoot: {fileID: 1749155749}
   restRoot: {fileID: 1919581841}
-  database: {fileID: 11400000, guid: ad695cf2b600dd24f959458957cb25d8, type: 2}
   decoDatabase: {fileID: 11400000, guid: fdc4d4d039ec62f4a85df182a56ca99f, type: 2}
   tankUIPrefab: {fileID: 2326717166587735966, guid: 8950258c325cbe14094a7a6ce99ce6b1, type: 3}
   tankPanel: {fileID: 1875253026}
@@ -3382,7 +3381,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: v0.9.0-alpha
+  m_text: v1.1.0-beta
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4741,7 +4740,7 @@ GameObject:
   - component: {fileID: 1562173520}
   m_Layer: 8
   m_Name: WallR
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4819,7 +4818,7 @@ GameObject:
   - component: {fileID: 1597512083}
   m_Layer: 8
   m_Name: WallL
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

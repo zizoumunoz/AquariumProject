@@ -9,14 +9,13 @@ public class TankStatisticsUI : MonoBehaviour
     public Slider pHLevel;
     public Slider salinity;
     public Slider light;
-    public TankDatabase database;
     void Update()
     {
-        oxigen.value = database.activeTank.currentAttibutes.oxigen;
-        temperature.value = database.activeTank.currentAttibutes.temperature;
-        algaeLevel.value = database.activeTank.currentAttibutes.algaeLevel;
-        pHLevel.value = database.activeTank.currentAttibutes.pHLevel;
-        salinity.value = database.activeTank.currentAttibutes.salinity;
-        light.value = database.activeTank.currentAttibutes.light;
+        oxigen.value = TankDatabase.instance.activeTank.currentAttibutes.oxigen;
+        temperature.value = TankDatabase.instance.activeTank.currentAttibutes.temperature;
+        algaeLevel.value = TankDatabase.instance.activeTank.currentAttibutes.algaeLevel;
+        pHLevel.value = TankDatabase.instance.activeTank.currentAttibutes.pHLevel;
+        salinity.value = TankDatabase.instance.activeTank.currentAttibutes.salinity;
+        light.value = TankDatabase.instance.activeTank.currentAttibutes.light;
     }
 }

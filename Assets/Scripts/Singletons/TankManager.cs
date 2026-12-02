@@ -10,14 +10,6 @@ public class TankManager : MonoBehaviour
     public Transform foodRoot;
     public Transform restRoot;
     public static TankManager instance;
-    public static Tank activeTank
-    {
-        get
-        {
-            return instance.database.activeTank;
-        }
-    }
-    public TankDatabase database;
     public DecorationsDatabaseSO decoDatabase;
     [SerializeField] private UITankController tankUIPrefab;
     [SerializeField] private Transform tankPanel;
@@ -25,28 +17,28 @@ public class TankManager : MonoBehaviour
     private void Awake()
     {
         instance = this;
-        database.tanks.Clear();
+        TankDatabase.instance.tanks.Clear();
     }
     private void Start()
     {
         if (SaveAndLoad.save != null)
         {
-            database.tanks = SaveAndLoad.save.tankList;
-            for (int i = 0; i < database.tanks.Count; i++)
+            TankDatabase.instance.tanks = SaveAndLoad.save.tankList;
+            for (int i = 0; i < TankDatabase.instance.tanks.Count; i++)
             {
-                database.tanks[i].lastRefresh = 0;
+                TankDatabase.instance.tanks[i].lastRefresh = 0;
             }
-            LoadNewTank(database.tanks[^1]);
+            LoadNewTank(TankDatabase.instance.tanks[^1]);
         }
         else
         {
-            CreateTank(database.tankSOs[0]);
+            CreateTank(TankDatabase.instance.tankSOs[0]);
         }
         MarketManager.instance.rolled += AssignTankRoll;
     }
     public void LoadNewTank(Tank tank)
     {
-        sr.sprite = database.tankSOs[(int)tank.type].sprite;
+        sr.sprite = TankDatabase.instance.tankSOs[(int)tank.type].sprite;
 
         SaveTankData();
 
@@ -67,7 +59,7 @@ public class TankManager : MonoBehaviour
             Destroy(rest.gameObject);
         }
 
-        database.activeTank = tank;
+        TankDatabase.instance.activeTank = tank;
 
         foreach (SaveFish saveFish in tank.fishes)
         {
@@ -75,9 +67,9 @@ public class TankManager : MonoBehaviour
             List<TraitSO> traits = new();
             for (int i = 0; i < saveFish.traits.Count; i++)
             {
-                traits.Add(database.tankSOs[(int)tank.type].traits[saveFish.traits[i]]);
+                traits.Add(TankDatabase.instance.tankSOs[(int)tank.type].traits[saveFish.traits[i]]);
             }
-            newFish.Init(database.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
+            newFish.Init(TankDatabase.instance.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
                 traits, saveFish.growTimer);
         }
         foreach (SaveDecoration saveDecoration in tank.decorations)
@@ -85,7 +77,7 @@ public class TankManager : MonoBehaviour
             DecorationSpawner.instance.Spawn(decoDatabase.decorations[saveDecoration.baseDecoration], saveDecoration.pos);
         }
 
-        MarketManager.instance.database = database.tankSOs[(int)tank.type];
+        MarketManager.instance.database = TankDatabase.instance.tankSOs[(int)tank.type];
         MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought, tank.refreshPrice);
         ScreenManager.instance.EmptyStack();
         MoneyManager.Instance.UpdateUI();
@@ -94,7 +86,7 @@ public class TankManager : MonoBehaviour
     {
         SaveTankData();
         int maxTanksUIIndex = tankPanel.childCount;
-        for (int i = 0; i < database.tanks.Count; i++)
+        for (int i = 0; i < TankDatabase.instance.tanks.Count; i++)
         {
             UITankController tankController;
             if (i < maxTanksUIIndex - 1)
@@ -105,31 +97,31 @@ public class TankManager : MonoBehaviour
             {
                 tankController = Instantiate(tankUIPrefab, tankPanel);
             }
-            tankController.UpdateTank(database.tanks[i]);
+            tankController.UpdateTank(TankDatabase.instance.tanks[i]);
         }
         Transform shopButton = tankPanel.GetChild(maxTanksUIIndex - 1);
         shopButton.SetAsLastSibling();
     }
     public void SaveTankData()
     {
-        database.activeTank.fishes.Clear();
+        TankDatabase.instance.activeTank.fishes.Clear();
         foreach (Transform fish in fishRoot)
         {
             FishController controller = fish.GetComponent<FishController>();
             List<int> saveTraits = new();
             for (int i = 0; i < controller.traits.Count; i++)
             {
-                saveTraits.Add(database.tankSOs[(int)database.activeTank.type].traits.IndexOf(controller.traits[i]));
+                saveTraits.Add(TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].traits.IndexOf(controller.traits[i]));
             }
             SaveFish saveFish = new()
             {
-                baseFish = database.tankSOs[(int)database.activeTank.type].fishes.IndexOf(controller.data),
+                baseFish = TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].fishes.IndexOf(controller.data),
                 traits = saveTraits,
                 growTimer = controller.GrowTimer,
             };
-            database.activeTank.fishes.Add(saveFish);
+            TankDatabase.instance.activeTank.fishes.Add(saveFish);
         }
-        database.activeTank.decorations.Clear();
+        TankDatabase.instance.activeTank.decorations.Clear();
         foreach (Transform deco in decoRoot)
         {
             DecorationSOHolder holder = deco.GetComponent<DecorationSOHolder>();
@@ -138,32 +130,31 @@ public class TankManager : MonoBehaviour
                 baseDecoration = decoDatabase.decorations.IndexOf(holder.so),
                 pos = deco.position
             };
-            database.activeTank.decorations.Add(saveDeco);
+            TankDatabase.instance.activeTank.decorations.Add(saveDeco);
         }
     }
     public void CreateTank(TankSO tank)
     {
-        database.tanks.Add(new Tank
+        TankDatabase.instance.tanks.Add(new Tank
         {
             currentAttibutes = new(tank.startAttributes),
             type = tank.type,
-            maxFish = tank.maxFish,
             marketRoll = MarketManager.instance.PickOffers(tank),
             lastRefresh = Time.time,
             timesBought = { 0, 0, 0, 0, 0, 0 }
         });
         ScreenManager.instance.EmptyStack();
-        LoadNewTank(database.tanks[^1]);
+        LoadNewTank(TankDatabase.instance.tanks[^1]);
     }
     public void AssignTankRoll(List<int> rolledFishes)
     {
-        database.activeTank.marketRoll = rolledFishes;
-        database.activeTank.lastRefresh = Time.time;
-        database.activeTank.timesBought = new();
+        TankDatabase.instance.activeTank.marketRoll = rolledFishes;
+        TankDatabase.instance.activeTank.lastRefresh = Time.time;
+        TankDatabase.instance.activeTank.timesBought = new();
         for (int i = 0; i < rolledFishes.Count; i++)
         {
-            database.activeTank.timesBought.Add(0);
+            TankDatabase.instance.activeTank.timesBought.Add(0);
         }
-        database.activeTank.refreshPrice = MarketManager.instance.panel.refreshPrice;
+        TankDatabase.instance.activeTank.refreshPrice = MarketManager.instance.panel.refreshPrice;
     }
 }

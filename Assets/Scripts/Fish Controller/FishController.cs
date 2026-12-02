@@ -43,7 +43,7 @@ public class FishController : MonoBehaviour
     public void Init(FishSO so, List<TraitSO> newTraits = null, float growTimer = -1f)
     {
         data = so;
-        FishCollection.Discover(TankManager.activeTank.type, TankManager.instance.database.tankSOs[(int)TankManager.activeTank.type].fishes.FindIndex(x => x == so));
+        FishCollection.Discover(TankDatabase.instance.activeTank.type, TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].fishes.FindIndex(x => x == so));
         traits = new List<TraitSO>(newTraits);
 
         foreach (TraitSO trait in traits)
