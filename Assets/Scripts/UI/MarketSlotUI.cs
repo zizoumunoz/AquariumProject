@@ -26,6 +26,20 @@ public class MarketSlotUI : MonoBehaviour
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
     }
+    private void OnEnable()
+    {
+        Localization.OnLanguageChanged += RefreshName;
+    }
+
+    private void OnDisable()
+    {
+        Localization.OnLanguageChanged -= RefreshName;
+    }
+
+    private void RefreshName()
+    {
+        if (fish != null) nameLabel.text = fish.DisplayName;
+    }
 
     public void Set(int so, int shopIndex, int timesBought = 0)
     {
@@ -34,7 +48,7 @@ public class MarketSlotUI : MonoBehaviour
         this.timesBought = timesBought;
         fishImage.sprite = fish.sprite;
         fishImage.preserveAspect = true;
-        nameLabel.text = fish.fishName;
+        nameLabel.text = fish.DisplayName;
         priceLabel.text = "$" + fish.price;
         foreach (Transform star in starHolder)
         {

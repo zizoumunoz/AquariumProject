@@ -34,6 +34,22 @@ public class FishSO : ScriptableObject
     public int price = 50;
     [TextArea] public string description = "Does stuff";
     public FishStatus fishStatus = new();
+
+    [Header("Localization")]
+    public string id;
+    public string DisplayName => Localization.Get("fish." + id + ".name");
+    public string DisplayDescription => Localization.Get("fish." + id + ".desc");
+
+    public string DisplayDiet => Localization.Get("diet." + diet switch
+    {
+        FishDiet.Herbivore => "herbivore",
+        FishDiet.Carnivore => "carnivore",
+        FishDiet.Omnivore => "omnivore",
+        _ => "algae_eater"
+    });
+
+    public string DisplayRarity => Localization.Get("rarity." + rarity.ToString().ToLower());
+
 }
 
 [Serializable]
