@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEditor;
 
-[FilePath("ScriptableObject/Tanks/TankDatabase.asset", FilePathAttribute.Location.PreferencesFolder)]
+[FilePath("Assets/ScriptableObject/Tanks/TankDatabase.asset", FilePathAttribute.Location.PreferencesFolder)]
 public class TankDatabase : ScriptableSingleton<TankDatabase>
 {
     public List<TankSO> tankSOs;
