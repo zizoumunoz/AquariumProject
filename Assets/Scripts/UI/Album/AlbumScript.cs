@@ -105,12 +105,14 @@ public class AlbumScript : MonoBehaviour
     private void OnEnable()
     {
         FishCollection.FishDiscovered += OnFishDiscovered;
+        Localization.OnLanguageChanged += RefreshView;
         SetTank((int)TankDatabase.instance.activeTank.type);
     }
 
     private void OnDisable()
     {
         FishCollection.FishDiscovered -= OnFishDiscovered;
+        Localization.OnLanguageChanged -= RefreshView;
     }
 
     private void OnFishDiscovered()
