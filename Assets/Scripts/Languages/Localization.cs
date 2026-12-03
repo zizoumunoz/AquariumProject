@@ -1,17 +1,20 @@
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
-using Newtonsoft.Json;
+using System.Linq;
 using UnityEngine;
+using static Unity.VisualScripting.Icons;
 
 public static class Localization
 {
     private const string FolderPath = "Localization/";
-    private const string FallbackLanguage = "en-Canada";
+    private const string FallbackLanguage = "en-CA";
     private const string PrefsKey = "language";
 
     private static Dictionary<string, string> current;
     private static Dictionary<string, string> fallback;
     private static string currentLanguage;
+    public static string[] allLanguages;
 
     public static event Action OnLanguageChanged;
 
@@ -22,6 +25,13 @@ public static class Localization
             EnsureLoaded();
             return currentLanguage;
         }
+    }
+    public static void Cycle(int step)
+    {
+        int index = Array.IndexOf(allLanguages, CurrentLanguage);
+        index = (index + step + allLanguages.Length) % allLanguages.Length;
+
+        SetLanguage(allLanguages[index]);
     }
 
     public static string Get(string key)
@@ -74,5 +84,11 @@ public static class Localization
         return JsonConvert.DeserializeObject<Dictionary<string, string>>(file.text);
     }
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetOnPlay()
+    {
+        TextAsset[] texts = Resources.LoadAll<TextAsset>(FolderPath);
 
+        allLanguages = texts.Select(x => x.name).ToArray();
+    }
 }

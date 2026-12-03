@@ -10,6 +10,7 @@ public class SettingsManager : MonoBehaviour
     public SliderValue decorationSizeValue;
     public SliderValue algaeSizeValue;
     public TMP_InputField pathInput;
+    public TextMeshProUGUI languageText;
     private void OnEnable()
     {
         animationDurationValue.Set(Settings.Instance.animationDuration, "s");
@@ -20,6 +21,7 @@ public class SettingsManager : MonoBehaviour
 #if UNITY_WEBGL && !UNITY_EDITOR
         pathInput.interactable = false;
 #endif
+        languageText.text = Localization.CurrentLanguage;
     }
     public void ChangedAnimationDuration()
     {
@@ -155,6 +157,11 @@ public class SettingsManager : MonoBehaviour
             Debug.Log("Unable to change path to target path");
         }
         SaveAndLoad.UpdateSettings();
+    }
+    public void ChangedLanguage(int i)
+    {
+        Localization.Cycle(i);
+        languageText.text = Localization.CurrentLanguage;
     }
 }
 
