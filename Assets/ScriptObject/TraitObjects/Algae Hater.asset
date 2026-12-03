@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Algae Hater
   m_EditorClassIdentifier: Assembly-CSharp::TraitSO
   traitName: Algae Hater
-  traitColor: {r: 0.007939205, g: 0.3132075, b: 0, a: 0}
+  traitColor: {r: 0.16564706, g: 0.3137255, b: 0.16564707, a: 1}
   statusMultiplier:
     baseSize: 1
     nutrition: 1

@@ -5,7 +5,7 @@ using UnityEngine;
 [RequireComponent(typeof(FishMovement), typeof(FishFeeding), typeof(FishBreeding))]
 [RequireComponent(typeof(FishFlee), typeof(FishWander))]
 [RequireComponent(typeof(FishNeeds), typeof(FishGrowth))]
-public class FishController : MonoBehaviour
+public class FishController : MonoBehaviour, IClickableObject
 {
     public FishSO data;
     public FishStatus statusMultiplier = new(1);
@@ -38,7 +38,7 @@ public class FishController : MonoBehaviour
     public bool IsAfraid { get { return flee.IsAfraid; } }
     public float PoopInterval { get { return data.fishStatus.poopInterval * statusMultiplier.poopInterval; } }
 
-
+    SpriteRenderer IClickableObject.highlight { get => highlight; }
 
     public void Init(FishSO so, List<TraitSO> newTraits = null, float growTimer = -1f)
     {
@@ -88,5 +88,10 @@ public class FishController : MonoBehaviour
         {
             if (behaviours[i].Tick()) break;
         }
+    }
+
+    public void Click()
+    {
+        FishPanel.instance.SetUp(this);
     }
 }

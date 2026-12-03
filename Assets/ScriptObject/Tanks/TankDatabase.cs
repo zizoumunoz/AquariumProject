@@ -13,7 +13,6 @@ public class TankDatabase : ScriptableObject
             if (Instance == null)
             {
                 Instance = Resources.Load<TankDatabase>("Database/TankDatabase");
-                Debug.Log(Instance);
             }
             return Instance;
         }

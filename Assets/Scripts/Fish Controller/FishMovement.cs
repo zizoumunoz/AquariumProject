@@ -91,7 +91,6 @@ public class FishMovement : MonoBehaviour, IMotionSource
         bool flip = spriteFacesLeft ? forward.x > 0.0f : forward.x < 0.0f;
         fish.Visual.flipY = flip;
         fish.highlight.flipY = flip;
-
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
