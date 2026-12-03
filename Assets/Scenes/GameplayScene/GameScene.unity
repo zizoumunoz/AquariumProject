@@ -1841,6 +1841,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoneyDisplay
   money: 0
+  poopIncome: 1
   initialMoney: 100
 --- !u!1 &780869033
 GameObject:
@@ -4463,7 +4464,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 730924151}
   m_FillRect: {fileID: 2101376914}
   m_HandleRect: {fileID: 730924150}
@@ -6414,7 +6415,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 920249552}
   m_FillRect: {fileID: 592283173}
   m_HandleRect: {fileID: 920249551}
