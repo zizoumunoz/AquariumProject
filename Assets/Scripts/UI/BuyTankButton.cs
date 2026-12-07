@@ -37,7 +37,7 @@ public class BuyTankButton : MonoBehaviour
     }
     public void SetTank()
     {
-        tankName.text = TankDatabase.instance.tankSOs[index].name;
+        tankName.text = TankDatabase.instance.tankSOs[index].DisplayName;
         tankPrice.text = "$" + TankDatabase.instance.tankSOs[index].price;
         if (TankDatabase.instance.tankSOs[index].price <= MoneyManager.Instance.money)
         {
@@ -59,12 +59,15 @@ public class BuyTankButton : MonoBehaviour
     private void OnEnable()
     {
         MoneyManager.Instance.moneyChanged += UpdateUI;
+        Localization.OnLanguageChanged += SetTank;
         SetTank();
     }
     private void OnDisable()
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
+        Localization.OnLanguageChanged -= SetTank;
     }
+
     public void UpdateUI(long money)
     {
         SetTank();
