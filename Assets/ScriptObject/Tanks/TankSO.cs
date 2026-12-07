@@ -11,6 +11,9 @@ public class TankSO : ScriptableObject
     public int price = 1;
     public List<FishSO> fishes = new();
     public List<TraitSO> traits = new();
+    public string DisplayName => Localization.Get("tank." + type.ToString().ToLower());
+
+
     private void OnValidate()
     {
         fishes.Sort((x, y) => x.rarity - y.rarity);

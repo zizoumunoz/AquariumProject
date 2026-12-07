@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 // Debug only: left/right arrow cycles through the available languages.
 public class LanguageDebugSwitcher : MonoBehaviour
 {
-    [SerializeField] private string[] languages = { "en-Canada", "pt-BR", "fr", "es" };
+    [SerializeField] private string[] languages = { "en-CA", "pt-BR", "fr-FR", "es-MX" };
 
     private void Update()
     {
