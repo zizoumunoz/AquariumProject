@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Fresh Water
   m_EditorClassIdentifier: Assembly-CSharp::TankSO
   type: 0
-  sprite: {fileID: 21300000, guid: 55788a1bc592ee94d83b75793b429a11, type: 3}
+  sprite: {fileID: 8621088231950144865, guid: 55788a1bc592ee94d83b75793b429a11, type: 3}
   startAttributes:
     oxigen: 8
     temperature: 20
@@ -21,6 +21,7 @@ MonoBehaviour:
     pHLevel: 7
     salinity: 200
     light: 25
+  maxFish: 8
   price: 500
   fishes:
   - {fileID: 11400000, guid: 4d860ee4cf3738646bcda2b4dc7e1b88, type: 2}

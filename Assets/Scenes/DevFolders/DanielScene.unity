@@ -441,7 +441,6 @@ GameObject:
   - component: {fileID: 195156752}
   - component: {fileID: 195156754}
   - component: {fileID: 195156753}
-  - component: {fileID: 195156755}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -568,19 +567,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 195156751}
   m_CullTransparentMesh: 1
---- !u!114 &195156755
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 195156751}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: ui.sell
 --- !u!1 &219019575
 GameObject:
   m_ObjectHideFlags: 0
@@ -713,7 +699,6 @@ GameObject:
   - component: {fileID: 489372577}
   - component: {fileID: 489372579}
   - component: {fileID: 489372578}
-  - component: {fileID: 489372580}
   m_Layer: 5
   m_Name: TraitsTag
   m_TagString: Untagged
@@ -840,19 +825,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 489372576}
   m_CullTransparentMesh: 1
---- !u!114 &489372580
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 489372576}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: ui.traits
 --- !u!1 &528765926
 GameObject:
   m_ObjectHideFlags: 0
@@ -3704,8 +3676,7 @@ MonoBehaviour:
   fish: {fileID: 0}
   panel: {fileID: 737155143}
   fishName: {fileID: 544516701}
-  fishStats: {fileID: 0}
-  fishStatsValues: {fileID: 0}
+  fishDescription: {fileID: 1904933292}
   fishDiet: {fileID: 178985016}
   fishPrice: {fileID: 2060044674}
   fishHappiness: {fileID: 1923903200}

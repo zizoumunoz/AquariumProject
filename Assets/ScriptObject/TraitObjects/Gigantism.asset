@@ -30,7 +30,6 @@ MonoBehaviour:
     happyAbove: 1
     happinessLossPerSecond: 1
     happinessGainPerSecond: 1
-    maxAlgaeLevel: 1
     fleeSpeedRatio: 1
     fleeDistance: 1
     fearMemoryTime: 1
@@ -41,4 +40,3 @@ MonoBehaviour:
     ageTime: 1
     poopInterval: 1
   priceMultiplier: 1.1
-  id: gigantism

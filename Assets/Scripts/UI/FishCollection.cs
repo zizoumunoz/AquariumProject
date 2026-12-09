@@ -1,9 +1,11 @@
 using System;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 
 public class FishCollection
 {
+    private static TankDatabase database;
     public static List<List<bool>> discovered { get; private set; } = new();
     public static event Action FishDiscovered;
     private static bool InRange(TankType type, int index)
@@ -17,7 +19,7 @@ public class FishCollection
     }
 
     public static void Discover(TankType type, int index)
-    {   
+    {
         if (!InRange(type, index) || IsDiscovered(type, index))
         {
             return;
@@ -42,10 +44,17 @@ public class FishCollection
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetOnPlay()
     {
-        discovered.Clear();
-        for (int i = 0; i < TankDatabase.instance.tankSOs.Count; i++)
+        if (database == null)
         {
-            discovered.Add(new(new bool[TankDatabase.instance.tankSOs[i].fishes.Count]));
+            database = (TankDatabase)AssetDatabase.LoadAssetAtPath(
+                AssetDatabase.GUIDToAssetPath(
+                    AssetDatabase.FindAssets("t:" + typeof(TankDatabase).Name)[0]), typeof(TankDatabase)
+                    );
+        }
+        discovered.Clear();
+        for (int i = 0; i < database.tankSOs.Count; i++)
+        {
+            discovered.Add(new(new bool[database.tankSOs[i].fishes.Count]));
         }
     }
 

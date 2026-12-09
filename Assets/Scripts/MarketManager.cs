@@ -62,6 +62,10 @@ public class MarketManager : MonoBehaviour
     public bool TryBuy(FishSO fish)
     {
         if (MoneyManager.Instance.money < fish.price) return false;
+        if (TankManager.instance.fishRoot.childCount == TankManager.activeTank.maxFish)
+        {
+            return false;
+        }
 
         FishSpawner.instance.Spawn(fish);
         MoneyManager.Instance.SpendMoney(fish.price);

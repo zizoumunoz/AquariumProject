@@ -12,7 +12,9 @@ public class InputManager : MonoBehaviour
     private BoolInput click;
     private Vector2Input mousePos;
     private Camera cam;
-    private IClickableObject lastClickable;
+    private FishController lastFish;
+    private Color highColor = new(0, 0, 0, 0.4f);
+    private Color noHighColor = new(0, 0, 0, 0);
     public BoolInput GetBoolInput(string actionName)
     {
         foreach (BoolInput boolInput in bools)
@@ -63,10 +65,10 @@ public class InputManager : MonoBehaviour
         }
         if (EventSystem.current.IsPointerOverGameObject())
         {
-            if (lastClickable != null)
+            if (lastFish != null)
             {
-                lastClickable.HoverEnd();
-                lastClickable = null;
+                lastFish.highlight.color = noHighColor;
+                lastFish = null;
             }
             return;
         }
@@ -74,30 +76,30 @@ public class InputManager : MonoBehaviour
         Vector3 pos = cam.ScreenToWorldPoint(mousePos.value);
         pos.z = 0f;
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(pos, 0.2f, LayerMask.GetMask("Fish", "Poop"));
+        Collider2D[] hits = Physics2D.OverlapCircleAll(pos, 0.2f, LayerMask.GetMask("Fish"));
         if (hits.Length > 0)
         {
-            if (lastClickable != null)
+            if (lastFish != null)
             {
-                if (lastClickable != hits[0].GetComponent<IClickableObject>())
+                if (lastFish != hits[0].GetComponent<FishController>())
                 {
-                    lastClickable.HoverEnd();
-                    lastClickable = hits[0].GetComponent<IClickableObject>();
-                    lastClickable.HoverStart();
+                    lastFish.highlight.color = noHighColor;
+                    lastFish = hits[0].GetComponent<FishController>();
+                    lastFish.highlight.color = highColor;
                 }
             }
             else
             {
-                lastClickable = hits[0].GetComponent<IClickableObject>();
-                lastClickable.HoverStart();
+                lastFish = hits[0].GetComponent<FishController>();
+                lastFish.highlight.color = highColor;
             }
         }
         else
         {
-            if (lastClickable != null)
+            if (lastFish != null)
             {
-                lastClickable.HoverEnd();
-                lastClickable = null;
+                lastFish.highlight.color = noHighColor;
+                lastFish = null;
             }
         }
 
@@ -108,11 +110,11 @@ public class InputManager : MonoBehaviour
     }
     public void OnClick(Collider2D[] hits)
     {
-        if (lastClickable != null)
+        if (lastFish != null)
         {
             if (hits.Length > 0)
             {
-                lastClickable.Click();
+                FishPanel.instance.SetUp(lastFish);
                 return;
             }
             else

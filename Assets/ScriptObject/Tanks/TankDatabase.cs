@@ -1,25 +1,12 @@
 using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
 
-
+[CreateAssetMenu(fileName = "TankDatabase", menuName = "Scriptable Objects/TankDatabase")]
 public class TankDatabase : ScriptableObject
 {
-    private static TankDatabase Instance;
-    public static TankDatabase instance
-    {
-        get
-        {
-            if (Instance == null)
-            {
-                Instance = Resources.Load<TankDatabase>("Database/TankDatabase");
-            }
-            return Instance;
-        }
-    }
-    public List<TankSO> tankSOs;
-    public List<Tank> tanks;
-    public Tank activeTank;
+    public List<TankSO> tankSOs = new();
+    public List<Tank> tanks = new() { new Tank() };
+    public Tank activeTank = null;
 
     private void OnValidate()
     {

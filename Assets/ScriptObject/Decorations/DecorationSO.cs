@@ -10,9 +10,4 @@ public class DecorationSO : ScriptableObject
     public string description;
     public int price = 100;
     public bool restrictPlacement = false;
-
-    [Header("Localization")]
-    public string id;
-    public string DisplayName => Localization.Get("deco." + id + ".name");
-    public string DisplayDescription => Localization.Get("deco." + id + ".desc");
 }

@@ -5,7 +5,7 @@ using UnityEngine;
 [RequireComponent(typeof(FishMovement), typeof(FishFeeding), typeof(FishBreeding))]
 [RequireComponent(typeof(FishFlee), typeof(FishWander))]
 [RequireComponent(typeof(FishNeeds), typeof(FishGrowth))]
-public class FishController : MonoBehaviour, IClickableObject
+public class FishController : MonoBehaviour
 {
     public FishSO data;
     public FishStatus statusMultiplier = new(1);
@@ -38,12 +38,12 @@ public class FishController : MonoBehaviour, IClickableObject
     public bool IsAfraid { get { return flee.IsAfraid; } }
     public float PoopInterval { get { return data.fishStatus.poopInterval * statusMultiplier.poopInterval; } }
 
-    SpriteRenderer IClickableObject.highlight { get => highlight; }
+
 
     public void Init(FishSO so, List<TraitSO> newTraits = null, float growTimer = -1f)
     {
         data = so;
-        FishCollection.Discover(TankDatabase.instance.activeTank.type, TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].fishes.FindIndex(x => x == so));
+        FishCollection.Discover(TankManager.activeTank.type, TankManager.instance.database.tankSOs[(int)TankManager.activeTank.type].fishes.FindIndex(x => x == so));
         traits = new List<TraitSO>(newTraits);
 
         foreach (TraitSO trait in traits)
@@ -88,10 +88,5 @@ public class FishController : MonoBehaviour, IClickableObject
         {
             if (behaviours[i].Tick()) break;
         }
-    }
-
-    public void Click()
-    {
-        FishPanel.instance.SetUp(this);
     }
 }

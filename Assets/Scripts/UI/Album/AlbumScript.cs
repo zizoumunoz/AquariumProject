@@ -35,7 +35,7 @@ public class AlbumScript : MonoBehaviour
         }
         _tanksFirstPages = new();
         _tanksFirstPages.AddRange(
-            TankDatabase.instance.tankSOs.Select(x => Mathf.CeilToInt(x.fishes.Count / (float)_fishPerPage))
+            TankManager.instance.database.tankSOs.Select(x => Mathf.CeilToInt(x.fishes.Count / (float)_fishPerPage))
             );
         _totalPages = _tanksFirstPages.Sum();
         for (int i = _tanksFirstPages.Count - 1; i >= 0; i--)
@@ -61,7 +61,7 @@ public class AlbumScript : MonoBehaviour
     }
     public void ChangeTank(int tankIndex)
     {
-        List<TankSO> tanks = TankDatabase.instance.tankSOs;
+        List<TankSO> tanks = TankManager.instance.database.tankSOs;
         _currentTank = tanks[tankIndex];
 
         // Load this tanks fish
@@ -105,14 +105,12 @@ public class AlbumScript : MonoBehaviour
     private void OnEnable()
     {
         FishCollection.FishDiscovered += OnFishDiscovered;
-        Localization.OnLanguageChanged += RefreshView;
-        SetTank((int)TankDatabase.instance.activeTank.type);
+        SetTank((int)TankManager.activeTank.type);
     }
 
     private void OnDisable()
     {
         FishCollection.FishDiscovered -= OnFishDiscovered;
-        Localization.OnLanguageChanged -= RefreshView;
     }
 
     private void OnFishDiscovered()
@@ -179,11 +177,11 @@ public class AlbumScript : MonoBehaviour
             // show fish only if player obtained
             if (FishCollection.IsDiscovered(_currentTank.type, fishIndex))
             {
-                _albumPanels[i].SetFish(TankDatabase.instance.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
+                _albumPanels[i].SetFish(TankManager.instance.database.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
             }
             else
             {
-                _albumPanels[i].SetFish(TankDatabase.instance.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
+                _albumPanels[i].SetFish(TankManager.instance.database.tankSOs[(int)_currentTank.type].fishes[fishIndex]);
                 _albumPanels[i].SetUndiscovered();
             }
         }

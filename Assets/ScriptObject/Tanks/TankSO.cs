@@ -8,12 +8,10 @@ public class TankSO : ScriptableObject
     public TankType type;
     public Sprite sprite;
     public TankAttribute startAttributes = new();
+    public int maxFish = 8;
     public int price = 1;
     public List<FishSO> fishes = new();
     public List<TraitSO> traits = new();
-    public string DisplayName => Localization.Get("tank." + type.ToString().ToLower());
-
-
     private void OnValidate()
     {
         fishes.Sort((x, y) => x.rarity - y.rarity);
@@ -27,6 +25,7 @@ public class Tank
     public List<SaveDecoration> decorations = new();
     public TankType type = TankType.Fresh;
     public TankAttribute currentAttibutes = new();
+    public float maxFish = 8;
     public List<int> marketRoll = new();
     public List<int> timesBought = new();
     public float lastRefresh = 0;

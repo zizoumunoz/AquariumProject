@@ -19,20 +19,20 @@ public class FishLorePanel : MonoBehaviour
         _fishImage.enabled = true;
         _fishImage.sprite = fish.sprite;
         _fishImage.preserveAspect = true;
-        _nameText.text = fish.DisplayName;
-        _descriptionText.text = fish.DisplayDescription;
+        _nameText.text = fish.fishName;
+        _descriptionText.text = "Sample description";
         _statsText.text =
-        $"{Localization.Get("ui.rarity")}: {fish.DisplayRarity}\n" +
-        $"{Localization.Get("ui.diet")}: {fish.DisplayDiet}\n" +
-        $"{Localization.Get("ui.price")}: {fish.price}\n" +
-        $"{Localization.Get("ui.speed")}: {fish.fishStatus.fishSpeed}\n" +
-        $"{Localization.Get("ui.size")}: {fish.fishStatus.baseSize}\n";
+            $"Rarity: {fish.rarity}\n" +
+            $"Diet: {fish.diet}\n" +
+            $"Price: {fish.price}\n" +
+            $"Speed: {fish.fishStatus.fishSpeed}\n" +
+            $"Size: {fish.fishStatus.baseSize}\n";
     }
 
     public void Clear()
     {
         _fishImage.enabled = false;
-        _nameText.text = Localization.Get("ui.select_fish");
+        _nameText.text = "Select a fish";
         _descriptionText.text = "";
         _statsText.text = "";
     }
