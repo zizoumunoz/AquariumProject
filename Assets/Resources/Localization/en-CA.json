@@ -144,5 +144,6 @@
   "ui.sell": "SELL $",
   "ui.traits": "Traits",
   "ui.delete_save": "Delete save",
-  "ui.choose_slot": "Choose a slot"
+  "ui.choose_slot": "Choose a slot",
+  "ui.language": "Language"
 }
