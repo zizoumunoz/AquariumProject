@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 6526932693218423425}
   - component: {fileID: 7786096566012651795}
   - component: {fileID: 8965359363339194657}
-  - component: {fileID: 7470168104296994984}
   m_Layer: 5
   m_Name: TankText
   m_TagString: Untagged
@@ -33,10 +32,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1392990742489694111}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -10}
-  m_SizeDelta: {x: -390, y: 37.5}
+  m_SizeDelta: {x: 150, y: 37.5}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &7786096566012651795
 CanvasRenderer:
@@ -138,19 +137,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &7470168104296994984
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 489979107418029703}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: ui.tanks
 --- !u!1 &2115811693986868760
 GameObject:
   m_ObjectHideFlags: 0
@@ -2056,6 +2042,7 @@ MonoBehaviour:
   tankName: {fileID: 237457276590070434}
   tankPrice: {fileID: 749488760476505492}
   tankSprite: {fileID: 5784119419535357375}
+  database: {fileID: 11400000, guid: ad695cf2b600dd24f959458957cb25d8, type: 2}
 --- !u!114 &7692977151064577536 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6024717095490845358, guid: 106d3a0d15316804eb4db674daee75dc, type: 3}

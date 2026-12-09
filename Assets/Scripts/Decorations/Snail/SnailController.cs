@@ -7,7 +7,7 @@ public class SnailController : MonoBehaviour
 
     [Header("Eating")]
     [SerializeField] private float sightRange = 2.5f;
-    [SerializeField] private float eatRange = 1f;
+    [SerializeField] private float eatRange = 0.5f;
 
     [Header("Wander")]
     [SerializeField] private float wanderRadius = 3f;
@@ -60,7 +60,7 @@ public class SnailController : MonoBehaviour
     {
         float poopX = poop.transform.position.x;
 
-        if (Vector2.SqrMagnitude(transform.position - poop.transform.position) <= eatRange)
+        if (Mathf.Abs(poopX - walker.X) <= eatRange)
         {
             poop.Consume();
             return;

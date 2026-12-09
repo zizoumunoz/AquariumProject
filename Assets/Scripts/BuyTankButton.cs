@@ -10,6 +10,7 @@ public class BuyTankButton : MonoBehaviour
     [SerializeField] private TextMeshProUGUI tankName;
     [SerializeField] private TextMeshProUGUI tankPrice;
     [SerializeField] private Image tankSprite;
+    [SerializeField] private TankDatabase database;
     private int index = 0;
 
     private void Start()
@@ -22,14 +23,14 @@ public class BuyTankButton : MonoBehaviour
         index--;
         if (index < 0)
         {
-            index = TankDatabase.instance.tankSOs.Count - 1;
+            index = database.tankSOs.Count - 1;
         }
         SetTank();
     }
     public void Right()
     {
         index++;
-        if (index >= TankDatabase.instance.tankSOs.Count)
+        if (index >= database.tankSOs.Count)
         {
             index = 0;
         }
@@ -37,9 +38,9 @@ public class BuyTankButton : MonoBehaviour
     }
     public void SetTank()
     {
-        tankName.text = TankDatabase.instance.tankSOs[index].DisplayName;
-        tankPrice.text = "$" + TankDatabase.instance.tankSOs[index].price;
-        if (TankDatabase.instance.tankSOs[index].price <= MoneyManager.Instance.money)
+        tankName.text = database.tankSOs[index].name;
+        tankPrice.text = "$" + database.tankSOs[index].price;
+        if (database.tankSOs[index].price <= MoneyManager.Instance.money)
         {
             tankPrice.color = Color.black;
             buyButton.interactable = true;
@@ -49,25 +50,22 @@ public class BuyTankButton : MonoBehaviour
             tankPrice.color = Color.red;
             buyButton.interactable = false;
         }
-        tankSprite.sprite = TankDatabase.instance.tankSOs[index].sprite;
+        tankSprite.sprite = database.tankSOs[index].sprite;
     }
     public void BuyTank()
     {
-        MoneyManager.Instance.SpendMoney(TankDatabase.instance.tankSOs[index].price);
-        TankManager.instance.CreateTank(TankDatabase.instance.tankSOs[index]);
+        MoneyManager.Instance.SpendMoney(database.tankSOs[index].price);
+        TankManager.instance.CreateTank(database.tankSOs[index]);
     }
     private void OnEnable()
     {
         MoneyManager.Instance.moneyChanged += UpdateUI;
-        Localization.OnLanguageChanged += SetTank;
         SetTank();
     }
     private void OnDisable()
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
-        Localization.OnLanguageChanged -= SetTank;
     }
-
     public void UpdateUI(long money)
     {
         SetTank();

@@ -94,7 +94,6 @@ MonoBehaviour:
   _fishName: {fileID: 2018024135433781356}
   _fish: {fileID: 0}
   _undiscoveredSprite: {fileID: 8403274607910343662, guid: 3a001500638a96c449712be6c8801b8f, type: 3}
-  _undiscovered: 0
 --- !u!1 &5846242595188236979
 GameObject:
   m_ObjectHideFlags: 0
@@ -239,8 +238,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
-  m_sharedMaterial: {fileID: -947735478727400553, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

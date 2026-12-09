@@ -24,4 +24,3 @@ MonoBehaviour:
   description: Drops meatballs for the carnivores
   price: 400
   restrictPlacement: 1
-  id: meater

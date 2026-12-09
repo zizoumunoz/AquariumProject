@@ -1,16 +1,13 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-public class Poop : MonoBehaviour, IClickableObject
+public class Poop : MonoBehaviour
 {
     [SerializeField] private float sinkSpeed = 0.5f;
 
-    [SerializeField] private Rigidbody2D rb;
-    [SerializeField] private SpriteRenderer sr;
+    private Rigidbody2D rb;
     public bool landed;
     public float dissolveTimer = 10f;
-
-    public SpriteRenderer highlight => sr;
 
     private void Awake()
     {
@@ -53,17 +50,8 @@ public class Poop : MonoBehaviour, IClickableObject
     }
     public void Dissolve()
     {
-        TankDatabase.instance.activeTank.currentAttibutes.algaeLevel =
-            Mathf.Min(100, TankDatabase.instance.activeTank.currentAttibutes.algaeLevel + 1);
+        TankManager.activeTank.currentAttibutes.algaeLevel =
+            Mathf.Min(100, TankManager.activeTank.currentAttibutes.algaeLevel + 1);
         Destroy(gameObject);
-    }
-
-    public void Click()
-    {
-        Destroy(gameObject);
-    }
-    private void OnDestroy()
-    {
-        MoneyManager.Instance.AddMoney(MoneyManager.Instance.poopIncome);
     }
 }

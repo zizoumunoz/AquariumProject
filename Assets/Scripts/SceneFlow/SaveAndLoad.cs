@@ -22,7 +22,6 @@ public class SaveAndLoad
         public List<Tank> tankList = new();
         public long money;
         public List<SaveDiscoved> discovered = new();
-        public long poopIncome = 1;
     }
     public static int slot = 0;
     private static string basePath = Settings.Instance.folder;
@@ -41,7 +40,6 @@ public class SaveAndLoad
             return folder;
         }
     }
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     public static void Init()
     {
         string settingsPath = Path.Combine(basePath, $"Settings.txt");
@@ -72,10 +70,9 @@ public class SaveAndLoad
 
         SaveFile save = new()
         {
-            tankList = TankDatabase.instance.tanks,
+            tankList = TankManager.instance.database.tanks,
             money = MoneyManager.Instance.money,
-            discovered = FishCollection.discovered.Select(x => new SaveDiscoved(x)).ToList(),
-            poopIncome = MoneyManager.Instance.poopIncome
+            discovered = FishCollection.discovered.Select(x => new SaveDiscoved(x)).ToList()
         };
         string dataToSave = JsonUtility.ToJson(save);
 

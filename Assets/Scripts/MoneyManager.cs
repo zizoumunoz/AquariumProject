@@ -7,7 +7,6 @@ public class MoneyManager : MonoBehaviour
     public static MoneyManager Instance { get; private set; }
 
     [SerializeField] public long money = 0;
-    [SerializeField] public long poopIncome = 1;
     [SerializeField] private long initialMoney = 100;
     public delegate void MoneyChanged(long money);
     public MoneyChanged moneyChanged;
@@ -25,7 +24,6 @@ public class MoneyManager : MonoBehaviour
             if (SaveAndLoad.save != null)
             {
                 AddMoney(SaveAndLoad.save.money);
-                poopIncome = SaveAndLoad.save.poopIncome;
             }
             else
             {

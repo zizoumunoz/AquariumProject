@@ -28,7 +28,7 @@ public class AlgaeVisuals : MonoBehaviour
     [SerializeField] private SpriteRenderer _algaePrefab;
     [SerializeField] public int _maxSpots = 40;
     [SerializeField] private float _edgeMargin = 0.2f;
-    [SerializeField] private Vector2 _scaleRange = new(0.8f, 1.2f);
+    [SerializeField] private Vector2 _scaleRange = new Vector2(0.8f, 1.2f);
 
     private readonly List<SpriteRenderer> _spots = new();
     private Tank _currentTank;
@@ -50,7 +50,7 @@ public class AlgaeVisuals : MonoBehaviour
                 i--;
             }
         }
-        Tank tank = TankDatabase.instance.activeTank;
+        Tank tank = TankManager.activeTank;
 
         Bounds tankBounds = GetPlayAreaBounds();
 
@@ -92,13 +92,14 @@ public class AlgaeVisuals : MonoBehaviour
         float min = _edgeMargin + radius;
 
         SpriteRenderer sr = Instantiate(_algaePrefab, transform);
-        
-        sr.transform.SetPositionAndRotation(new Vector3(
+        sr.transform.position = new Vector3(
             Random.Range(_currentBounds.min.x + min, _currentBounds.max.x - min),
             Random.Range(_currentBounds.min.y + min, _currentBounds.max.y - min),
             0f
-            ), Quaternion.Euler(0f, 0f, Random.Range(0f, 360f)));
-        sr.transform.localScale = Random.Range(_scaleRange.x, _scaleRange.y) * Settings.Instance.algaeSize * Vector3.one / 10;
+            );
+
+        sr.transform.rotation = Quaternion.Euler(0f, 0f, Random.Range(0f, 360f));
+        sr.transform.localScale = Vector3.one * Random.Range(_scaleRange.x, _scaleRange.y) * Settings.Instance.algaeSize / 10;
         sr.sprite = sprite;
 
         sr.GetComponent<CircleCollider2D>().radius = sprite.bounds.extents.x;
@@ -156,10 +157,10 @@ public class AlgaeVisuals : MonoBehaviour
     }
     private Bounds GetPlayAreaBounds()
     {
-        Vector3 min = new(_wallLeft.bounds.max.x, _wallBottom.bounds.max.y, 0f);
-        Vector3 max = new(_wallRight.bounds.min.x, _wallTop.bounds.min.y, 0f);
+        Vector3 min = new Vector3(_wallLeft.bounds.max.x, _wallBottom.bounds.max.y, 0f);
+        Vector3 max = new Vector3(_wallRight.bounds.min.x, _wallTop.bounds.min.y, 0f);
 
-        Bounds b = new();
+        Bounds b = new Bounds();
 
         b.SetMinMax(min, max);
 

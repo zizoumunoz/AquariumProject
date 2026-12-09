@@ -24,4 +24,3 @@ MonoBehaviour:
   description: Creates fruits for the herbivores
   price: 300
   restrictPlacement: 1
-  id: kelp
