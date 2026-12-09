@@ -44,3 +44,4 @@ MonoBehaviour:
     breedDistance: 1
     ageTime: 60
     poopInterval: 20
+  id: wormy

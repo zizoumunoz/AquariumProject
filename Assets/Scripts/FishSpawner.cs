@@ -14,36 +14,18 @@ public class FishSpawner : MonoBehaviour
     }
     public void Spawn(FishSO so)
     {
-        if (fishRoot.childCount == TankManager.activeTank.maxFish)
-        {
-            return;
-        }
         FishController fish = Instantiate(fishPrefab, Vector2.zero, Quaternion.identity, fishRoot);
         fish.Init(so, traitRules.RollPurchase(MarketManager.instance.database));
     }
     public void Spawn(FishSO so, List<TraitSO> traits, float growTimer)
     {
-        Debug.Log(fishRoot.childCount);
-        if (fishRoot.childCount == TankManager.activeTank.maxFish)
-        {
-            return;
-        }
         FishController fish = Instantiate(fishPrefab, Vector2.zero, Quaternion.identity, fishRoot);
         fish.Init(so, traits, growTimer);
     }
     public bool SpawnChild(FishSO so, List<TraitSO> parentATraits, List<TraitSO> parentBTraits, Vector2 pos)
     {
-        if (fishRoot.childCount == TankManager.activeTank.maxFish)
-        {
-            return false;
-        }
         FishController fish = Instantiate(fishPrefab, pos, Quaternion.identity, fishRoot);
         fish.Init(so, traitRules.RollChild(parentATraits, parentBTraits, MarketManager.instance.database));
         return true;
-    }
-
-    public void SellFish()
-    {
-
     }
 }

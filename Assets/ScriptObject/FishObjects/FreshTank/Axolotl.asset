@@ -46,3 +46,4 @@ MonoBehaviour:
     breedDistance: 0.5
     ageTime: 60
     poopInterval: 20
+  id: axolotl

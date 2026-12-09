@@ -19,7 +19,7 @@ public class Scrapper : MonoBehaviour
         }
 
 
-        TankManager.activeTank.currentAttibutes.algaeLevel
+        TankDatabase.instance.activeTank.currentAttibutes.algaeLevel
             = newTotalAlgea / AlgaeVisuals.instance._maxSpots * 100;
 
         Destroy(gameObject);

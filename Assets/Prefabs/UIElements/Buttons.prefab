@@ -159,6 +159,7 @@ GameObject:
   - component: {fileID: 5689576237041351269}
   - component: {fileID: 5102486381829195007}
   - component: {fileID: 7050945895937882851}
+  - component: {fileID: 5421529435161751692}
   m_Layer: 5
   m_Name: Text Load Game
   m_TagString: Untagged
@@ -217,8 +218,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
+  m_sharedMaterial: {fileID: -947735478727400553, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -287,6 +288,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5421529435161751692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1037352594424489981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: ui.main_menu
 --- !u!1 &1424450059955117431
 GameObject:
   m_ObjectHideFlags: 0
@@ -526,6 +540,7 @@ GameObject:
   - component: {fileID: 9084062490347156273}
   - component: {fileID: 8775383011607376513}
   - component: {fileID: 1164418396327378771}
+  - component: {fileID: 7534301524320448375}
   m_Layer: 5
   m_Name: Text Settings
   m_TagString: Untagged
@@ -582,8 +597,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Settings
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
+  m_sharedMaterial: {fileID: -947735478727400553, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -652,6 +667,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7534301524320448375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3736470697144155246}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: ui.settings
 --- !u!1 &5021438911411721756
 GameObject:
   m_ObjectHideFlags: 0
@@ -663,6 +691,7 @@ GameObject:
   - component: {fileID: 576243427699211045}
   - component: {fileID: 1503469594597143760}
   - component: {fileID: 1316158165985598622}
+  - component: {fileID: 8032101974672257038}
   m_Layer: 5
   m_Name: Text Game
   m_TagString: Untagged
@@ -719,8 +748,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Play
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
+  m_sharedMaterial: {fileID: -947735478727400553, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -789,6 +818,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8032101974672257038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5021438911411721756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: ui.play
 --- !u!1 &5175131339359454317
 GameObject:
   m_ObjectHideFlags: 0
@@ -1096,6 +1138,7 @@ GameObject:
   - component: {fileID: 557738006523572960}
   - component: {fileID: 8510423154840936112}
   - component: {fileID: 324966163896919043}
+  - component: {fileID: 3356114347802185207}
   m_Layer: 5
   m_Name: Text Exit
   m_TagString: Untagged
@@ -1152,8 +1195,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Exit
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
+  m_sharedMaterial: {fileID: -947735478727400553, guid: 3e172eed04bed2340bbe1f8c40c7a154, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1183,7 +1226,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 9
   m_fontSizeMax: 36
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -1222,3 +1265,16 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &3356114347802185207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7904635583875070007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49dd8def2a4e5a4d81cca0f5aac6d64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: ui.exit

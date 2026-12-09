@@ -9,7 +9,6 @@ public class MarketSlotUI : MonoBehaviour
     [SerializeField] private TMP_Text priceLabel;
     [SerializeField] private Button buyButton;
     [SerializeField] private FishSO fish;
-    [SerializeField] private int SOindex;
     [SerializeField] private Transform starHolder;
     private int shopIndex = 0;
     [HideInInspector] public int timesBought = 0;
@@ -27,16 +26,29 @@ public class MarketSlotUI : MonoBehaviour
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
     }
+    private void OnEnable()
+    {
+        Localization.OnLanguageChanged += RefreshName;
+    }
+
+    private void OnDisable()
+    {
+        Localization.OnLanguageChanged -= RefreshName;
+    }
+
+    private void RefreshName()
+    {
+        if (fish != null) nameLabel.text = fish.DisplayName;
+    }
 
     public void Set(int so, int shopIndex, int timesBought = 0)
     {
-        SOindex = so;
-        fish = TankManager.instance.database.tankSOs[(int)TankManager.activeTank.type].fishes[so];
+        fish = TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].fishes[so];
         this.shopIndex = shopIndex;
         this.timesBought = timesBought;
         fishImage.sprite = fish.sprite;
         fishImage.preserveAspect = true;
-        nameLabel.text = fish.fishName;
+        nameLabel.text = fish.DisplayName;
         priceLabel.text = "$" + fish.price;
         foreach (Transform star in starHolder)
         {
@@ -54,7 +66,7 @@ public class MarketSlotUI : MonoBehaviour
         {
             timesBought++;
         }
-        TankManager.activeTank.timesBought[shopIndex] = timesBought;
+        TankDatabase.instance.activeTank.timesBought[shopIndex] = timesBought;
         MoneyManager.Instance.UpdateUI();
     }
 
@@ -65,7 +77,7 @@ public class MarketSlotUI : MonoBehaviour
             buyButton.interactable = false;
             priceLabel.color = Color.red;
         }
-        else if (FishSpawner.instance.fishRoot.childCount == TankManager.activeTank.maxFish || timesBought == 2)
+        else if (timesBought == 2)
         {
             buyButton.interactable = false;
             priceLabel.color = Color.black;

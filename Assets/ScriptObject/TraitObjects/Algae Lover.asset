@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Algae Lover
   m_EditorClassIdentifier: Assembly-CSharp::TraitSO
   traitName: Algae Lover
-  traitColor: {r: 0, g: 0.8490566, b: 0.06467732, a: 0}
+  traitColor: {r: 0, g: 1, b: 0.073732555, a: 1}
   statusMultiplier:
     baseSize: 1
     nutrition: 1
@@ -41,3 +41,4 @@ MonoBehaviour:
     ageTime: 1
     poopInterval: 1
   priceMultiplier: 1
+  id: algae_lover

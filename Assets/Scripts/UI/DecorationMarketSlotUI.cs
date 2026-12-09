@@ -21,13 +21,29 @@ public class DecorationMarketSlotUI : MonoBehaviour
     {
         MoneyManager.Instance.moneyChanged -= UpdateUI;
     }
+    private void OnEnable()
+    {
+        Localization.OnLanguageChanged += RefreshTexts;
+    }
+
+    private void OnDisable()
+    {
+        Localization.OnLanguageChanged -= RefreshTexts;
+    }
+
+    private void RefreshTexts()
+    {
+        if (deco == null) return;
+        nameLabel.text = deco.DisplayName;
+        descriptionLabel.text = deco.DisplayDescription;
+    }
 
     public void Set(DecorationSO so)
     {
         deco = so;
         decoImage.sprite = so.sprite;
-        nameLabel.text = so.name;
-        descriptionLabel.text = so.description;
+        nameLabel.text = so.DisplayName;
+        descriptionLabel.text = so.DisplayDescription;
         priceLabel.text = "$" + so.price;
     }
 

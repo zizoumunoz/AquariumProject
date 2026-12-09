@@ -18,7 +18,7 @@ public class SwimWiggle : MonoBehaviour
     {
         motion = GetComponentInParent<IMotionSource>();
         baseScale = transform.localScale;
-        phase = Random.Range(0f, Mathf.PI * 2f);
+        phase = 0;
     }
 
     private void Update()
