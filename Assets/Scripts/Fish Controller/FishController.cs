@@ -10,6 +10,7 @@ public class FishController : MonoBehaviour, IClickableObject
     public FishSO data;
     public FishStatus statusMultiplier = new(1);
 
+    public string mName = "";
     [SerializeField] private SpriteRenderer sr;
     [SerializeField] public SpriteRenderer highlight;
     private FishMovement movement;
