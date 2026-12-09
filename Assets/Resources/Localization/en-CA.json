@@ -23,6 +23,8 @@
   "tank.giant": "Giant Tank",
   "tank.candy": "Candy Tank",
   "fish.banany.name": "Banany",
+  "fish.rainbowfish.name": "Rainbow Fish",
+  "fish.rainbowfish.desc": "This is a rainbow fish.",
   "fish.banany.desc": "Banana candy is often said to taste like the Gros Michel, an older banana variety nearly wiped out by disease. That's why it tastes different from the banana you buy today.",
   "fish.beany.name": "Beany",
   "fish.beany.desc": "A jelly bean has a soft center coated in many thin layers of sugar, then polished to a glossy shine. That coating is why it's crunchy on the outside and chewy inside.",
@@ -144,6 +146,5 @@
   "ui.sell": "SELL $",
   "ui.traits": "Traits",
   "ui.delete_save": "Delete save",
-  "ui.choose_slot": "Choose a slot",
-  "ui.language": "Language"
+  "ui.choose_slot": "Choose a slot"
 }
