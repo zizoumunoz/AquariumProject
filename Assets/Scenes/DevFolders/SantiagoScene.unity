@@ -1128,11 +1128,11 @@ Transform:
   m_GameObject: {fileID: 366624027}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 677.2896, y: 339.61023, z: 0}
+  m_LocalPosition: {x: -267.7104, y: 186.41023, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 870672331}
+  m_Father: {fileID: 1594264470}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &393275527
 GameObject:
@@ -2734,8 +2734,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 6166191161115670898, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
-      insertIndex: 0
+    - targetCorrespondingSourceObject: {fileID: 6720544352682208610, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 1594264470}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
@@ -2766,11 +2766,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 465ca622c05a11043bdd838a387d23c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanelAnimator
---- !u!224 &726490147 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 6166191161115670898, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
-  m_PrefabInstance: {fileID: 726490143}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &736078970
 GameObject:
   m_ObjectHideFlags: 0
@@ -3279,7 +3274,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 366624029}
   - {fileID: 1218627431}
   - {fileID: 1033413719}
   - {fileID: 2106711541}
@@ -7878,6 +7872,11 @@ RectTransform:
   m_AnchoredPosition: {x: -2.5, y: 0}
   m_SizeDelta: {x: -10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!224 &1874454255 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 6720544352682208610, guid: d04d6bc564c9ff0478258de30705e153, type: 3}
+  m_PrefabInstance: {fileID: 726490143}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1910277259
 GameObject:
   m_ObjectHideFlags: 0
@@ -8739,7 +8738,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 726490147}
+    m_TransformParent: {fileID: 1874454255}
     m_Modifications:
     - target: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       propertyPath: m_Pivot.x
@@ -8803,11 +8802,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 462.5
+      value: -172.5
       objectReference: {fileID: 0}
     - target: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 66.6
+      value: 475
       objectReference: {fileID: 0}
     - target: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -8834,9 +8833,12 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       insertIndex: 0
-      addedObject: {fileID: 812772331}
+      addedObject: {fileID: 366624029}
     - targetCorrespondingSourceObject: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
       insertIndex: 1
+      addedObject: {fileID: 812772331}
+    - targetCorrespondingSourceObject: {fileID: 3352663666724891718, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
+      insertIndex: 2
       addedObject: {fileID: 1581011602}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 28831117c9b5ada4e85e6e9a1159c3ae, type: 3}
