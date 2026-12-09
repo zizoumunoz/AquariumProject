@@ -38,15 +38,15 @@ public class MoneyManager : MonoBehaviour
     public void AddMoney(long amount)
     {
         money += amount;
-        moneyChanged(money);
+        moneyChanged?.Invoke(money);
     }
     public void SpendMoney(long amount)
     {
         money -= amount;
-        moneyChanged(money);
+        moneyChanged?.Invoke(money);
     }
     public void UpdateUI()
     {
-        moneyChanged(money);
+        moneyChanged?.Invoke(money);
     }
 }

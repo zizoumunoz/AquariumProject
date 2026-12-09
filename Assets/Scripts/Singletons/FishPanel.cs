@@ -7,6 +7,7 @@ public class FishPanel : MonoBehaviour
     public static FishPanel instance;
     public FishController fish;
     [SerializeField] private PanelAnimator panel;
+    [SerializeField] private TMP_InputField fishNameInput;
     [SerializeField] private TextMeshProUGUI fishName;
     [SerializeField] private TextMeshProUGUI fishStats;
     [SerializeField] private TextMeshProUGUI fishStatsValues;
@@ -26,6 +27,7 @@ public class FishPanel : MonoBehaviour
             ScreenManager.instance.OpenScreen(panel);
         }
 
+        fishNameInput.text = fish.mName;
         fishName.text = fish.data.DisplayName;
         fishStats.text =
             $"{Localization.Get("ui.size")}:\n\n" +
@@ -101,5 +103,9 @@ public class FishPanel : MonoBehaviour
     {
         Destroy(fish.gameObject);
         MoneyManager.Instance.AddMoney(fish.Price);
+    }
+    public void RenameFish()
+    {
+        fish.mName = fishNameInput.textComponent.text;
     }
 }

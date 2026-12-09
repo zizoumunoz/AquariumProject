@@ -71,6 +71,7 @@ public class TankManager : MonoBehaviour
             }
             newFish.Init(TankDatabase.instance.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
                 traits, saveFish.growTimer);
+            newFish.mName = saveFish.name;
         }
         foreach (SaveDecoration saveDecoration in tank.decorations)
         {
@@ -115,7 +116,9 @@ public class TankManager : MonoBehaviour
             }
             SaveFish saveFish = new()
             {
+                name = controller.mName,
                 baseFish = TankDatabase.instance.tankSOs[(int)TankDatabase.instance.activeTank.type].fishes.IndexOf(controller.data),
+                tank = TankDatabase.instance.activeTank.type,
                 traits = saveTraits,
                 growTimer = controller.GrowTimer,
             };
