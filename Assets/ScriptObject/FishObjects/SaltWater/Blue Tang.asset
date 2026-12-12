@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Blue Tang
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Blue Tang
-  sprite: {fileID: 6385130924897441895, guid: 359936ef10979d54d8398fa26ba1d9b5, type: 3}
+  sprite: {fileID: -3213338478731498277, guid: d0c3ada7241a0404195a019b204cfa16, type: 3}
   diet: 0
   rarity: 0
   price: 50

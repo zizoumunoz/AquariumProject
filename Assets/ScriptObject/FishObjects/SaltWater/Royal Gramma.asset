@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Royal Gramma
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Royal Gramma
-  sprite: {fileID: -6888898294195568640, guid: c3ab6ae43e94c1149901437a5a667705, type: 3}
+  sprite: {fileID: 3155395108080488830, guid: 01a46fb7d7e919f4ca01fcba256ff39c, type: 3}
   diet: 1
   rarity: 2
   price: 50
