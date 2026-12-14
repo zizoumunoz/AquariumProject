@@ -9,6 +9,8 @@
   "ui.speed": "Velocidade",
   "ui.size": "Tamanho",
   "ui.language": "Idioma",
+  "ui.fonts": "Fontes",
+  "ui.reset_settings": "Restaurar Configurações",
   "diet.herbivore": "Herbívoro",
   "diet.carnivore": "Carnívoro",
   "diet.omnivore": "Onívoro",
