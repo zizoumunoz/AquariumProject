@@ -124,41 +124,38 @@ public class SaveAndLoad
     public static bool TryToSave(string newPath)
     {
         string fullPath = Path.Combine(newPath, $"Save{slot}.txt");
-        Debug.Log(fullPath);
 
         if (File.Exists(fullPath))
         {
             return false;
         }
 
-        SaveFile save = new()
-        {
-            tankList = new(),
-            money = 0,
-        };
-        string dataToSave = JsonUtility.ToJson(save);
-
         try
         {
-            File.WriteAllText(fullPath, dataToSave);
+            File.WriteAllText(fullPath, "");
         }
         catch (Exception)
         {
             return false;
         }
+
+        File.Delete(fullPath);
         return true;
     }
     public static void Replace(string newPath)
     {
         for (int i = 0; i < 3; i++)
         {
-            string fullOldPath = Path.Combine(path, $"Save{slot}.txt");
-            string fullNewPath = Path.Combine(newPath, $"Save{slot}.txt");
+            string fullOldPath = Path.Combine(path, $"Save{i}.txt");
+            string fullNewPath = Path.Combine(newPath, $"Save{i}.txt");
+            Debug.Log(fullOldPath);
+            Debug.Log(fullNewPath);
 
             if (!File.Exists(fullOldPath))
             {
                 continue;
             }
+
 
             File.WriteAllText(fullNewPath, File.ReadAllText(fullOldPath));
             File.Delete(fullOldPath);

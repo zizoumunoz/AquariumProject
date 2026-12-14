@@ -1,31 +1,24 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Switches every TextMeshPro text in the scene between fonts.
-/// Assign your existing left/right arrow buttons in the Inspector
-/// using PreviousFont() and NextFont().
-/// </summary>
-public class FontSwitcher : MonoBehaviour
+public class FontSwitcher
 {
+    private static FontSwitcher instance;
+    public static FontSwitcher Instance
+    {
+        get
+        {
+            return instance ??= new();
+        }
+    }
     private const string SaveKey = "FontIndex";
+    private const string FolderPath = "Fonts/";
 
-    [Header("Fonts")]
-    [SerializeField] private TMP_FontAsset[] fonts;
-
-    [Header("Optional UI Label")]
-    [SerializeField] private TMP_Text fontLabel;
-
-    [SerializeField] private string[] fontNames;
-
-    [Header("Options")]
-    [SerializeField] private bool applyToNewTexts = true;
+    private TMP_FontAsset[] fonts;
 
     private int currentIndex;
-    private float timer;
 
-    private TMP_FontAsset CurrentFont
+    public TMP_FontAsset CurrentFont
     {
         get
         {
@@ -36,87 +29,39 @@ public class FontSwitcher : MonoBehaviour
         }
     }
 
-    private void Awake()
+    [RuntimeInitializeOnLoadMethod]
+    private static void Start()
     {
-        currentIndex = PlayerPrefs.GetInt(SaveKey, 0);
-    }
-
-    private void Start()
-    {
-        if (fonts == null || fonts.Length == 0)
+        Instance.fonts = Resources.LoadAll<TMP_FontAsset>(FolderPath);
+        Instance.currentIndex = PlayerPrefs.GetInt(SaveKey, 0);
+        if (Instance.fonts == null || Instance.fonts.Length == 0)
         {
             Debug.LogWarning("FontSwitcher: No fonts assigned.");
             return;
         }
 
-        currentIndex = Mathf.Clamp(currentIndex, 0, fonts.Length - 1);
+        Instance.currentIndex = Mathf.Clamp(Instance.currentIndex, 0, Instance.fonts.Length - 1);
 
-        ApplyToAll();
-        UpdateLabel();
+        Instance.ApplyToAll();
     }
 
-    private void OnEnable()
-    {
-        SceneManager.sceneLoaded += OnSceneLoaded;
-    }
-
-    private void OnDisable()
-    {
-        SceneManager.sceneLoaded -= OnSceneLoaded;
-    }
-
-    private void Update()
-    {
-        if (!applyToNewTexts)
-            return;
-
-        timer -= Time.unscaledDeltaTime;
-
-        if (timer > 0f)
-            return;
-
-        timer = 1f;
-
-        ApplyToAll();
-    }
-
-    public void NextFont()
+    public void Cycle(int cycle)
     {
         if (fonts == null || fonts.Length == 0)
             return;
 
-        currentIndex = (currentIndex + 1) % fonts.Length;
+        currentIndex += cycle + fonts.Length;
+
+        currentIndex %= fonts.Length;
 
         SaveSelection();
         ApplyToAll();
-        UpdateLabel();
-    }
-
-    public void PreviousFont()
-    {
-        if (fonts == null || fonts.Length == 0)
-            return;
-
-        currentIndex--;
-
-        if (currentIndex < 0)
-            currentIndex = fonts.Length - 1;
-
-        SaveSelection();
-        ApplyToAll();
-        UpdateLabel();
     }
 
     private void SaveSelection()
     {
         PlayerPrefs.SetInt(SaveKey, currentIndex);
         PlayerPrefs.Save();
-    }
-
-    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    {
-        ApplyToAll();
-        UpdateLabel();
     }
 
     private void ApplyToAll()
@@ -126,7 +71,7 @@ public class FontSwitcher : MonoBehaviour
         if (font == null)
             return;
 
-        TMP_Text[] texts = FindObjectsByType<TMP_Text>(
+        TMP_Text[] texts = GameObject.FindObjectsByType<TMP_Text>(
             FindObjectsInactive.Include);
 
         foreach (TMP_Text text in texts)
@@ -134,21 +79,11 @@ public class FontSwitcher : MonoBehaviour
             text.font = font;
         }
     }
-
-    private void UpdateLabel()
+    public void ResetFont()
     {
-        if (fontLabel == null)
-            return;
+        currentIndex = 0;
 
-        if (fontNames != null &&
-            currentIndex >= 0 &&
-            currentIndex < fontNames.Length)
-        {
-            fontLabel.text = fontNames[currentIndex];
-        }
-        else if (CurrentFont != null)
-        {
-            fontLabel.text = CurrentFont.name;
-        }
+        SaveSelection();
+        ApplyToAll();
     }
 }

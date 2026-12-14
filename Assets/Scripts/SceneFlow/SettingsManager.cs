@@ -11,6 +11,7 @@ public class SettingsManager : MonoBehaviour
     public SliderValue algaeSizeValue;
     public TMP_InputField pathInput;
     public TextMeshProUGUI languageText;
+    public TextMeshProUGUI fontText;
     private void OnEnable()
     {
         animationDurationValue.Set(Settings.Instance.animationDuration, "s");
@@ -22,6 +23,7 @@ public class SettingsManager : MonoBehaviour
         pathInput.interactable = false;
 #endif
         languageText.text = Localization.CurrentLanguage;
+        fontText.text = FontSwitcher.Instance.CurrentFont.name;
     }
     public void ChangedAnimationDuration()
     {
@@ -163,6 +165,44 @@ public class SettingsManager : MonoBehaviour
         Localization.Cycle(i);
         languageText.text = Localization.CurrentLanguage;
     }
+    public void ChangedFont(int i)
+    {
+        FontSwitcher.Instance.Cycle(i);
+        fontText.text = FontSwitcher.Instance.CurrentFont.name;
+    }
+    public void ResetSettings()
+    {
+        Settings.Instance.animationDuration = 1;
+        animationDurationValue.Set(Settings.Instance.animationDuration, "s");
+
+        Settings.Instance.fishSize = 10;
+        fishSizeValue.Set(Settings.Instance.fishSize, "");
+
+        Settings.Instance.algaeSize = 10;
+        algaeSizeValue.Set(Settings.Instance.algaeSize, "");
+
+        Settings.Instance.decorationSize = 10;
+        decorationSizeValue.Set(Settings.Instance.decorationSize, "");
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        string newPath = "/idbfs/my_tank_game_saves";
+#else
+        string newPath = Application.persistentDataPath;
+#endif
+        if (SaveAndLoad.TryToSave(newPath))
+        {
+            SaveAndLoad.Replace(newPath);
+        }
+        else
+        {
+            Debug.Log("Unable to change path to target path");
+        }
+
+        pathInput.text = Settings.Instance.folder;
+        SaveAndLoad.UpdateSettings();
+
+        FontSwitcher.Instance.ResetFont();
+    }
 }
 
 [Serializable]
@@ -183,5 +223,6 @@ public class SliderValue
         {
             inputText.text = "";
         }
+        SaveAndLoad.UpdateSettings();
     }
 }
