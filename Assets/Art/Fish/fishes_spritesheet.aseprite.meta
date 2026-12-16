@@ -1,0 +1,2336 @@
+fileFormatVersion: 2
+guid: fc9415da19511ef4ca4f97c4606a4070
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  importerVersion: 2
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 32
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationMethod: 0
+    spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 0
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 0
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
+  platformSettingsDirtyTick: 639329624643444352
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: WhaleShark
+    originalName: 
+    pivot: {x: -0.63492066, y: -1.6153847}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 126
+      height: 52
+    spriteID: 9bb6328b1b2e61d42873c5d1b04ae25e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+  - name: WhaleShark_fry
+    originalName: 
+    pivot: {x: -8.296296, y: -10.333334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 496
+      width: 27
+      height: 12
+    spriteID: 4a0eabdaa8634b749898ad193ab9c25e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 496}
+  - name: BelugaSturgeon
+    originalName: 
+    pivot: {x: -0.8, y: -6.304348}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 138
+      y: 4
+      width: 100
+      height: 23
+    spriteID: 5f28562db5c60ce4d9955c0ec86784c7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 138, y: 4}
+  - name: BelugaSturgeon fry
+    originalName: 
+    pivot: {x: -6.7096767, y: -17.666666}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 223
+      width: 31
+      height: 9
+    spriteID: 6e557d826bbf79c4f8f61014adc68a61
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 223}
+  - name: GreatWhiteShark
+    originalName: 
+    pivot: {x: -0.7920792, y: -4.272727}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 64
+      width: 101
+      height: 44
+    spriteID: 2a49507e6c2d4cd40981ff84e82347fa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 64}
+  - name: GreatWhiteShark_fry
+    originalName: 
+    pivot: {x: -10.947369, y: -22.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 54
+      y: 323
+      width: 19
+      height: 10
+    spriteID: 6b35786e0d1fdb442abfd31d1ee7b3e2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 323}
+  - name: BottlenoseDolphin
+    originalName: 
+    pivot: {x: -1.2121212, y: -9}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 244
+      width: 66
+      height: 28
+    spriteID: 22aab4bb41f1a8c4db94b9b9741b32d9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 244}
+  - name: BottlenoseDolphin_baby
+    originalName: 
+    pivot: {x: -7.2727275, y: -24.454546}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 240
+      width: 22
+      height: 11
+    spriteID: 8fa2f74701d1eae479af3da501c5c79d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 240}
+  - name: OceanSunfish
+    originalName: 
+    pivot: {x: -2.0512822, y: -4.8305087}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 177
+      width: 39
+      height: 59
+    spriteID: 0b4d14fa94905c5459648374c8850110
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 177}
+  - name: OceanSunfish_fry
+    originalName: 
+    pivot: {x: -20.571432, y: -48.142853}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 276
+      width: 7
+      height: 7
+    spriteID: 8e946a212a34dfd4f96b056823da89db
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 276}
+  - name: SweetishSardine
+    originalName: 
+    pivot: {x: 1.3617021, y: -11.2105255}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 469
+      width: 47
+      height: 19
+    spriteID: c6106453a0ae6084290a178387dd9327
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 469}
+  - name: SweetishSardine_fry
+    originalName: 
+    pivot: {x: 0, y: -45.4}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 113
+      y: 103
+      width: 9
+      height: 5
+    spriteID: d65a02bff2390b945b2efcd0e80500e8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 103}
+  - name: GummyCatshark
+    originalName: 
+    pivot: {x: 0.81012654, y: -9.153847}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 138
+      y: 72
+      width: 79
+      height: 26
+    spriteID: 6c9f77289e5eba242b0038236a9681d2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 138, y: 72}
+  - name: GummyCatshark_fry
+    originalName: 
+    pivot: {x: -1.684211, y: -25.4}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 54
+      y: 341
+      width: 19
+      height: 10
+    spriteID: 7f0d25477003edd409806565e1db8529
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 341}
+  - name: CandycornClownfish
+    originalName: 
+    pivot: {x: 1.7777778, y: -13.095238}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 144
+      width: 36
+      height: 21
+    spriteID: 7bc70cf392d58e945a9e0eeb9ffd41ce
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 144}
+  - name: CandycornClownfish_fry
+    originalName: 
+    pivot: {x: 1.6000004, y: -48.333336}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 120
+      y: 223
+      width: 10
+      height: 6
+    spriteID: e4266d650cca7f941a8bdf2f8a3a4c55
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 120, y: 223}
+  - name: BubblegumBetta
+    originalName: 
+    pivot: {x: 1.5238094, y: -8.828571}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 280
+      width: 42
+      height: 35
+    spriteID: 0670b9468df142b4cb6385431cbd79c6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 280}
+  - name: BubblegumBetta_fry
+    originalName: 
+    pivot: {x: 1.2307695, y: -42}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 113
+      y: 202
+      width: 13
+      height: 8
+    spriteID: ff7060442c144f047b5f31a86c69a4fe
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 202}
+  - name: RoyalGramma
+    originalName: 
+    pivot: {x: 4.682927, y: -7.3076925}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 435
+      width: 41
+      height: 26
+    spriteID: eb5815f089c47e8489f819ef3fe373a4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 435}
+  - name: RoyalGramma_fry
+    originalName: 
+    pivot: {x: 10.666666, y: -35}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 60
+      y: 365
+      width: 12
+      height: 6
+    spriteID: 7a1afacfa9374f94784fdeaab15b9b7e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 60, y: 365}
+  - name: GreenReefChromis
+    originalName: 
+    pivot: {x: 4, y: -4.7931037}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 365
+      width: 48
+      height: 29
+    spriteID: acaff8e7e8df15e4da38355d7d53faf2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 365}
+  - name: GreenReefChromis_fry
+    originalName: 
+    pivot: {x: 11.636363, y: -32.6}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 54
+      y: 294
+      width: 11
+      height: 5
+    spriteID: 4a79c89ce9b441642908168e505e1819
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 294}
+  - name: BlueSapphireDamselfish
+    originalName: 
+    pivot: {x: 7.384616, y: -12.052632}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 217
+      y: 35
+      width: 26
+      height: 19
+    spriteID: 4988412b8127a5c4185be2da5cf99c75
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 217, y: 35}
+  - name: BlueSapphireDamselfish_fry
+    originalName: 
+    pivot: {x: 11.999999, y: -48.600002}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 60
+      y: 379
+      width: 12
+      height: 5
+    spriteID: 2e8aa46f9684fae42b2ed1c2b0601246
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 60, y: 379}
+  - name: OrangeButterflyfish
+    originalName: 
+    pivot: {x: 2.7826087, y: -4.8867927}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 116
+      width: 69
+      height: 53
+    spriteID: 7317abfd4b8ca3b47a6f38e0f701a6f2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 116}
+  - name: OrangeButterflyfish_fry
+    originalName: 
+    pivot: {x: 5.6000004, y: -33.666664}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 259
+      width: 20
+      height: 9
+    spriteID: 1e16843962cf81b46a78fa8bb116d507
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 259}
+  - name: Clownfish
+    originalName: 
+    pivot: {x: 5.333334, y: -15.380952}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 173
+      width: 36
+      height: 21
+    spriteID: e94561132c378994eb4758bdb523fb50
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 173}
+  - name: Clownfish_fry
+    originalName: 
+    pivot: {x: 14.4, y: -56.333336}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 54
+      y: 280
+      width: 10
+      height: 6
+    spriteID: dcccce35b9909474f8ea91712fd0d822
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 280}
+  - name: NeonTetra
+    originalName: 
+    pivot: {x: 16.88889, y: -3}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 111
+      y: 240
+      width: 18
+      height: 10
+    spriteID: 7c684f4324d0cec4898d5a5f9304972c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 111, y: 240}
+  - name: NeonTetra_fry
+    originalName: 
+    pivot: {x: 24.727274, y: -7}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 54
+      y: 307
+      width: 11
+      height: 5
+    spriteID: 2ab8afde19ca8e0499baf0b741c5eb98
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 54, y: 307}
+  - name: snowball pleco
+    originalName: 
+    pivot: {x: 5.9607844, y: -3.1599998}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 402
+      width: 51
+      height: 25
+    spriteID: 1c1bc975270ccca4cada9177d87e4cb0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 402}
+  - name: sucking pleco
+    originalName: 
+    pivot: {x: 11.428572, y: -1.0000001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 51
+      y: 177
+      width: 21
+      height: 52
+    spriteID: 3bd524bc03b813b4c9883926adb17e7f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 51, y: 177}
+  - name: pleco_fry
+    originalName: 
+    pivot: {x: 27.428574, y: -7.0000005}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 63
+      y: 402
+      width: 7
+      height: 13
+    spriteID: 33c8bf34433933044875b0d753d95eec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 63, y: 402}
+  - name: ChiliRasbora
+    originalName: 
+    pivot: {x: 12.666666, y: -9.461538}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 202
+      width: 24
+      height: 13
+    spriteID: 58c2bf911e4b1c44995871ce45537350
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 202}
+  - name: ChiliRasbora_fry
+    originalName: 
+    pivot: {x: 24.727274, y: -26.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 113
+      y: 64
+      width: 11
+      height: 5
+    spriteID: 4c2c5579de466354ba0057ac9ec72e66
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 64}
+  - name: BosemaniRainbowfish
+    originalName: 
+    pivot: {x: 8, y: -7.4}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 116
+      width: 38
+      height: 20
+    spriteID: 7a7aa6358037b1e4ea084f16daeb999d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 116}
+  - name: BosemaniRainbowfish_fry
+    originalName: 
+    pivot: {x: 16, y: -23}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 454
+      width: 16
+      height: 7
+    spriteID: 2b3e12e69c3058548a2af5f3a334313c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 454}
+  - name: PeaPufferfish
+    originalName: 
+    pivot: {x: 15.2, y: -17.181816}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 435
+      width: 20
+      height: 11
+    spriteID: 3e48cf5356c392544bfaeb8cf60df68d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 435}
+  - name: peapufferfish_fry
+    originalName: 
+    pivot: {x: 34, y: -39}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 81
+      y: 291
+      width: 8
+      height: 5
+    spriteID: 5fd0d04957b023a488e753d586b7d6bd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 81, y: 291}
+  - name: PandaEndler
+    originalName: 
+    pivot: {x: 11.692307, y: -18.333334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 39
+      y: 496
+      width: 26
+      height: 12
+    spriteID: 0b95095a4cf6f864f835bc81b9ba7dc6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 39, y: 496}
+  - name: pandaengler_fry
+    originalName: 
+    pivot: {x: 24.727274, y: -45.4}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 113
+      y: 77
+      width: 11
+      height: 5
+    spriteID: 6ba4b0110cb8e4845bdb360542661a45
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 77}
+  - name: MawaliCichlid
+    originalName: 
+    pivot: {x: 4.28169, y: -8.655173}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 138
+      y: 35
+      width: 71
+      height: 29
+    spriteID: 2ccab859ff8bc6c4380f1c9c467855d7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 138, y: 35}
+  - name: MalawiCichlid_fry
+    originalName: 
+    pivot: {x: 20.363636, y: -55}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 113
+      y: 90
+      width: 11
+      height: 5
+    spriteID: 0fd92d34aaf4183498b53ae1ea436ecb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 90}
+  - name: Betta
+    originalName: 
+    pivot: {x: 7.2380953, y: -9.117646}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 323
+      width: 42
+      height: 34
+    spriteID: a3488645de8ac4947b922366c5ec6124
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 323}
+  - name: Betta_fry
+    originalName: 
+    pivot: {x: 18.461538, y: -42}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 59
+      y: 469
+      width: 13
+      height: 8
+    spriteID: 98caacba477f20442874ac442d10d8b3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 59, y: 469}
+  spriteSheetImportData: []
+  tileSetImportData: []
+  asepriteLayers:
+  - layerIndex: 1
+    uuid:
+      value0: 4284025096
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: fishes
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 2
+    uuid:
+      value0: 1304208428
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: giant fish
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 3
+    uuid:
+      value0: 2095097311
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: WhaleShark
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: WhaleShark
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 400
+        y: 84
+        width: 126
+        height: 52
+      spriteId: 9bb6328b1b2e61d42873c5d1b04ae25e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 4
+    uuid:
+      value0: 2359548041
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: WhaleShark_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: WhaleShark_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 544
+        y: 124
+        width: 27
+        height: 12
+      spriteId: 4a0eabdaa8634b749898ad193ab9c25e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 5
+    uuid:
+      value0: 3679761226
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BelugaSturgeon
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BelugaSturgeon
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 400
+        y: 145
+        width: 100
+        height: 23
+      spriteId: 5f28562db5c60ce4d9955c0ec86784c7
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 6
+    uuid:
+      value0: 4201351829
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BelugaSturgeon fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BelugaSturgeon fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 528
+        y: 159
+        width: 31
+        height: 9
+      spriteId: 6e557d826bbf79c4f8f61014adc68a61
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 7
+    uuid:
+      value0: 1948081392
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GreatWhiteShark
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GreatWhiteShark
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 400
+        y: 188
+        width: 101
+        height: 44
+      spriteId: 2a49507e6c2d4cd40981ff84e82347fa
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 8
+    uuid:
+      value0: 2792531472
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GreatWhiteShark_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GreatWhiteShark_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 528
+        y: 222
+        width: 19
+        height: 10
+      spriteId: 6b35786e0d1fdb442abfd31d1ee7b3e2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 9
+    uuid:
+      value0: 2300071398
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BottlenoseDolphin
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BottlenoseDolphin
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 400
+        y: 252
+        width: 66
+        height: 28
+      spriteId: 22aab4bb41f1a8c4db94b9b9741b32d9
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 10
+    uuid:
+      value0: 3638376759
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BottlenoseDolphin_baby
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BottlenoseDolphin_baby
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 480
+        y: 269
+        width: 22
+        height: 11
+      spriteId: 8fa2f74701d1eae479af3da501c5c79d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 11
+    uuid:
+      value0: 1714677725
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: OceanSunfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: OceanSunfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 400
+        y: 285
+        width: 39
+        height: 59
+      spriteId: 0b4d14fa94905c5459648374c8850110
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 12
+    uuid:
+      value0: 277744779
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: OceanSunfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: OceanSunfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 464
+        y: 337
+        width: 7
+        height: 7
+      spriteId: 8e946a212a34dfd4f96b056823da89db
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 2
+  - layerIndex: 13
+    uuid:
+      value0: 2705429036
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: candy fish
+    layerFlags: 33
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 14
+    uuid:
+      value0: 2315284071
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: SweetishSardine
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: SweetishSardine
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 256
+        y: 213
+        width: 47
+        height: 19
+      spriteId: c6106453a0ae6084290a178387dd9327
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 15
+    uuid:
+      value0: 892099033
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: SweetishSardine_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: SweetishSardine_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 320
+        y: 227
+        width: 9
+        height: 5
+      spriteId: d65a02bff2390b945b2efcd0e80500e8
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 16
+    uuid:
+      value0: 2674119121
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GummyCatshark
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GummyCatshark
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 256
+        y: 238
+        width: 79
+        height: 26
+      spriteId: 6c9f77289e5eba242b0038236a9681d2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 17
+    uuid:
+      value0: 2010838767
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GummyCatshark_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GummyCatshark_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 352
+        y: 254
+        width: 19
+        height: 10
+      spriteId: 7f0d25477003edd409806565e1db8529
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 18
+    uuid:
+      value0: 3667692875
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: CandycornClownfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: CandycornClownfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 256
+        y: 275
+        width: 36
+        height: 21
+      spriteId: 7bc70cf392d58e945a9e0eeb9ffd41ce
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 19
+    uuid:
+      value0: 2808645757
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: CandycornClownfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: CandycornClownfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 304
+        y: 290
+        width: 10
+        height: 6
+      spriteId: e4266d650cca7f941a8bdf2f8a3a4c55
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 20
+    uuid:
+      value0: 1299159958
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BubblegumBetta
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BubblegumBetta
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 256
+        y: 309
+        width: 42
+        height: 35
+      spriteId: 0670b9468df142b4cb6385431cbd79c6
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 21
+    uuid:
+      value0: 463587442
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BubblegumBetta_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BubblegumBetta_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 304
+        y: 336
+        width: 13
+        height: 8
+      spriteId: ff7060442c144f047b5f31a86c69a4fe
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 13
+  - layerIndex: 22
+    uuid:
+      value0: 4051506502
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: saltwater fish
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 23
+    uuid:
+      value0: 523598513
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: RoyalGramma
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: RoyalGramma
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 190
+        width: 41
+        height: 26
+      spriteId: eb5815f089c47e8489f819ef3fe373a4
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 24
+    uuid:
+      value0: 1624138531
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: RoyalGramma_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: RoyalGramma_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 192
+        y: 210
+        width: 12
+        height: 6
+      spriteId: 7a1afacfa9374f94784fdeaab15b9b7e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 25
+    uuid:
+      value0: 3185416711
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GreenReefChromis
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GreenReefChromis
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 139
+        width: 48
+        height: 29
+      spriteId: acaff8e7e8df15e4da38355d7d53faf2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 26
+    uuid:
+      value0: 4050157061
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: GreenReefChromis_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: GreenReefChromis_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 192
+        y: 163
+        width: 11
+        height: 5
+      spriteId: 4a79c89ce9b441642908168e505e1819
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 27
+    uuid:
+      value0: 2326029605
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BlueSapphireDamselfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BlueSapphireDamselfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 229
+        width: 26
+        height: 19
+      spriteId: 4988412b8127a5c4185be2da5cf99c75
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 28
+    uuid:
+      value0: 1314796419
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BlueSapphireDamselfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BlueSapphireDamselfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 176
+        y: 243
+        width: 12
+        height: 5
+      spriteId: 2e8aa46f9684fae42b2ed1c2b0601246
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 29
+    uuid:
+      value0: 4038503934
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: OrangeButterflyfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: OrangeButterflyfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 259
+        width: 69
+        height: 53
+      spriteId: 7317abfd4b8ca3b47a6f38e0f701a6f2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 30
+    uuid:
+      value0: 3507957282
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: OrangeButterflyfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: OrangeButterflyfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 208
+        y: 303
+        width: 20
+        height: 9
+      spriteId: 1e16843962cf81b46a78fa8bb116d507
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 31
+    uuid:
+      value0: 3793289674
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Clownfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Clownfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 323
+        width: 36
+        height: 21
+      spriteId: e94561132c378994eb4758bdb523fb50
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 32
+    uuid:
+      value0: 2179654262
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Clownfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Clownfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 176
+        y: 338
+        width: 10
+        height: 6
+      spriteId: dcccce35b9909474f8ea91712fd0d822
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 33
+    uuid:
+      value0: 3481226844
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: freshwater fish
+    layerFlags: 33
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 34
+    uuid:
+      value0: 1933645865
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: NeonTetra
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: NeonTetra
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 30
+        width: 18
+        height: 10
+      spriteId: 7c684f4324d0cec4898d5a5f9304972c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 35
+    uuid:
+      value0: 1353926623
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: NeonTetra_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: NeonTetra_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 48
+        y: 35
+        width: 11
+        height: 5
+      spriteId: 2ab8afde19ca8e0499baf0b741c5eb98
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 36
+    uuid:
+      value0: 1218956498
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: snowball pleco
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: snowball pleco
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 79
+        width: 51
+        height: 25
+      spriteId: 1c1bc975270ccca4cada9177d87e4cb0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 37
+    uuid:
+      value0: 840102752
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: sucking pleco
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: sucking pleco
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 80
+        y: 52
+        width: 21
+        height: 52
+      spriteId: 3bd524bc03b813b4c9883926adb17e7f
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 38
+    uuid:
+      value0: 1458182558
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: pleco_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: pleco_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 128
+        y: 91
+        width: 7
+        height: 13
+      spriteId: 33c8bf34433933044875b0d753d95eec
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 39
+    uuid:
+      value0: 3595602802
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: ChiliRasbora
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: ChiliRasbora
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 123
+        width: 24
+        height: 13
+      spriteId: 58c2bf911e4b1c44995871ce45537350
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 40
+    uuid:
+      value0: 3292109346
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: ChiliRasbora_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: ChiliRasbora_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 48
+        y: 131
+        width: 11
+        height: 5
+      spriteId: 4c2c5579de466354ba0057ac9ec72e66
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 41
+    uuid:
+      value0: 382850907
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BosemaniRainbowfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BosemaniRainbowfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 148
+        width: 38
+        height: 20
+      spriteId: 7a7aa6358037b1e4ea084f16daeb999d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 42
+    uuid:
+      value0: 285440625
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: BosemaniRainbowfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: BosemaniRainbowfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 64
+        y: 161
+        width: 16
+        height: 7
+      spriteId: 2b3e12e69c3058548a2af5f3a334313c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 43
+    uuid:
+      value0: 3235095803
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: PeaPufferfish
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: PeaPufferfish
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 189
+        width: 20
+        height: 11
+      spriteId: 3e48cf5356c392544bfaeb8cf60df68d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 44
+    uuid:
+      value0: 3742741553
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: peapufferfish_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: peapufferfish_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 48
+        y: 195
+        width: 8
+        height: 5
+      spriteId: 5fd0d04957b023a488e753d586b7d6bd
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 45
+    uuid:
+      value0: 2703185119
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: PandaEndler
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: PandaEndler
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 220
+        width: 26
+        height: 12
+      spriteId: 0b95095a4cf6f864f835bc81b9ba7dc6
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 46
+    uuid:
+      value0: 3620153900
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: pandaengler_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: pandaengler_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 48
+        y: 227
+        width: 11
+        height: 5
+      spriteId: 6ba4b0110cb8e4845bdb360542661a45
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 47
+    uuid:
+      value0: 597000628
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: MawaliCichlid
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: MawaliCichlid
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 251
+        width: 71
+        height: 29
+      spriteId: 2ccab859ff8bc6c4380f1c9c467855d7
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 48
+    uuid:
+      value0: 774623956
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: MalawiCichlid_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: MalawiCichlid_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 96
+        y: 275
+        width: 11
+        height: 5
+      spriteId: 0fd92d34aaf4183498b53ae1ea436ecb
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 49
+    uuid:
+      value0: 3112599335
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Betta
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Betta
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 16
+        y: 310
+        width: 42
+        height: 34
+      spriteId: a3488645de8ac4947b922366c5ec6124
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  - layerIndex: 50
+    uuid:
+      value0: 607865697
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Betta_fry
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Betta_fry
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 80
+        y: 336
+        width: 13
+        height: 8
+      spriteId: 98caacba477f20442874ac442d10d8b3
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 33
+  tileSets: []
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Android
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: WebGL
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  generatePhysicsShape: 0
+  secondarySpriteTextures: []
+  previousTextureSize: {x: 256, y: 512}
+  canvasSize: {x: 640, y: 360}
