@@ -123,7 +123,10 @@ public class FishFeeding : MonoBehaviour, IFishBehaviour
         switch (fish.data.diet)
         {
             case FishDiet.Herbivore: return food.type == FoodType.Plant;
-            case FishDiet.Carnivore: return food.type == FoodType.Meat && fish.Size >= food.size;
+            // Other fish must be strictly smaller (babies, dwarfs, small species); meat food only needs to fit.
+            case FishDiet.Carnivore:
+                if (food.type != FoodType.Meat) return false;
+                return food.CompareTag("Fish") ? fish.Size > food.size : fish.Size >= food.size;
             case FishDiet.AlgaeEater: return food.type == FoodType.Algae;
             default: return food.type != FoodType.Algae;
         }

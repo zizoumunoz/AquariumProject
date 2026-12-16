@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 5948671516131042981, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 1
   rarity: 2
-  price: 50
+  price: 1500
   description: Many species have a false eyespot near the tail to confuse predators. They are also known for pairing up with a single partner for years.
   fishStatus:
     baseSize: 1

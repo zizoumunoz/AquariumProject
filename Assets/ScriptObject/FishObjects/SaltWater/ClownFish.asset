@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 5003286284069781716, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 0
   rarity: 0
-  price: 30
+  price: 150
   description: It lives among sea anemones, protected from their stings by a coat of mucus. Every clownfish is born male, and the dominant one in a group can become female.
   fishStatus:
     baseSize: 1
