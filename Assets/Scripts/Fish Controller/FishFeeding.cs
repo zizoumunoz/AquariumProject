@@ -49,7 +49,7 @@ public class FishFeeding : MonoBehaviour, IFishBehaviour
 
         if (aimedFood == null && !AquireTarget()) return false;
 
-        movement.MoveTo(aimedFood.transform.position, fish.CurrentSpeed);
+        movement.MoveTo(aimedFood.AimPoint, fish.CurrentSpeed);
         AlertPrey();
         TryEat();
         return true;
@@ -108,7 +108,7 @@ public class FishFeeding : MonoBehaviour, IFishBehaviour
             if (!source.IsAvailable() || !CanEat(source)) continue;
             if (source.CompareTag("Fish") && source.GetComponent<FishController>().Data == fish.Data) continue;
 
-            float d = Vector2.SqrMagnitude(transform.position - food.transform.position);
+            float d = Vector2.SqrMagnitude((Vector2)transform.position - source.AimPoint);
             if (d < best)
             {
                 best = d;

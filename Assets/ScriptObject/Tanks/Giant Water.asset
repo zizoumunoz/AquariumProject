@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Giant Water
   m_EditorClassIdentifier: Assembly-CSharp::TankSO
   type: 2
-  sprite: {fileID: -833002866027659194, guid: d48e9b56a01f21b49974209020603e86, type: 3}
+  sprite: {fileID: 6657907508712644894, guid: d2af33b81bc242049a15227a8945879e, type: 3}
   startAttributes:
     oxigen: 5
     temperature: 0

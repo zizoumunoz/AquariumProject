@@ -1,21 +1,24 @@
+using System;
 using UnityEngine;
 
-[RequireComponent(typeof(SpriteRenderer), typeof(Animator))]
+[RequireComponent(typeof(FoodSource))]
 public class Kelp : MonoBehaviour
 {
-    private static readonly int ReloadingParam = Animator.StringToHash("Reloading");
-
     [SerializeField] private KelpSO data;
 
     private FoodSource source;
-    private Animator animator;
     private float reloadTimer;
     private bool reloading;
+
+    public event Action Depleted;
+    public event Action Refilled;
+
+    public int MaxBites { get { return data.bitesBeforeReload; } }
+    public int BitesLeft { get { return source.bitesLeft; } }
 
     private void Awake()
     {
         source = GetComponent<FoodSource>();
-        animator = GetComponent<Animator>();
 
         source.fullnessRestore = data.fullnessPerBite;
         source.bitesLeft = data.bitesBeforeReload;
@@ -33,17 +36,18 @@ public class Kelp : MonoBehaviour
         if (reloadTimer <= 0f) Refresh();
     }
 
+    // While reloading bitesLeft stays at 0, so FoodSource.IsAvailable() is false and fish ignore the kelp.
     private void StartReload()
     {
         reloading = true;
         reloadTimer = data.reloadTime;
-        animator.SetBool(ReloadingParam, true);
+        Depleted?.Invoke();
     }
 
     private void Refresh()
     {
         reloading = false;
         source.bitesLeft = data.bitesBeforeReload;
-        animator.SetBool(ReloadingParam, false);
+        Refilled?.Invoke();
     }
 }

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1d0c19160aba9604a8df2c58682d61bc
+guid: cede15f09b399334f8b56540d34d595a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6287959052576420986
-    second: Salt_Water_Backdrop_0
+      213: -1595772889795440879
+    second: candy_background_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -99,6 +99,19 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -115,23 +128,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Salt_Water_Backdrop_0
+      name: candy_background_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 518
-        height: 348
+        x: 8
+        y: 8
+        width: 640
+        height: 360
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a74f40b7171534750800000000000000
-      internalID: 6287959052576420986
+      spriteID: 11f4b81f20daad9e0800000000000000
+      internalID: -1595772889795440879
       vertices: []
       indices: 
       edges: []
@@ -140,7 +153,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5142b2d088407f743a066d1ff8d3a8da
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Salt_Water_Backdrop_0: 6287959052576420986
+      candy_background_0: -1595772889795440879
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

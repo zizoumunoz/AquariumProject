@@ -1,26 +1,13 @@
-    using UnityEngine;
+using UnityEngine;
 
+// One-use item: cleans all algae in the active tank, then removes itself.
 public class Scrapper : MonoBehaviour
 {
-    public float size;
     public void Start()
     {
-        float totalAlgea = AlgaeVisuals.instance.transform.childCount;
-        float newTotalAlgea = AlgaeVisuals.instance.transform.childCount;
-
-        for (int i = 0; i < totalAlgea; i++)
-        {
-            if (AlgaeVisuals.instance.transform.GetChild(i).position.x > transform.position.x - 0.5f * size &&
-                AlgaeVisuals.instance.transform.GetChild(i).position.x < transform.position.x + 0.5f * size)
-            {
-                Destroy(AlgaeVisuals.instance.transform.GetChild(i).gameObject);
-                newTotalAlgea--;
-            }
-        }
-
-
-        TankDatabase.instance.activeTank.currentAttibutes.algaeLevel
-            = newTotalAlgea / AlgaeVisuals.instance._maxSpots * 100;
+        // AlgaeVisuals keeps the number of algae spots matched to algaeLevel every frame,
+        // so setting it to 0 removes every spot in the tank.
+        TankDatabase.instance.activeTank.currentAttibutes.algaeLevel = 0f;
 
         Destroy(gameObject);
     }

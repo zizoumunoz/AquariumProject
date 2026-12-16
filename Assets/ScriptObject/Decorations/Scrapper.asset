@@ -22,6 +22,6 @@ MonoBehaviour:
     salinity: 50
     light: 50
   description: Scrapps the mold to clean the tank
-  price: 10
+  price: 100
   restrictPlacement: 0
   id: scrapper

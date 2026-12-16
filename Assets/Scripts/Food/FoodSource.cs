@@ -42,6 +42,12 @@ public class FoodSource : MonoBehaviour
     {
         return bitesLeft - fishes.Count > 0;
     }
+    // Where fish should swim to: the middle of the eat collider (e.g. halfway up the kelp),
+    // not the pivot, which can sit at the very bottom of the sprite.
+    public Vector2 AimPoint
+    {
+        get { return col != null && col.enabled ? (Vector2)col.bounds.center : (Vector2)transform.position; }
+    }
     public float DistanceTo(Collider2D body)
     {
         if (col == null) return Vector2.Distance(body.bounds.center, transform.position);

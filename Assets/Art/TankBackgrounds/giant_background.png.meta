@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c6cac17aade00d144814dd43b3382c15
+guid: d2af33b81bc242049a15227a8945879e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4109339757902598570
-    second: Fresh_Water_Backdrop_0
+      213: 6657907508712644894
+    second: giant_background_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -99,6 +99,19 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -115,23 +128,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fresh_Water_Backdrop_0
+      name: giant_background_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 518
-        height: 348
+        x: 8
+        y: 8
+        width: 640
+        height: 360
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aa19c23dcbe470930800000000000000
-      internalID: 4109339757902598570
+      spriteID: e112934aa93a56c50800000000000000
+      internalID: 6657907508712644894
       vertices: []
       indices: 
       edges: []
@@ -140,7 +153,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5277590b7370d5b47974a036b83b5c0e
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fresh_Water_Backdrop_0: 4109339757902598570
+      giant_background_0: 6657907508712644894
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

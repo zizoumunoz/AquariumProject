@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Candy Water
   m_EditorClassIdentifier: Assembly-CSharp::TankSO
   type: 3
-  sprite: {fileID: -8879415820487627639, guid: d48e9b56a01f21b49974209020603e86, type: 3}
+  sprite: {fileID: -1595772889795440879, guid: cede15f09b399334f8b56540d34d595a, type: 3}
   startAttributes:
     oxigen: 9
     temperature: 10

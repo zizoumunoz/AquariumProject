@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Fresh Water
   m_EditorClassIdentifier: Assembly-CSharp::TankSO
   type: 0
-  sprite: {fileID: 21300000, guid: 55788a1bc592ee94d83b75793b429a11, type: 3}
+  sprite: {fileID: -7879290080132561048, guid: 16e4c933c3e34a1468e5be94f182ea91, type: 3}
   startAttributes:
     oxigen: 8
     temperature: 20
