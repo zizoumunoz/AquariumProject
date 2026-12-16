@@ -11,8 +11,10 @@ public class FontSwitcher
             return instance ??= new();
         }
     }
-    private const string SaveKey = "FontIndex";
+    private const string SaveKey = "FontName";
+    private const string LegacySaveKey = "FontIndex";
     private const string FolderPath = "Fonts/";
+    private const string DefaultFontName = "Coiny-Regular SDF";
 
     private TMP_FontAsset[] fonts;
 
@@ -33,16 +35,36 @@ public class FontSwitcher
     private static void Start()
     {
         Instance.fonts = Resources.LoadAll<TMP_FontAsset>(FolderPath);
-        Instance.currentIndex = PlayerPrefs.GetInt(SaveKey, 0);
         if (Instance.fonts == null || Instance.fonts.Length == 0)
         {
             Debug.LogWarning("FontSwitcher: No fonts assigned.");
             return;
         }
 
-        Instance.currentIndex = Mathf.Clamp(Instance.currentIndex, 0, Instance.fonts.Length - 1);
+        // The old index-based setting broke whenever fonts were added or removed, so it is dropped.
+        PlayerPrefs.DeleteKey(LegacySaveKey);
+
+        string savedName = PlayerPrefs.GetString(SaveKey, DefaultFontName);
+        Instance.currentIndex = Instance.IndexOf(savedName);
+        if (Instance.currentIndex < 0) Instance.currentIndex = Instance.DefaultIndex();
 
         Instance.ApplyToAll();
+    }
+
+    private int IndexOf(string fontName)
+    {
+        return System.Array.FindIndex(fonts, f => f.name == fontName);
+    }
+
+    private int DefaultIndex()
+    {
+        int index = IndexOf(DefaultFontName);
+        if (index < 0)
+        {
+            Debug.LogWarning($"FontSwitcher: Default font '{DefaultFontName}' not found in Resources/{FolderPath}, using '{fonts[0].name}'.");
+            return 0;
+        }
+        return index;
     }
 
     public void Cycle(int cycle)
@@ -60,7 +82,7 @@ public class FontSwitcher
 
     private void SaveSelection()
     {
-        PlayerPrefs.SetInt(SaveKey, currentIndex);
+        PlayerPrefs.SetString(SaveKey, CurrentFont.name);
         PlayerPrefs.Save();
     }
 
@@ -81,7 +103,10 @@ public class FontSwitcher
     }
     public void ResetFont()
     {
-        currentIndex = 0;
+        if (fonts == null || fonts.Length == 0)
+            return;
+
+        currentIndex = DefaultIndex();
 
         SaveSelection();
         ApplyToAll();
