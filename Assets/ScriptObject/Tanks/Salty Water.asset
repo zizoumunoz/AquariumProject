@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Salty Water
   m_EditorClassIdentifier: Assembly-CSharp::TankSO
   type: 1
-  sprite: {fileID: -216754732723819541, guid: b54408d062ff472458d8be8e818babb4, type: 3}
+  sprite: {fileID: 7486391479404919512, guid: d48e9b56a01f21b49974209020603e86, type: 3}
   startAttributes:
     oxigen: 6
     temperature: 45
