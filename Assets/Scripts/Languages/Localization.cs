@@ -86,6 +86,10 @@ public static class Localization
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetOnPlay()
     {
+        current = null;
+        fallback = null;
+        currentLanguage = null;
+
         TextAsset[] texts = Resources.LoadAll<TextAsset>(FolderPath);
 
         allLanguages = texts.Select(x => x.name).ToArray();

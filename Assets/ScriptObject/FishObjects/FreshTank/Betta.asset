@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Betta
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Betta
-  sprite: {fileID: 21300000, guid: bfa07048ec3e2d8419b0c71c8f7c90c3, type: 3}
+  sprite: {fileID: 6576446523289194484, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 0
   rarity: 0
   price: 20

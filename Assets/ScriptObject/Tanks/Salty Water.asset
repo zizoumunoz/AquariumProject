@@ -21,7 +21,6 @@ MonoBehaviour:
     pHLevel: 7
     salinity: 30000
     light: 40
-  maxFish: 10
   price: 5000
   fishes:
   - {fileID: 11400000, guid: dcc0eb62b3a48ba4cb5f1b97cfd9d2c6, type: 2}
@@ -31,6 +30,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c6e2b7cececd0ea42ad49bf1f85a7203, type: 2}
   - {fileID: 11400000, guid: fad83b3e447b6d9449e5f8aa5d0816cd, type: 2}
   - {fileID: 11400000, guid: 68160255ea251224e8b6be1cef33b74d, type: 2}
+  - {fileID: 11400000, guid: 8861e8b9daaf55e42b26d1a4dc4cc988, type: 2}
   - {fileID: 11400000, guid: 6bec145d7a71b4840a515739e78f1f79, type: 2}
   - {fileID: 11400000, guid: 41a41b2eaf77b614a8014cff10a09f90, type: 2}
   - {fileID: 11400000, guid: 9de0e9a05bafb53479682e5e8b87b52c, type: 2}

@@ -24,16 +24,12 @@ MonoBehaviour:
   price: 500
   fishes:
   - {fileID: 11400000, guid: 4d860ee4cf3738646bcda2b4dc7e1b88, type: 2}
-  - {fileID: 11400000, guid: 8861e8b9daaf55e42b26d1a4dc4cc988, type: 2}
-  - {fileID: 11400000, guid: af469f779e00c1640b7ec50484986726, type: 2}
-  - {fileID: 11400000, guid: 9ab6c497fd73a3144888d885d811a266, type: 2}
-  - {fileID: 11400000, guid: 7f635945748737446b25ff944c30ab5f, type: 2}
-  - {fileID: 11400000, guid: e09585334ef0e0748a353cbe31f6107e, type: 2}
-  - {fileID: 11400000, guid: cdd52f54690f54a44871ee4d56562ed1, type: 2}
-  - {fileID: 11400000, guid: d89505c0e208cc348b047909ec3ed81e, type: 2}
-  - {fileID: 11400000, guid: 9ce21ef6ee7b41a4dbf0f326ca368e0d, type: 2}
-  - {fileID: 11400000, guid: 05726a96de41a7744b6f2f246e4eb2a2, type: 2}
-  - {fileID: 11400000, guid: 1e58052344a642a469eb469f2c70fc0a, type: 2}
+  - {fileID: 11400000, guid: dd0cd3f533cc4d94aba3b21e9332c672, type: 2}
+  - {fileID: 11400000, guid: f26dc4735d27d2742b9457d075a743e0, type: 2}
+  - {fileID: 11400000, guid: 4d860ee4cf3738646bcda2b4dc7e1b88, type: 2}
+  - {fileID: 11400000, guid: 06a0814dd15e5d04987439e356a62bb9, type: 2}
+  - {fileID: 11400000, guid: 0bc2884aa3984db2b81a8b0754c67c99, type: 2}
+  - {fileID: 11400000, guid: bb4f15f28e554b928fbfabba3209d3e9, type: 2}
   traits:
   - {fileID: 11400000, guid: db30efa53a5723e45ba209295f62575f, type: 2}
   - {fileID: 11400000, guid: de831e8096a7477498b58666dd15d51f, type: 2}

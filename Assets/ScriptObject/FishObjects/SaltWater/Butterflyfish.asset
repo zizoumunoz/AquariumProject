@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Butterflyfish
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Butterflyfish
-  sprite: {fileID: -6498195151744258551, guid: 552903f9d1257ae4e8a4cb321cba9397, type: 3}
+  sprite: {fileID: 5948671516131042981, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 1
   rarity: 2
   price: 50
