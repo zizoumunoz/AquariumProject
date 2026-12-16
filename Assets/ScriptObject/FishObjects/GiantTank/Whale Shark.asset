@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Whale Shark
   sprite: {fileID: 8189024732686890812, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: -8462230543719672892, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 2
   rarity: 0
   price: 2200

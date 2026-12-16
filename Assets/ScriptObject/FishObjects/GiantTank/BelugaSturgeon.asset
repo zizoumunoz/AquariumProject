@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Beluga Sturgeon
   sprite: {fileID: 2171125604442978042, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: -5903900662479404577, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 1
   rarity: 2
   price: 15000

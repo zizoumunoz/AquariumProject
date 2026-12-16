@@ -83,7 +83,7 @@ public class FishPanel : MonoBehaviour
             return;
         }
         fishCam.transform.position = fish.transform.position + Vector3.back * 1;
-        fishCam.orthographicSize = fish.Size;
+        fishCam.orthographicSize = fish.VisualSize;
         fishHappiness.value = fish.Happiness;
         fishHunger.value = fish.Fullness;
         fishStats.text =

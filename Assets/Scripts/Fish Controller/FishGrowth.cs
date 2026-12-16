@@ -19,6 +19,8 @@ public class FishGrowth : MonoBehaviour
     public void Setup(float savedTimer)
     {
         timer = savedTimer != -1f ? savedTimer : fish.Data.fishStatus.ageTime * fish.statusMultiplier.ageTime;
+        // Saved adults load as adults right away (no frame of baby sprite).
+        age = timer <= 0f ? Age.Adult : Age.Young;
         ready = true;
     }
 
@@ -30,8 +32,7 @@ public class FishGrowth : MonoBehaviour
         if (timer > 0f) return;
 
         age = Age.Adult;
-        transform.localScale = Vector3.one * fish.Size;
-        GetComponent<FoodSource>().size = fish.Size; 
+        fish.ApplyAgeSprite();
 
     }
 

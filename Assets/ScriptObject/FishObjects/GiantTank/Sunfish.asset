@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Sunfish
   sprite: {fileID: -5785293000876998656, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: 7736776850081200001, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 2
   rarity: 1
   price: 5500

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Candycorn Clownfish
   sprite: {fileID: 7179908004264206911, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: 8138210085640148052, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 2
   rarity: 0
   price: 25000

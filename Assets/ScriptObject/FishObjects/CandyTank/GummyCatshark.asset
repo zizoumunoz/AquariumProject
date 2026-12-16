@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Gummy Catshark
   sprite: {fileID: -29401343555262515, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: -7176467251301823072, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 1
   rarity: 2
   price: 150000

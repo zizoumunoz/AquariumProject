@@ -29,6 +29,8 @@ public class FishSO : ScriptableObject
     [Header("Info")]
     public string fishName;
     public Sprite sprite;
+    [Tooltip("Optional baby sprite, drawn at its own pixel size. Falls back to Sprite (scaled down) when empty.")]
+    public Sprite youngSprite;
     public FishDiet diet = FishDiet.Herbivore;
     public Rarity rarity = Rarity.Common;
     public int price = 50;
@@ -49,6 +51,9 @@ public class FishSO : ScriptableObject
     });
 
     public string DisplayRarity => Localization.Get("rarity." + rarity.ToString().ToLower());
+
+    public bool HasYoungSprite => youngSprite != null;
+    public Sprite SpriteFor(Age age) => age == Age.Young && HasYoungSprite ? youngSprite : sprite;
 
 }
 

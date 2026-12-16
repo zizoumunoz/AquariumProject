@@ -47,13 +47,13 @@ public class FishMovement : MonoBehaviour, IMotionSource
 
     public void Setup(Sprite sprite)
     {
-        FitColliderToSprite(sprite);
+        FitCollider(sprite);
         heading = Random.Range(0f, 360f);
         speed = 0f;
         ready = true;
     }
 
-    private void FitColliderToSprite(Sprite sprite)
+    public void FitCollider(Sprite sprite)
     {
         Bounds local = sprite.bounds; 
         body.offset = local.center; 

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Cichlid
   sprite: {fileID: 4673724940671759660, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: 8034111836955443150, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 0
   rarity: 0
   price: 50

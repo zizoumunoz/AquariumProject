@@ -17,7 +17,7 @@ public class FishResizer : MonoBehaviour
         if (lastScale != Settings.Instance.fishSize || lastSize != transform.localScale)
         {
             lastScale = Settings.Instance.fishSize;
-            lastSize = 0.1f * fc.Size * lastScale * Vector3.one;
+            lastSize = 0.1f * fc.VisualSize * lastScale * Vector3.one;
             transform.localScale = lastSize;
         }
     }

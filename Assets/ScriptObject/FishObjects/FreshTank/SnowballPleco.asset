@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Snowball Pleco
   sprite: {fileID: 5431691980546180340, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: -5013118237937546944, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 3
   rarity: 1
   price: 175

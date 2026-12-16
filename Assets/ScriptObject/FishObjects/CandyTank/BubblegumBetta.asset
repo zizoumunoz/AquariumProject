@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Bubblegum Betta
   sprite: {fileID: -8760838992606689571, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
+  youngSprite: {fileID: 3443467818915895710, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 0
   rarity: 1
   price: 60000
