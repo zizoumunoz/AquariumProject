@@ -60,6 +60,16 @@ public class TankManager : MonoBehaviour
         }
 
         TankDatabase.instance.activeTank = tank;
+        TankSO tankSO = TankDatabase.instance.tankSOs[(int)tank.type];
+
+        // Saves store fish/traits by list index; skip entries that no longer exist
+        // (e.g. after fish were removed from the tank's list) instead of crashing.
+        tank.fishes.RemoveAll(saveFish =>
+        {
+            if (saveFish.baseFish >= 0 && saveFish.baseFish < tankSO.fishes.Count) return false;
+            Debug.LogWarning($"TankManager: Dropped saved fish '{saveFish.name}' (index {saveFish.baseFish}) from {tank.type} tank; it no longer exists in the fish list.");
+            return true;
+        });
 
         foreach (SaveFish saveFish in tank.fishes)
         {
@@ -67,10 +77,15 @@ public class TankManager : MonoBehaviour
             List<TraitSO> traits = new();
             for (int i = 0; i < saveFish.traits.Count; i++)
             {
-                traits.Add(TankDatabase.instance.tankSOs[(int)tank.type].traits[saveFish.traits[i]]);
+                int traitIndex = saveFish.traits[i];
+                if (traitIndex < 0 || traitIndex >= tankSO.traits.Count)
+                {
+                    Debug.LogWarning($"TankManager: Skipped missing trait index {traitIndex} on saved fish '{saveFish.name}'.");
+                    continue;
+                }
+                traits.Add(tankSO.traits[traitIndex]);
             }
-            newFish.Init(TankDatabase.instance.tankSOs[(int)tank.type].fishes[saveFish.baseFish],
-                traits, saveFish.growTimer);
+            newFish.Init(tankSO.fishes[saveFish.baseFish], traits, saveFish.growTimer);
             newFish.mName = saveFish.name;
         }
         foreach (SaveDecoration saveDecoration in tank.decorations)
@@ -78,7 +93,22 @@ public class TankManager : MonoBehaviour
             DecorationSpawner.instance.Spawn(decoDatabase.decorations[saveDecoration.baseDecoration], saveDecoration.pos);
         }
 
-        MarketManager.instance.database = TankDatabase.instance.tankSOs[(int)tank.type];
+        MarketManager.instance.database = tankSO;
+
+        // Saved shop offers are list indexes too; re-roll them if any point past the current list.
+        bool rollInvalid = tank.marketRoll == null || tank.marketRoll.Count == 0
+            || tank.marketRoll.Exists(i => i < 0 || i >= tankSO.fishes.Count);
+        if (rollInvalid)
+        {
+            Debug.LogWarning($"TankManager: Saved market offers for {tank.type} tank were out of date; re-rolled them.");
+            tank.marketRoll = MarketManager.instance.PickOffers(tankSO);
+        }
+        if (rollInvalid || tank.timesBought == null || tank.timesBought.Count < tank.marketRoll.Count)
+        {
+            tank.timesBought = new();
+            for (int i = 0; i < tank.marketRoll.Count; i++) tank.timesBought.Add(0);
+        }
+
         MarketManager.instance.Refresh(tank.marketRoll, tank.lastRefresh, tank.timesBought, tank.refreshPrice);
         ScreenManager.instance.EmptyStack();
         MoneyManager.Instance.UpdateUI();
