@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -6566821240843287703, guid: 56e7c97d4b26e1f498e0627d59a50863, type: 3}
   diet: 2
   rarity: 2
-  price: 123456890
+  price: 130000
   description: A gummy burger usually has a bun made of foam candy, a chewy gummy patty, and sugar sprinkles as the "sesame seeds". It's a whole meal made of candy.
   fishStatus:
     baseSize: 1

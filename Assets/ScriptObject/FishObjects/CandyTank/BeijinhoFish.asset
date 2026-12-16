@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 5685415954165986859, guid: c4c3b4b144f7548488a1b89bdfbe0d08, type: 3}
   diet: 0
   rarity: 0
-  price: 2000000
+  price: 22500
   description: A Brazilian sweet made from condensed milk and coconut, rolled in sugar and topped with a clove. Its name means "little kiss" in Portuguese.
   fishStatus:
     baseSize: 1

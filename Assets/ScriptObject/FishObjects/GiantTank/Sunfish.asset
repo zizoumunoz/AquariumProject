@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Sunfish
   m_EditorClassIdentifier: Assembly-CSharp::FishSO
   fishName: Sunfish
-  sprite: {fileID: -5398497922854636051, guid: 50a95c487e579b44ea832940d7fc034f, type: 3}
+  sprite: {fileID: -5785293000876998656, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 2
   rarity: 1
-  price: 50
+  price: 5500
   description: The heaviest bony fish in the world, with a body that looks like a giant swimming head. It often floats on its side at the surface and feeds largely on jellyfish.
   fishStatus:
     baseSize: 1

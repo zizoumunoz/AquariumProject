@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -390693640854421214, guid: a8959f29f66c22940bdace76085b7d36, type: 3}
   diet: 2
   rarity: 1
-  price: 2116224
+  price: 50000
   description: The gummy bear was invented in Germany in the 1920s by Hans Riegel, the founder of Haribo. The original recipe was a chewy, fruit-flavored bear shaped like the dancing bears seen at fairs.
   fishStatus:
     baseSize: 1

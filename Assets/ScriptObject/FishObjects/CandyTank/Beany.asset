@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -4006298587755205164, guid: eee7f62b580bc5443909a41d1ea6e295, type: 3}
   diet: 2
   rarity: 2
-  price: 2147483647
+  price: 140000
   description: A jelly bean has a soft center coated in many thin layers of sugar, then polished to a glossy shine. That coating is why it's crunchy on the outside and chewy inside.
   fishStatus:
     baseSize: 1

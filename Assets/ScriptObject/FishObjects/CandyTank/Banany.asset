@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 4257100527197294496, guid: 159d86f4b81c69944b515d21fe45c4fe, type: 3}
   diet: 0
   rarity: 0
-  price: 50000000
+  price: 25000
   description: Banana candy is often said to taste like the Gros Michel, an older banana variety nearly wiped out by disease. That's why it tastes different from the banana you buy today.
   fishStatus:
     baseSize: 1

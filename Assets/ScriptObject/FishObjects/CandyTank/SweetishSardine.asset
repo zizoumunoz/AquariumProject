@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -2086868915718334412, guid: fc9415da19511ef4ca4f97c4606a4070, type: 3}
   diet: 0
   rarity: 0
-  price: 1000000
+  price: 20000
   description: Does stuff
   fishStatus:
     baseSize: 1

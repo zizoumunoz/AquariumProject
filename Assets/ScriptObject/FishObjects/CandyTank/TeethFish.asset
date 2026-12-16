@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -3213338478731498277, guid: d0c3ada7241a0404195a019b204cfa16, type: 3}
   diet: 1
   rarity: 2
-  price: 10000000
+  price: 120000
   description: A gummy candy shaped like a pair of dentures, with a chewy pink gum and soft white teeth. It's meant to be eaten, not worn.
   fishStatus:
     baseSize: 1

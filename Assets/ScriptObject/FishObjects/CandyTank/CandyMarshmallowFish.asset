@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 8061504988731849811, guid: db188992e52d59740a89507d550c5ad2, type: 3}
   diet: 0
   rarity: 0
-  price: 1000000
+  price: 17500
   description: Marshmallows were originally made from the sap of a plant that grows in marshes. Today they're mostly sugar, gelatin, and air.
   fishStatus:
     baseSize: 1

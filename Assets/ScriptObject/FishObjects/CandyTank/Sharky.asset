@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: -7065234265795217608, guid: 6bab51b0430fc4f4bb22465cfff83f1b, type: 3}
   diet: 1
   rarity: 2
-  price: 2147483647
+  price: 150000
   description: A gummy shark, but real sharks are known for losing and regrowing thousands of teeth in a lifetime. This one is all chew and no bite.
   fishStatus:
     baseSize: 1
