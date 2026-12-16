@@ -31,8 +31,11 @@ public class SceneFlow : MonoBehaviour
 
     public static void ExitApp()
     {
-        TankManager.instance.SaveTankData();
-        SaveAndLoad.SaveData();
+        if (TankManager.instance != null)
+        {
+            TankManager.instance.SaveTankData();
+            SaveAndLoad.SaveData();
+        }
 
         Application.Quit();
     }

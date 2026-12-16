@@ -33,7 +33,7 @@ public class MeatFeeder : MonoBehaviour
         if (!reservoir.TryTake()) return;
 
         Food meat = Instantiate(foodPrefab, foodRoot);
-        meat.transform.position = dropPoint.position;
+        meat.transform.position = dropPoint.position + new Vector3(Random.Range(-0.1f, 0.1f), 0, 0);
         meat.Init(data.food);
     }
 }
