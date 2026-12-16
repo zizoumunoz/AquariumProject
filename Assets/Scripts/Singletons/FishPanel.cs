@@ -32,13 +32,11 @@ public class FishPanel : MonoBehaviour
         fishStats.text =
             $"{Localization.Get("ui.size")}:\n\n" +
             $"{Localization.Get("ui.speed")}:\n\n" +
-            $"{Localization.Get("ui.age")}:\n\n" +
-            $"{Localization.Get("ui.is_hungry")}:\n\n";
+            $"{Localization.Get("ui.age")}:\n\n";
         fishStatsValues.text =
             $"\n{fish.Size}\n" +
             $"\n{fish.CurrentSpeed}\n" +
-            $"\n{fish.CurrentAge}\n" +
-            $"\n{fish.IsHungry}\n";
+            $"\n{fish.CurrentAge}\n";
         fishDiet.text = fish.data.DisplayDiet;
         fishPrice.text = fish.Price.ToString();
 
@@ -91,13 +89,11 @@ public class FishPanel : MonoBehaviour
         fishStats.text =
             $"{Localization.Get("ui.size")}:\n\n" +
             $"{Localization.Get("ui.speed")}:\n\n" +
-            $"{Localization.Get("ui.age")}:\n\n" +
-            $"{Localization.Get("ui.is_hungry")}:\n\n";
+            $"{Localization.Get("ui.age")}:\n\n";
         fishStatsValues.text =
             $"\n{fish.Size}\n" +
             $"\n{fish.CurrentSpeed}\n" +
-            $"\n{fish.CurrentAge}\n" +
-            $"\n{fish.IsHungry}\n";
+            $"\n{fish.CurrentAge}\n";
     }
     public void SellFish()
     {
